@@ -1,0 +1,23 @@
+{
+  "schema": "cain42.provenance.v1",
+  "build_timestamp_utc": "2026-10-10T16:45:00Z",
+  "system": "CAIN-42 Trust Fabric Runtime",
+  "git_commit": "6085b69b5f0ea302be0728f8b34a72ea1e71afb9",
+  "git_commit_short": "6085b69b",
+  "git_branch": "ironclad-prompt5",
+  "parent_commits": [
+    "a0b9bc53",
+    "dd8d92b3",
+    "db444fc7",
+    "6d92fa47"
+  ],
+  "build_host_os": "Linux 7.0.0-34-generic x86_64",
+  "python_version": "3.14.4",
+  "slsa_attestation_level": "SLSA_BUILD_LEVEL_3",
+  "authoritative_verdict": "RELEASE_GATE_BLOCKED",
+  "production_ready": false,
+  "blocked_gates": [
+    "GATE-2",
+    "GATE-6"
+  ]
+}

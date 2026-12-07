@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cain.io/schemas/cain42-agent-identity.v1.json",
+  "title": "CAIN42AgentIdentityAndInvocationSchema",
+  "description": "Formal RFC-compliant schema for CAIN-42 Agent Identity Records (AIR) and Invocation-Bound Authority Tokens (IBAT).",
+  "definitions": {
+    "Ed25519PublicKey": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9+/]{43}=$",
+      "description": "Base64-encoded 32-byte Ed25519 public key."
+    },
+    "Ed25519Signature": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9+/]{86}==$",
+      "description": "Base64-encoded 64-byte Ed25519 signature."
+    },
+    "Sha256Hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "Hexadecimal-encoded SHA-256 digest."
+    },
+    "AgentIdentityRecord": {
+      "type": "object",
+      "required": [
+        "agent_id",
+        "organization",
+        "tenant",
+        "deployment",
+        "runtime",
+        "model_identity",
+        "software_version",
+        "capability_set",
+        "authority_scope",
+        "issuer",
+        "validity",
+        "revocation_status",
+        "provenance",
+        "evidence_references",
+        "public_key"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "agent_id": {
+          "type": "string",
+          "pattern": "^urn:cain:agent:[a-z0-9_.-]+$"
+        },
+        "organization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tenant": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deployment": {
+          "type": "object",
+          "required": ["cluster", "namespace", "spiffe_id"],
+          "properties": {
+            "cluster": { "type": "string" },
+            "namespace": { "type": "string" },
+            "spiffe_id": { "type": "string", "format": "uri" }
+          }
+        },
+        "runtime": {
+          "type": "object",
+          "required": ["engine", "version", "sandbox"],
+          "properties": {
+            "engine": { "type": "string" },
+            "version": { "type": "string" },
+            "sandbox": { "type": "string" }
+          }
+        },
+        "model_identity": {
+          "type": "object",
+          "required": ["provider", "family", "digest", "parameters_hash"],
+          "properties": {
+            "provider": { "type": "string" },
+            "family": { "type": "string" },
+            "digest": { "type": "string" },
+            "parameters_hash": { "type": "string" }
+          }
+        },
+        "software_version": {
+          "type": "string"
+        },
+        "capability_set": {
+          "type": "array",
+          "items": { "type": "string" },
+          "uniqueItems": true
+        },
+        "authority_scope": {
+          "type": "object",
+          "required": ["actions", "resources", "max_amount", "max_depth"],
+          "properties": {
+            "actions": { "type": "array", "items": { "type": "string" } },
+            "resources": { "type": "array", "items": { "type": "string" } },
+            "max_amount": { "type": ["number", "null"] },
+            "max_depth": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "issuer": {
+          "type": "string",
+          "pattern": "^urn:cain:authority:[a-z0-9_.-]+$"
+        },
+        "validity": {
+          "type": "object",
+          "required": ["not_before", "expires_at"],
+          "properties": {
+            "not_before": { "type": "number" },
+            "expires_at": { "type": "number" }
+          }
+        },
+        "revocation_status": {
+          "type": "object",
+          "required": ["endpoint", "status", "revocation_epoch"],
+          "properties": {
+            "endpoint": { "type": "string", "format": "uri" },
+            "status": { "type": "string", "enum": ["ACTIVE", "SUSPENDED", "REVOKED"] },
+            "revocation_epoch": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "required": ["source_repo", "build_commit", "container_digest"],
+          "properties": {
+            "source_repo": { "type": "string" },
+            "build_commit": { "type": "string" },
+            "container_digest": { "type": "string" }
+          }
+        },
+        "evidence_references": {
+          "type": "object",
+          "required": ["identity_merkle_root", "attestation_report_hash", "audit_trail_id"],
+          "properties": {
+            "identity_merkle_root": { "$ref": "#/definitions/Sha256Hex" },
+            "attestation_report_hash": { "$ref": "#/definitions/Sha256Hex" },
+            "audit_trail_id": { "type": "string" }
+          }
+        },
+        "public_key": { "$ref": "#/definitions/Ed25519PublicKey" }
+      }
+    },
+    "SignedAgentIdentity": {
+      "type": "object",
+      "required": ["record", "issuer_signature"],
+      "properties": {
+        "record": { "$ref": "#/definitions/AgentIdentityRecord" },
+        "issuer_signature": { "$ref": "#/definitions/Ed25519Signature" }
+      }
+    },
+    "InvocationAuthorityToken": {
+      "type": "object",
+      "required": [
+        "token_id",
+        "agent_id",
+        "tenant",
+        "grant_id",
+        "intent_hash",
+        "tool",
+        "action",
+        "resource",
+        "params_digest",
+        "context_digest",
+        "issued_at",
+        "expires_at",
+        "nonce",
+        "policy_version",
+        "authority_signature"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "token_id": { "type": "string" },
+        "agent_id": { "type": "string" },
+        "tenant": { "type": "string" },
+        "grant_id": { "type": "string" },
+        "intent_hash": { "$ref": "#/definitions/Sha256Hex" },
+        "tool": { "type": "string" },
+        "action": { "type": "string" },
+        "resource": { "type": "string" },
+        "params_digest": { "$ref": "#/definitions/Sha256Hex" },
+        "context_digest": { "$ref": "#/definitions/Sha256Hex" },
+        "issued_at": { "type": "number" },
+        "expires_at": { "type": "number" },
+        "nonce": { "type": "string" },
+        "policy_version": { "type": "string" },
+        "authority_signature": { "$ref": "#/definitions/Ed25519Signature" }
+      }
+    }
+  },
+  "type": "object",
+  "oneOf": [
+    { "$ref": "#/definitions/SignedAgentIdentity" },
+    { "$ref": "#/definitions/InvocationAuthorityToken" }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "cain42.ksr50.meta_prior_audit.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "design": {
+    "tasks": "conjunction of k_t hidden literals, k_t in {2..6}",
+    "features": 40,
+    "dev": 50,
+    "test": 400,
+    "evals_per_fit": 120,
+    "arms": ["FIXED_K", "CONTEXTUAL", "META", "ORACLE"],
+    "fixed_k_best": 3
+  },
+  "means": {
+    "ORACLE": 0.742495,
+    "META": 0.697010,
+    "FIXED_K": 0.693688,
+    "CONTEXTUAL": 0.641151
+  },
+  "contrasts": {
+    "META_vs_FIXED_K": {"mean_diff": 0.003322, "ci95": [-0.064879, 0.071522], "mde80": 0.097429, "status": "UNDERPOWERED"},
+    "META_vs_CONTEXTUAL": {"mean_diff": 0.055858, "ci95": [-0.059107, 0.170824], "mde80": 0.164236, "status": "UNDERPOWERED"}
+  },
+  "verdict": "FIXED_PRIOR_IS_THE_CEILING__META_ADDS_NOTHING",
+  "findings": [
+    "The best fixed width k=3 reaches 0.694; the meta table reaches 0.697 (+0.003).",
+    "The oracle (true k per task) is only 0.742, so per-task width selection has little headroom.",
+    "The fixed contextual rule is worse (0.641), so the MI-count context is not a reliable predictor of the best width.",
+    "Increasing n will not rescue a +0.003 effect; it is far below the 5-point SESOI."
+  ],
+  "contrast_with_ksr50": "KSR-50 established that a learned MI prior beats uniform search (+0.1905, CONFIRMED). KSR-50b shows that meta-learning the prior's width adds nothing over the best fixed width. The prior-learning gain is real; the meta-learning gain is not.",
+  "what_would_change_it": [
+    "A task distribution where the optimal prior varies strongly and is identifiable from a small dev set.",
+    "A new primitive class (not a composition of the declared primitives) with a control that cannot express it.",
+    "A measured sample-efficiency gain at matched compute.",
+    "External reproduction."
+  ],
+  "external_reproduction": 0
+}

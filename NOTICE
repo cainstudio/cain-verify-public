@@ -1,0 +1,21 @@
+CAIN-42 Public Verification Surface
+Copyright 2026 FIRME AI CORPORATION
+
+This repository contains the public verification half of CAIN-42: standalone
+verifiers, a human verification kit, an auditor kit, a snapshot of the
+independent review package, evidence schemas, and sample evidence.
+
+The verification tooling is licensed under the Apache License, Version 2.0.
+See LICENSE.
+
+Vendored evidence records in independent-review/ retain their original
+provenance and licenses.
+
+The proprietary half of CAIN-42 — the trust kernel, policy/risk engine, PBFT
+consensus implementation, causal and RSI proposer, memory authority, signing
+keys, and evaluation corpora — is NOT included and is NOT licensed by this
+repository.
+
+Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
+0 official external benchmarks · 0 independent reproductions.
+A verifier pass is integrity, not scientific truth.

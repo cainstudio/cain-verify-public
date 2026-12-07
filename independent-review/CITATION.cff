@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite this review package, cite the package and the record it reviews. Do not cite it as an endorsement or a replication."
+title: "CAIN-42 Independent Review Package"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: Apache-2.0
+abstract: >-
+  Public evidence, verification tooling, statistical re-analysis, adversarial
+  tests and reproduction protocols for CAIN-42's constructed-substrate RSI
+  experiments. Status: AGI not established; RSI experimental; Level E not
+  established. Ready for independent review; not independently reviewed; not
+  independently replicated.
+authors:
+  - name: "FIRME AI CORPORATION"
+references:
+  - type: software
+    title: "CAIN-42 Independent Review Package repository"
+    url: "https://github.com/cainstudio/cain-42-independent-review"

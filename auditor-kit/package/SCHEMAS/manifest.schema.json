@@ -1,0 +1,15 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"cain42.auditor_kit.manifest.v1","title":"CAIN-42 auditor kit release manifest",
+"description":"Signed bytes must be the canonical form: UTF-8, keys sorted, separators (',',':'), no insignificant whitespace, no duplicate keys.",
+"type":"object","additionalProperties":false,
+"required":["schema","kit_name","kit_version","archive_root","source_commit","source_repository","built_at_utc","hash_algorithm","signature_algorithm","signing_key_id","signing_key_fingerprint_sha256","freshness_policy_days","revoked_key_fingerprints","files","evidence"],
+"properties":{
+ "schema":{"const":"cain42.auditor_kit.manifest.v1"},"kit_name":{"const":"cain42-auditor-kit"},
+ "kit_version":{"type":"string","pattern":"^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)$"},
+ "archive_root":{"type":"string"},"source_commit":{"type":"string","pattern":"^[0-9a-f]{40}$"},"source_repository":{"type":"string"},
+ "built_at_utc":{"type":"string","pattern":"Z$"},"hash_algorithm":{"const":"sha256"},"signature_algorithm":{"const":"ed25519"},
+ "signing_key_id":{"type":"string"},"signing_key_fingerprint_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+ "freshness_policy_days":{"type":"object","additionalProperties":{"type":"number","exclusiveMinimum":0}},
+ "revoked_key_fingerprints":{"type":"array","items":{"type":"string","pattern":"^[0-9a-f]{64}$"}},
+ "files":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["path","sha256","bytes"],
+   "properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},"bytes":{"type":"integer","minimum":0}}}},
+ "evidence":{"type":"array","items":{"$ref":"evidence_record.schema.json"}}}}

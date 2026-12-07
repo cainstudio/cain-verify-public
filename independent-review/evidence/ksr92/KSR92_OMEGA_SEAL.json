@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.ksr92.omega_seal_record.v1",
+ "seal_label": "OMEGA-000002065",
+ "seal_number": 2065,
+ "verdict": "ALLOWED",
+ "official_seal_file": "https://clawx.click/evidence/omega-publication-seals/seals/ksr92-shared-mechanism-discovery-2026-12-07.json",
+ "bundle": "https://clawx.click/evidence/ksr92-shared-mechanism-discovery-2026-12-07/",
+ "bundle_merkle_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+ "means": "Integrity of the record at sealing time (verifier 15/15 + IP guard). Not external review, not scientific truth."
+}

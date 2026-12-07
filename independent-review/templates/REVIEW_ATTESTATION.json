@@ -1,0 +1,67 @@
+{
+  "schema": "cain42.external_review.attestation.v1",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "instructions": "Complete only if you actually performed the review. Publish beside your report. Do not claim a milestone you did not reach. CAIN will not edit this record; it may link to it with your permission.",
+  "reviewer": {
+    "name": "",
+    "affiliation": "",
+    "independent_of_cain": true,
+    "paid_or_affiliated": false,
+    "conflict_of_interest": "",
+    "contact_public": ""
+  },
+  "scope": {
+    "package_commit": "",
+    "upstream_commit": "",
+    "claims_reviewed": [],
+    "claims_not_reviewed": [],
+    "commands_run": [],
+    "record_level_verification": false,
+    "independent_reanalysis": false,
+    "independent_task_generator": false,
+    "independent_scorer": false,
+    "blinded_evaluation": false,
+    "external_timestamp": false,
+    "live_testing": false
+  },
+  "outcome": {
+    "milestone": "REVIEW_COMPLETED_NO_REPLICATION",
+    "allowed_milestones": [
+      "RECORD_LEVEL_REPRODUCED",
+      "PARTIAL_REPRODUCTION",
+      "INDEPENDENT_REPLICATION",
+      "REVIEW_COMPLETED_NO_REPLICATION",
+      "FAILED_TO_REPRODUCE"
+    ],
+    "claims_supported": [],
+    "claims_downgraded": [],
+    "claims_not_demonstrated": [],
+    "claims_contradicted": [],
+    "overall_statement": ""
+  },
+  "findings": [
+    {
+      "id": "",
+      "severity": "INFORMATIONAL",
+      "component": "",
+      "summary": "",
+      "evidence_url": "",
+      "retest_required": false
+    }
+  ],
+  "limitations": [],
+  "publication": {
+    "report_url": "",
+    "cain_may_link": true,
+    "cain_may_quote_overall_statement": true,
+    "cain_may_not_describe_as_endorsement": true,
+    "anonymous_in_public_index": false
+  },
+  "signature": {
+    "method": "",
+    "public_key": "",
+    "signature_b64": "",
+    "covers": "sha256 of the canonical JSON of every field except this signature object"
+  },
+  "completed_utc": ""
+}

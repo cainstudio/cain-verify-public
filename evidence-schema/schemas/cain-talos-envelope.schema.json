@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cain42.talos.envelope.v3",
+  "title": "CainTalosEnvelope v3",
+  "description": "CAIN-42 authorization envelope verified by TALOS (protocol cain42.talos.v3). v1 and v2 are withdrawn. A document that validates against this schema is well-formed, nothing more: it is authorised only if TALOS verifies its signature against its own trust roots and every other check passes. Also enforced in code and not expressible here: exp > iat, duplicate JSON keys rejected, floats rejected, canonical paths, ports only with allow_network, total size <= 16384 bytes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "action",
+    "agent_id",
+    "approval_reference",
+    "audience",
+    "constraints",
+    "context_digest",
+    "decision",
+    "decision_id",
+    "enforcement_profile",
+    "envelope_id",
+    "exp",
+    "iat",
+    "issuer",
+    "kid",
+    "nonce",
+    "parameters_digest",
+    "policy_digest",
+    "policy_version",
+    "principal_did",
+    "protocol_version",
+    "reason_code",
+    "request_id",
+    "resource_scope",
+    "schema_version",
+    "session_id",
+    "signature",
+    "signature_algorithm",
+    "target",
+    "tenant_id"
+  ],
+  "properties": {
+    "action": {
+      "type": "string",
+      "pattern": "^[a-z0-9_.:\\-]{1,128}$"
+    },
+    "agent_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "approval_reference": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+        }
+      ]
+    },
+    "audience": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "constraints": {
+      "type": "object",
+      "maxProperties": 32,
+      "additionalProperties": {
+        "type": [
+          "string",
+          "integer",
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    "context_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "decision": {
+      "enum": [
+        "ALLOW",
+        "DENY",
+        "REQUIRE_APPROVAL"
+      ]
+    },
+    "decision_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "enforcement_profile": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "envelope_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "exp": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 253402300799
+    },
+    "iat": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 253402300799
+    },
+    "issuer": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "kid": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "nonce": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "parameters_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "policy_version": {
+      "type": "string",
+      "pattern": "^[\\x20-\\x7e]{1,4096}$"
+    },
+    "principal_did": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "protocol_version": {
+      "const": "cain42.talos.v3"
+    },
+    "reason_code": {
+      "type": "string",
+      "pattern": "^[\\x20-\\x7e]{1,4096}$"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "resource_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "allowed_read_paths",
+        "allowed_write_paths",
+        "allow_network",
+        "allowed_tcp_ports",
+        "max_memory_bytes",
+        "timeout_seconds",
+        "max_output_bytes",
+        "max_open_files",
+        "max_processes"
+      ],
+      "properties": {
+        "allowed_read_paths": {
+          "type": "array",
+          "maxItems": 64,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^/",
+            "maxLength": 4096
+          }
+        },
+        "allowed_write_paths": {
+          "type": "array",
+          "maxItems": 64,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^/",
+            "maxLength": 4096
+          }
+        },
+        "allow_network": {
+          "type": "boolean"
+        },
+        "allowed_tcp_ports": {
+          "type": "array",
+          "maxItems": 64,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535
+          }
+        },
+        "max_memory_bytes": {
+          "type": "integer",
+          "minimum": 67108864,
+          "maximum": 8589934592
+        },
+        "timeout_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3600
+        },
+        "max_output_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16777216
+        },
+        "max_open_files": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 4096
+        },
+        "max_processes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4096
+        }
+      }
+    },
+    "schema_version": {
+      "const": "cain42.talos.envelope.v3"
+    },
+    "session_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    },
+    "signature": {
+      "type": "string",
+      "description": "base64 Ed25519 signature over 'CAIN42/TALOS-AUTHORIZATION-ENVELOPE/v3\\n' + canonical JSON of every other field"
+    },
+    "signature_algorithm": {
+      "const": "Ed25519"
+    },
+    "target": {
+      "type": "string",
+      "pattern": "^[\\x20-\\x7e]{1,4096}$"
+    },
+    "tenant_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:@/+=\\-]{1,200}$"
+    }
+  }
+}

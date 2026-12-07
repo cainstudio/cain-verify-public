@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 · RSI Live Evidence Portal</title>
+<meta name="description" content="Live, interactive evidence for CAIN-42 recursive self-improvement research: certified invention, failure-directed discovery, meta-improvement, compounding, transfer. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='none' stroke='%2300e5a0' stroke-width='8'/><circle cx='50' cy='50' r='12' fill='%2300e5a0'/></svg>">
+</head>
+<body>
+<canvas id="hero"></canvas>
+
+<header class="top">
+  <div class="brand">
+    <span class="dot"></span>
+    <b>CAIN-42</b><span class="sep">/</span><span>RSI EVIDENCE</span>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-view="overview" class="on">Overview</button>
+    <button data-view="verdicts">Verdicts</button>
+    <button data-view="charts">Charts</button>
+    <button data-view="evidence">Evidence</button>
+    <button data-view="toolbox">Toolbox</button>
+  </nav>
+  <div class="live"><span class="pulse"></span><span id="liveclock">live</span></div>
+</header>
+
+<div class="statusline" id="statusline">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED</div>
+
+<main>
+<section class="view on" id="view-overview">
+  <div class="hero-copy">
+    <h1>The recursive loop, <em>measured</em>.</h1>
+    <p class="lede" id="lede">Loading the frozen record…</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Generational held-out success <span class="hint">per arm · fresh tasks each generation</span></h3>
+      <canvas class="chart" id="chart-gen" height="300"></canvas>
+      <div class="legend" id="legend-gen"></div>
+    </div>
+    <div class="card">
+      <h3>Preregistered contrasts <span class="hint">paired by seed · Holm corrected</span></h3>
+      <div id="contrast-list" class="contrasts"></div>
+    </div>
+  </div>
+
+  <div class="grid3">
+    <div class="card"><h3>Invention</h3><canvas class="chart" id="chart-invent" height="220"></canvas><p class="note" id="note-invent"></p></div>
+    <div class="card"><h3>Transfer</h3><canvas class="chart" id="chart-transfer" height="220"></canvas><p class="note" id="note-transfer"></p></div>
+    <div class="card"><h3>Cost per certified discovery</h3><canvas class="chart" id="chart-cost" height="220"></canvas><p class="note" id="note-cost"></p></div>
+  </div>
+</section>
+
+<section class="view" id="view-verdicts">
+  <h2>Twelve objectives, twelve separate verdicts</h2>
+  <p class="sub">No overall RSI score. Each row is a claim with its own evidence chain and its own failure mode.</p>
+  <div class="verdicts" id="verdicts"></div>
+  <div class="card">
+    <h3>Plateau analysis <span class="hint">why the meta axis has no headroom</span></h3>
+    <canvas class="chart" id="chart-headroom" height="240"></canvas>
+    <div id="headroom-text" class="note"></div>
+  </div>
+</section>
+
+<section class="view" id="view-charts">
+  <h2>Charts</h2>
+  <div class="grid2">
+    <div class="card"><h3>Late-generation success by arm</h3><canvas class="chart" id="chart-bars" height="320"></canvas></div>
+    <div class="card"><h3>Compounding: late − early</h3><canvas class="chart" id="chart-compound" height="320"></canvas></div>
+  </div>
+  <div class="card"><h3>Transfer matrix <span class="hint">empty object library · strategy only</span></h3><canvas class="chart" id="chart-matrix" height="300"></canvas></div>
+</section>
+
+<section class="view" id="view-evidence">
+  <h2>Evidence trail</h2>
+  <div class="toolbar">
+    <input id="search" placeholder="filter evidence…" autocomplete="off">
+    <select id="kind"><option value="">all types</option><option>report</option><option>data</option><option>code</option><option>integrity</option></select>
+    <span id="count" class="hint"></span>
+  </div>
+  <table class="ev" id="evtable">
+    <thead><tr><th data-k="id">id</th><th data-k="kind">type</th><th data-k="title">artifact</th><th data-k="sha">sha256</th><th data-k="size">bytes</th><th>link</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<section class="view" id="view-toolbox">
+  <h2>RSI scientist toolbox</h2>
+  <p class="sub">Everything runs in your browser. Nothing is uploaded.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Paired t-test</h3>
+      <p class="hint">Paste two comma/space/newline separated columns of paired values.</p>
+      <textarea id="tt-a" rows="4" placeholder="arm A: 0.91, 0.88, 0.95"></textarea>
+      <textarea id="tt-b" rows="4" placeholder="arm B: 0.63, 0.71, 0.66"></textarea>
+      <button id="tt-run">compute</button>
+      <pre id="tt-out"></pre>
+    </div>
+    <div class="card">
+      <h3>Holm–Bonferroni</h3>
+      <textarea id="holm-in" rows="4" placeholder="p values: 0.0001, 0.008, 0.03"></textarea>
+      <button id="holm-run">adjust</button>
+      <pre id="holm-out"></pre>
+    </div>
+    <div class="card">
+      <h3>Power / minimum detectable effect</h3>
+      <label>n <input id="pw-n" type="number" value="16"></label>
+      <label>paired sd <input id="pw-sd" type="number" value="0.15" step="0.01"></label>
+      <label>power <input id="pw-p" type="number" value="0.8" step="0.05"></label>
+      <button id="pw-run">compute</button>
+      <pre id="pw-out"></pre>
+    </div>
+    <div class="card">
+      <h3>SHA-256 verifier</h3>
+      <p class="hint">Drop any artifact and paste the expected digest from MANIFEST.sha256.</p>
+      <input id="sha-file" type="file">
+      <input id="sha-expect" placeholder="expected sha256">
+      <pre id="sha-out"></pre>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Raw lineage explorer</h3>
+    <p class="hint">Load any KSR .jsonl of per-seed lineages; the portal plots late-generation success by arm.</p>
+    <input id="jsonl-file" type="file" accept=".jsonl,.json">
+    <canvas class="chart" id="chart-user" height="260"></canvas>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div id="integrity">integrity: loading…</div>
+  <div>CAIN-42 · KSR-83 · <span id="genstamp">—</span></div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

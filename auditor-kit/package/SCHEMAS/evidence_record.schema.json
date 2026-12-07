@@ -1,0 +1,7 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"evidence_record.schema.json","title":"Evidence record (manifest entry)",
+"type":"object","required":["id","type","path","observed_at_utc","source_commit","provenance","mandatory"],
+"properties":{"id":{"type":"string","pattern":"^[A-Z][A-Z0-9]*(-[A-Z0-9]+)+$"},
+ "type":{"type":"string","description":"Known: kit_build_record, platform_release_gate_snapshot, quorum_certificate_sample, merkle_fixture_set, independent_review_record. Unknown mandatory types -> INCOMPLETE_EVIDENCE."},
+ "path":{"type":"string"},"observed_at_utc":{"type":"string","pattern":"Z$"},"source_commit":{"type":"string","pattern":"^[0-9a-f]{40}$"},
+ "provenance":{"enum":["DEVELOPER_SELF_ATTESTED","DEVELOPER_MEASURED","TEST_VECTOR","INDEPENDENTLY_REPRODUCED","INDEPENDENT_REVIEW"]},
+ "mandatory":{"type":"boolean"},"cluster_keys_path":{"type":"string"}}}

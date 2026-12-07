@@ -1,0 +1,81 @@
+{
+  "files": {
+    "DEPENDENCIES.md": {
+      "bytes": 698,
+      "sha256": "0ab03ba6cd6905630b0c280204c9bd4f567efc7293086745c7fdec8b59305423"
+    },
+    "EXAMPLE_OUTPUT.txt": {
+      "bytes": 2114,
+      "sha256": "2db45f198e1cef4e331b93deed58010751f00d941ce7991b5073c8ee8b70daba"
+    },
+    "LICENSE.txt": {
+      "bytes": 660,
+      "sha256": "a7e50fd1f0240d173eb453abe3cc18c2f4b5c81192943818ef66b3d5974171c2"
+    },
+    "README.md": {
+      "bytes": 1494,
+      "sha256": "9b33dbb72e687dd02846452f37cafe7c395baa7fa2f833599001bf5e79f2b9f1"
+    },
+    "RELEASE_PROVENANCE.json": {
+      "bytes": 617,
+      "sha256": "0db54d353737c92d5d1ab89f7d66c8356f5a470e0c401df10a7b88f622301098"
+    },
+    "SECURITY_AND_THREAT_MODEL.md": {
+      "bytes": 1286,
+      "sha256": "cc44b495d30f3ffde41814f828177500dc86f3ca241311007c6da5b6b0563126"
+    },
+    "VERIFY.md": {
+      "bytes": 1315,
+      "sha256": "4f9e5fd4054a7a4cacd7f1a71af53399ebe5be4140ce41e353f1af215038a393"
+    },
+    "certificate.json": {
+      "bytes": 3864,
+      "sha256": "9a50fee34af9c823674c0287e7b3415a590f699fe53af3945994b80282dde673"
+    },
+    "certificate_negatives.json": {
+      "bytes": 14452,
+      "sha256": "a0636cd66934bbecf9d3f50fc025ccf565d8c90a6ce6c714764c4e66da3d6093"
+    },
+    "membership.json": {
+      "bytes": 610,
+      "sha256": "4645b95abc114054e2f97e34420609c31555b176bce8343631b9a7a8a29a94b6"
+    },
+    "merkle_fixtures.json": {
+      "bytes": 3794,
+      "sha256": "c660a8f13a08dffc6cb7255b34341ab3c674c0f70952e5cb876bb9ac524fda8d"
+    },
+    "public_keys.json": {
+      "bytes": 622,
+      "sha256": "83c8e4869ecc94b3c9dfb31c429a266e5b6dc196ee757e8a6aafb134850c946c"
+    },
+    "release_gate_policy.json": {
+      "bytes": 6816,
+      "sha256": "9a142c7d2994f3bd0bc6d1f5d12f214a92d5a9605044ec07f1067ca60869caaf"
+    },
+    "requirements.txt": {
+      "bytes": 21,
+      "sha256": "47f9d65a21898d47bcdb492a2b2abf5e9a767e738eeaa329151706ed6c950f87"
+    },
+    "test_counts.json": {
+      "bytes": 459,
+      "sha256": "c54941958053c0434ced2b865927cc78f4e300bc08ca66d8a6439ca5893ac0c1"
+    },
+    "trust_anchors.json": {
+      "bytes": 856,
+      "sha256": "c3b9dd1d9b02a3796408b5d8c8387cfe4e5b780c88a5158c9bb7c1f526952dbd"
+    },
+    "verification_profile.json": {
+      "bytes": 738,
+      "sha256": "9b7db1c9fdf641c847b0f5b9b8fcaeba3bfaee95285db25b5a1f17e8a76ed63c"
+    },
+    "verify.py": {
+      "bytes": 17591,
+      "sha256": "23419a0c0b05d17363239f26db51cffdebd801b34b5c5623bf3a4bd0ca3f7f6e"
+    }
+  },
+  "kit_version": "5.0.0",
+  "published_utc": "2026-10-10T16:45:00Z",
+  "schema": "cain42.verify.manifest.v5",
+  "source_commit": "6085b69b5f0ea302be0728f8b34a72ea1e71afb9",
+  "source_commit_short": "6085b69b"
+}

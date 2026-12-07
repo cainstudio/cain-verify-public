@@ -1,0 +1,177 @@
+{
+ "alpha": 0.05,
+ "api_budget": {
+  "authorized_usd": 5.0,
+  "planned_calls": 0
+ },
+ "arms": [
+  "FULL_RECURSIVE_META",
+  "META_FROZEN_BEST",
+  "META_FROZEN_DEFAULT",
+  "HUMAN_DESIGNED_META",
+  "RESET_META",
+  "RANDOM_META_CHANGE",
+  "NO_INHERITANCE",
+  "NO_DIAGNOSIS",
+  "SHUFFLED_FAILURE_MEMORY",
+  "COMPUTE_2X_NONRECURSIVE"
+ ],
+ "calibration_sha256": "daac2c82a91b4acb516f61d509e785cc89a140670a1fa2c9bd5dc22f93bc59da",
+ "design": {
+  "attempts": 2,
+  "generations": 6,
+  "heldout_tasks_per_domain_gen": 8,
+  "obs_test": 0.35,
+  "obs_train": 0.5,
+  "probe_tasks": 4,
+  "train_tasks_per_domain_gen": 6,
+  "transfer_generations": 3
+ },
+ "engine_sha256": {
+  "cain/ksr82/algebra.py": "918e83b44fcabeb1aafa08a56a9a2fb5e1ce30f210138c9ac010031077004001",
+  "cain/ksr82/core.py": "a03e877b8571bd6fc60c9e43555fedc82cbffb7c14019593c9ad0dbcaee87ce2",
+  "cain/ksr82/run.py": "a25f63fadad85489451cc928f0a992422e801549585b952e7ddf7d6829a7cd60",
+  "scripts/evolution_ksr83_confirm.py": "4bd684341f8d378dd96be1b094f239269133ccf82744db9b28f11ef1c9e84c19",
+  "scripts/evolution_ksr83_stats.py": "80a6b256871d6eaa303e1d6dd73e32ab552c28465015edbd290af824dc7dacf7"
+ },
+ "exclusion_criteria": "none after freeze",
+ "family": "Holm over H1b,H2a,H2b,H5,H6,H7a,H7b (7 tests); H8 is a ratio rule, H1a is a binomial rule",
+ "frozen_at": "2026-12-06T12:03:29.251015+00:00",
+ "frozen_before_confirmatory": true,
+ "frozen_best_procedure": "('poly', 'pooled', 'coverage')",
+ "gate_verdict": {
+  "G0a_headroom": "FAIL",
+  "G0b_transfer_ceiling": "PASS",
+  "G0c_feasibility": "PASS",
+  "interpretation": "object-level confirmatory is licensed; confirmatory meta test is not"
+ },
+ "gates_measured_before_freeze": {
+  "G0a_headroom": {
+   "pass": false,
+   "threshold": 0.1,
+   "value": 0.0069444444444444475
+  },
+  "G0a_hindsight_headroom": {
+   "gated": false,
+   "pass": false,
+   "threshold": 0.1,
+   "value": 0.017361111111111105
+  },
+  "G0a_transfer_headroom": {
+   "gated": false,
+   "pass": false,
+   "threshold": 0.1,
+   "value": -0.020833333333333315
+  },
+  "G0b_transfer_ceiling": {
+   "pass": true,
+   "threshold": 0.8,
+   "value": {
+    "LAT7": 0.4479166666666667,
+    "S3": 0.4270833333333333,
+    "Z7": 0.052083333333333336
+   }
+  },
+  "G0c_feasibility": {
+   "pass": true,
+   "threshold": "8/10",
+   "value": "6/6"
+  },
+  "G0d_power": {
+   "event_sd": 0.10553676424449798,
+   "gated": false,
+   "n_required": 3,
+   "pass": true
+  }
+ },
+ "hypotheses": {
+  "H1a": "FULL admits >=1 exactly certified out-of-closure primitive in >=90% of seeds",
+  "H1b": "FULL late-generation held-out success > NO_INHERITANCE (paired by seed)",
+  "H2a": "FULL > NO_DIAGNOSIS (random argument-pair diagnosis)",
+  "H2b": "FULL > SHUFFLED_FAILURE_MEMORY (true labels from another task)",
+  "H3": "BLOCKED: G0a headroom gate failed (value 0.0069 < 0.10); no confirmatory meta test is valid",
+  "H4": "BLOCKED for the same reason (strategy inheritance cannot be separated from a null meta signal)",
+  "H5": "FULL > COMPUTE_2X_NONRECURSIVE (twice the invention compute, no meta)",
+  "H6": "FULL far-transfer (S3) success > META_FROZEN_BEST",
+  "H7a": "FULL late - early >= SESOI within arm (one-sample)",
+  "H7b": "FULL (late - early) > RESET_META (late - early)",
+  "H8": "FULL cost per admitted primitive <= 0.8 x META_FROZEN_BEST"
+ },
+ "lineage": {
+  "ksr80": "open-synthesis confirm never ran; META_FROZEN beat the evolving portfolio (informative null)",
+  "ksr81": "40x12x13; P5 meta vs frozen diff 0.000, headroom 0.000 -> INVALID_NO_HEADROOM",
+  "ksr82": "design only; calibration G0a failed on the 8-procedure (completion x pooling) space (-0.003)",
+  "ksr83": "implements the undeclared-in-code probe-allocation axis, re-tests headroom, then runs the object-level confirmatory that the design permits without meta headroom"
+ },
+ "procedure_space": {
+  "axes": {
+   "completion": [
+    "const",
+    "symmetric",
+    "poly",
+    "rowcopy"
+   ],
+   "probe_policy": [
+    "none",
+    "random",
+    "coverage",
+    "maxdiff"
+   ]
+  },
+  "note": "probe allocation is design S4 of KSR-82, implemented for the first time here",
+  "pooling_fixed": "pooled (dominated 'single' on every completion class in KSR-82 calibration)",
+  "probe_budget": 8,
+  "size": 16
+ },
+ "schema": "cain42.ksr83.preregistration.v1",
+ "seeds": {
+  "calibration": [
+   7000,
+   7001,
+   7002,
+   7003,
+   7004,
+   7005
+  ],
+  "confirmatory": [
+   8100,
+   8101,
+   8102,
+   8103,
+   8104,
+   8105,
+   8106,
+   8107,
+   8108,
+   8109,
+   8110,
+   8111,
+   8112,
+   8113,
+   8114,
+   8115
+  ],
+  "disjoint": true,
+  "salt": "ksr83-confirmatory"
+ },
+ "sesoi": 0.05,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "stopping_rule": "all 16 seeds x 10 arms run to completion; no seed dropped; no arm removed after freeze",
+ "substrate": {
+  "certificate": "target and admitted tables are checked exactly against enumerated Cl_2(B)",
+  "domains_far_transfer": [
+   "S3"
+  ],
+  "domains_near_transfer": [
+   "Z7",
+   "LAT7"
+  ],
+  "domains_train": [
+   "Z5",
+   "LAT5",
+   "GF2"
+  ],
+  "hidden_operator_families": "ring quadratic forms, chain threshold/reversal, twisted S3 products",
+  "task_generator": "f = h_gen(u, v); u,v depth-1 terms over frozen ops + true earlier hidden ops"
+ }
+}

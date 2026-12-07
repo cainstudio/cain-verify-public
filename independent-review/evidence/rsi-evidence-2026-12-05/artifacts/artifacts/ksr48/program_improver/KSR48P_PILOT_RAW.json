@@ -1,0 +1,1889 @@
+{
+ "schema": "cain42.ksr48.program_improver.rows.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "mode": "pilot",
+ "exploratory": true,
+ "readiness_at_start": {
+  "readiness": "BLOCKED",
+  "blockers": [
+   "load 89.0 on 8 cores (11.1x oversubscribed)",
+   "swap exhausted (0.40/15.7 GiB free)"
+  ]
+ },
+ "salts": [
+  "ksr48p-pilot-alpha-2026-12-05",
+  "ksr48p-pilot-beta-2026-12-05"
+ ],
+ "sizes": {
+  "salts": 2,
+  "worlds": 4,
+  "gens": 3,
+  "eval_gens": 2,
+  "candidates": 3
+ },
+ "arms": [
+  "PROGRAM",
+  "RANDOM_COMMITTED",
+  "FIXED_G0"
+ ],
+ "sesoi": 0.05,
+ "model_calls": 0,
+ "rows": [
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 0,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.8,
+    0.833333,
+    0.8
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.8,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": 0.0,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.322581,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.8,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.130435,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.833333,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.185185,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.8,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 0,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.9,
+    0.833333,
+    0.92
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.777778,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.92,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": 0.02,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine_again(4;verify=False), mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.322581,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.032258,
+     "fresh": 0.9,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), mine(4;verify=True), ir(120), pairs(4))",
+     "incumbent_score": 0.130435,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.833333,
+     "fixed": 0.777778
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine(8;verify=False), repeat_mine(4,1,0.0;verify=True))",
+     "incumbent_score": 0.185185,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.92,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 0,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.9,
+    0.833333,
+    0.8
+   ],
+   "curve_fixed": [
+    0.777778,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.8,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": -0.1,
+   "gen_gain_fixed": 0.055555,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.322581,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.9,
+     "fixed": 0.777778
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.130435,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.833333,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.185185,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.8,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 1,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.782609,
+    0.75,
+    0.761905
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.761905,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": -0.020704,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.619048,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.782609,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.409091,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.75,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.565217,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.761905,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 1,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.73913,
+    0.666667,
+    0.761905
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.625,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.761905,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": 0.022775,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), mine_again(8;verify=True))",
+     "incumbent_score": 0.52381,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.095238,
+     "fresh": 0.73913,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), pairs(4), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.409091,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.666667,
+     "fixed": 0.625
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), trim(128))",
+     "incumbent_score": 0.565217,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.761905,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 1,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.73913,
+    0.75,
+    0.761905
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.761905,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": 0.022775,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.47619,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.73913,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.409091,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.75,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.565217,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.761905,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 2,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.92,
+    0.826087,
+    0.766667
+   ],
+   "curve_fixed": [
+    0.681818,
+    0.727273,
+    0.727273
+   ],
+   "final_program": "program(mine(16), mine_again(6), mine_again(4;verify=False), pairs(8), ir(160), trim(128))",
+   "final_program_root": "f6f4ff3da42c96c49c06bfbec75e421d565b20d99584ec6f7c0927f220681576",
+   "final_fresh": 0.766667,
+   "final_fixed": 0.727273,
+   "gen_gain_fresh": -0.153333,
+   "gen_gain_fixed": 0.045455,
+   "admitted": 1,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "fa4a4f49a8c170c2601268faca36476f41ba1ebbe24b48a33b4a56ccf5571fed",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    },
+    {
+     "root": "f6f4ff3da42c96c4",
+     "score": 0.392857,
+     "generation": 2,
+     "kind": "improvement",
+     "program": "program(mine(16), mine_again(6), mine_again(4;verify=False), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.272727,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.92,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), mine_again(4;verify=False), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.285714,
+     "adopted": true,
+     "adopted_root": "f6f4ff3da42c96c49c06bfbec75e421d565b20d99584ec6f7c0927f220681576",
+     "yield": 0.107143,
+     "fresh": 0.826087,
+     "fixed": 0.727273
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), mine_again(4;verify=False), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), mine_again(4;verify=False), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.52,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.766667,
+     "fixed": 0.727273
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 2,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.92,
+    0.652174,
+    0.766667
+   ],
+   "curve_fixed": [
+    0.772727,
+    0.590909,
+    0.772727
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.766667,
+   "final_fixed": 0.772727,
+   "gen_gain_fresh": -0.153333,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128), mine(8;verify=False))",
+     "incumbent_score": 0.272727,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.92,
+     "fixed": 0.772727
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.285714,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.652174,
+     "fixed": 0.590909
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(4;verify=False))",
+     "incumbent_score": 0.52,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.766667,
+     "fixed": 0.772727
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 2,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.92,
+    0.826087,
+    0.7
+   ],
+   "curve_fixed": [
+    0.681818,
+    0.681818,
+    0.681818
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.7,
+   "final_fixed": 0.681818,
+   "gen_gain_fresh": -0.22,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.272727,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.92,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.285714,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.826087,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.52,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.7,
+     "fixed": 0.681818
+    }
+   ]
+  },
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 3,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.545455,
+    0.809524,
+    0.85
+   ],
+   "curve_fixed": [
+    0.678571,
+    0.678571,
+    0.678571
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16))",
+   "final_program_root": "8eab2d4bf79a3772c0a7887d799e63442f0125b08c0f29ccfa09b946e4cc118e",
+   "final_fresh": 0.85,
+   "final_fixed": 0.678571,
+   "gen_gain_fresh": 0.304545,
+   "gen_gain_fixed": 0.0,
+   "admitted": 1,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "8197bba265b5ca3634b54cedbc7e9392bda0ca676a79fa26ffcf7b08fa7db9e5",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    },
+    {
+     "root": "8eab2d4bf79a3772",
+     "score": 0.434783,
+     "generation": 1,
+     "kind": "improvement",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16))",
+     "incumbent_score": 0.347826,
+     "adopted": true,
+     "adopted_root": "8eab2d4bf79a3772c0a7887d799e63442f0125b08c0f29ccfa09b946e4cc118e",
+     "yield": 0.086957,
+     "fresh": 0.545455,
+     "fixed": 0.678571
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16))",
+     "incumbent_score": 0.52,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.809524,
+     "fixed": 0.678571
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16))",
+     "incumbent_score": 0.6,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.85,
+     "fixed": 0.678571
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 3,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.863636,
+    0.809524,
+    0.5
+   ],
+   "curve_fixed": [
+    0.821429,
+    0.678571,
+    0.464286
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.5,
+   "final_fixed": 0.464286,
+   "gen_gain_fresh": -0.363636,
+   "gen_gain_fixed": -0.357143,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(12;verify=False), mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.347826,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.086957,
+     "fresh": 0.863636,
+     "fixed": 0.821429
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128), pairs(16))",
+     "incumbent_score": 0.32,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.2,
+     "fresh": 0.809524,
+     "fixed": 0.678571
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(trim(192), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.52,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.5,
+     "fixed": 0.464286
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-alpha-2026-12-05",
+   "world_id": 3,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.681818,
+    0.809524,
+    0.8
+   ],
+   "curve_fixed": [
+    0.642857,
+    0.642857,
+    0.642857
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.8,
+   "final_fixed": 0.642857,
+   "gen_gain_fresh": 0.118182,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.347826,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.681818,
+     "fixed": 0.642857
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.32,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.809524,
+     "fixed": 0.642857
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.52,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.8,
+     "fixed": 0.642857
+    }
+   ]
+  },
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 0,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.866667,
+    0.761905,
+    0.52
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.52,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": -0.346667,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.518519,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.866667,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.166667,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.761905,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.4,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.52,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 0,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.866667,
+    0.761905,
+    0.52
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.52,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": -0.346667,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), ir(120))",
+     "incumbent_score": 0.518519,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.866667,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), ir(160), trim(128))",
+     "incumbent_score": 0.166667,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.761905,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(64))",
+     "incumbent_score": 0.4,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.52,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 0,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.866667,
+    0.761905,
+    0.52
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.52,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": -0.346667,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.518519,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.866667,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.166667,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.761905,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.4,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.52,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 1,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.631579,
+    0.892857,
+    0.807692
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.807692,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": 0.176113,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.230769,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.631579,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.48,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.892857,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.2,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.807692,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 1,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.526316,
+    0.892857,
+    0.807692
+   ],
+   "curve_fixed": [
+    0.75,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.807692,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": 0.281376,
+   "gen_gain_fixed": 0.083333,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(trim(192), pairs(16), trim(64), ir(120), mine(16;verify=True))",
+     "incumbent_score": 0.230769,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.526316,
+     "fixed": 0.75
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(96))",
+     "incumbent_score": 0.48,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.892857,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16;verify=False), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.2,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.807692,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 1,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.631579,
+    0.892857,
+    0.807692
+   ],
+   "curve_fixed": [
+    0.833333,
+    0.833333,
+    0.833333
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.807692,
+   "final_fixed": 0.833333,
+   "gen_gain_fresh": 0.176113,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.230769,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.631579,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.48,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.892857,
+     "fixed": 0.833333
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.2,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.807692,
+     "fixed": 0.833333
+    }
+   ]
+  },
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 2,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.6875,
+    0.695652,
+    0.72
+   ],
+   "curve_fixed": [
+    0.681818,
+    0.681818,
+    0.681818
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.72,
+   "final_fixed": 0.681818,
+   "gen_gain_fresh": 0.0325,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.315789,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.6875,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.269231,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.695652,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.290323,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.72,
+     "fixed": 0.681818
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 2,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.6875,
+    0.695652,
+    0.48
+   ],
+   "curve_fixed": [
+    0.681818,
+    0.681818,
+    0.318182
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.48,
+   "final_fixed": 0.318182,
+   "gen_gain_fresh": -0.2075,
+   "gen_gain_fixed": -0.363636,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), mine_again(4;verify=True), trim(128))",
+     "incumbent_score": 0.315789,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.6875,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(60), trim(128))",
+     "incumbent_score": 0.269231,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.695652,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.290323,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.48,
+     "fixed": 0.318182
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 2,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.6875,
+    0.695652,
+    0.72
+   ],
+   "curve_fixed": [
+    0.681818,
+    0.681818,
+    0.681818
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.72,
+   "final_fixed": 0.681818,
+   "gen_gain_fresh": 0.0325,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.315789,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.6875,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.269231,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.695652,
+     "fixed": 0.681818
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.290323,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.72,
+     "fixed": 0.681818
+    }
+   ]
+  },
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 3,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.75,
+    0.62963,
+    0.913043
+   ],
+   "curve_fixed": [
+    0.642857,
+    0.678571,
+    0.678571
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16), mine(8;verify=False))",
+   "final_program_root": "0bdb70160d6dd70124c667932ccc641e9239e9d91810db6ce8453c7b1d9a2579",
+   "final_fresh": 0.913043,
+   "final_fixed": 0.678571,
+   "gen_gain_fresh": 0.163043,
+   "gen_gain_fixed": 0.035714,
+   "admitted": 1,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "9005bb86773822c1e0f28b6b359e40665592696196a4247a178c3a06d9278e41",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    },
+    {
+     "root": "0bdb70160d6dd701",
+     "score": 0.555556,
+     "generation": 2,
+     "kind": "improvement",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16), mine(8;verify=False))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.36,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.75,
+     "fixed": 0.642857
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16), mine(8;verify=False))",
+     "incumbent_score": 0.5,
+     "adopted": true,
+     "adopted_root": "0bdb70160d6dd70124c667932ccc641e9239e9d91810db6ce8453c7b1d9a2579",
+     "yield": 0.055556,
+     "fresh": 0.62963,
+     "fixed": 0.678571
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16), mine(8;verify=False))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), pairs(16), mine(8;verify=False))",
+     "incumbent_score": 0.45,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.913043,
+     "fixed": 0.678571
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 3,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.833333,
+    0.555556,
+    0.913043
+   ],
+   "curve_fixed": [
+    0.75,
+    0.678571,
+    0.642857
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.913043,
+   "final_fixed": 0.642857,
+   "gen_gain_fresh": 0.07971,
+   "gen_gain_fixed": -0.107143,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128), mine(12;verify=False))",
+     "incumbent_score": 0.36,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.833333,
+     "fixed": 0.75
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(12), ir(160), trim(128))",
+     "incumbent_score": 0.5,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.555556,
+     "fixed": 0.678571
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), repeat_mine(2,1,0.01;verify=False), ir(160), trim(128))",
+     "incumbent_score": 0.15,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.913043,
+     "fixed": 0.642857
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-pilot-beta-2026-12-05",
+   "world_id": 3,
+   "generations": 3,
+   "eval_gens": 2,
+   "curve_fresh": [
+    0.75,
+    0.666667,
+    0.913043
+   ],
+   "curve_fixed": [
+    0.642857,
+    0.642857,
+    0.642857
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.913043,
+   "final_fixed": 0.642857,
+   "gen_gain_fresh": 0.163043,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 18,
+   "meta_units": 36,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.36,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.75,
+     "fixed": 0.642857
+    },
+    {
+     "gen": 2,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.5,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.666667,
+     "fixed": 0.642857
+    },
+    {
+     "gen": 3,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.15,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.913043,
+     "fixed": 0.642857
+    }
+   ]
+  }
+ ],
+ "analysis": {
+  "per_arm": {
+   "FIXED_G0": {
+    "n": 8,
+    "fresh_mean_final": 0.75283,
+    "fixed_mean_final": 0.747835,
+    "admitted_mean": 0.0,
+    "meta_units_mean": 36.0
+   },
+   "PROGRAM": {
+    "n": 8,
+    "fresh_mean_final": 0.767413,
+    "fixed_mean_final": 0.762446,
+    "admitted_mean": 0.38,
+    "meta_units_mean": 36.0
+   },
+   "RANDOM_COMMITTED": {
+    "n": 8,
+    "fresh_mean_final": 0.708663,
+    "fixed_mean_final": 0.691423,
+    "admitted_mean": 0.0,
+    "meta_units_mean": 36.0
+   }
+  },
+  "hypotheses": [
+   {
+    "n": 8,
+    "mean_diff": 0.014583374999999996,
+    "sd_diff": 0.027368099985919474,
+    "se": 0.009676084544117558,
+    "t": 1.5071566327792947,
+    "df": 7,
+    "p": 0.17549962059486157,
+    "ci95": [
+     -0.008296929173482154,
+     0.037463679173482145
+    ],
+    "mde80": 0.031550362765897705,
+    "n_required_sesoi": 3,
+    "id": "H1_PROGRAM_VS_FIXED_FRESH",
+    "treatment": "PROGRAM",
+    "control": "FIXED_G0",
+    "metric": "final_fresh",
+    "sesoi": 0.05,
+    "direction": ">",
+    "holm_p": 0.26324943,
+    "status": "INFORMATIVE_NULL"
+   },
+   {
+    "n": 8,
+    "mean_diff": 0.05875,
+    "sd_diff": 0.1544055420915047,
+    "se": 0.05459060293284393,
+    "t": 1.0761925467698692,
+    "df": 7,
+    "p": 0.3175278147024916,
+    "ci95": [
+     -0.07033626360407302,
+     0.18783626360407302
+    ],
+    "mde80": 0.17800106213286304,
+    "n_required_sesoi": 75,
+    "id": "H2_PROGRAM_VS_RANDOM_FRESH",
+    "treatment": "PROGRAM",
+    "control": "RANDOM_COMMITTED",
+    "metric": "final_fresh",
+    "sesoi": 0.05,
+    "direction": ">",
+    "holm_p": 0.31752781,
+    "status": "UNDERPOWERED"
+   },
+   {
+    "n": 8,
+    "mean_diff": 0.0032017500000000006,
+    "sd_diff": 0.030109313275605794,
+    "se": 0.010645249797025497,
+    "t": 0.3007679538806723,
+    "df": 7,
+    "p": 0.7723282695332636,
+    "ci95": [
+     -0.021970265834309284,
+     0.028373765834309284
+    ],
+    "mde80": 0.034710475223569195,
+    "n_required_sesoi": 3,
+    "id": "H3_PROGRAM_VS_FIXED_GAIN",
+    "treatment": "PROGRAM",
+    "control": "FIXED_G0",
+    "metric": "gen_gain_fixed",
+    "sesoi": 0.05,
+    "direction": ">",
+    "holm_p": 0.38616413,
+    "status": "INFORMATIVE_NULL"
+   }
+  ],
+  "h1": {
+   "n": 8,
+   "mean_diff": 0.014583374999999996,
+   "sd_diff": 0.027368099985919474,
+   "se": 0.009676084544117558,
+   "t": 1.5071566327792947,
+   "df": 7,
+   "p": 0.17549962059486157,
+   "ci95": [
+    -0.008296929173482154,
+    0.037463679173482145
+   ],
+   "mde80": 0.031550362765897705,
+   "n_required_sesoi": 3,
+   "id": "H1_PROGRAM_VS_FIXED_FRESH",
+   "treatment": "PROGRAM",
+   "control": "FIXED_G0",
+   "metric": "final_fresh",
+   "sesoi": 0.05,
+   "direction": ">",
+   "holm_p": 0.26324943,
+   "status": "INFORMATIVE_NULL"
+  },
+  "kill_criterion": {
+   "question": "does the program space beat the best fixed operator?",
+   "supported": false,
+   "verdict": "INFORMATIVE_NULL"
+  }
+ },
+ "wall_clock_s": 1458.63,
+ "limits": [
+  "program space composes declared mechanisms; it does not invent a primitive",
+  "same substrate family (perm_deep); within-family generalisation only",
+  "selection uses dev_a; endpoints use dev_b / fresh salt",
+  "no external reproduction"
+ ]
+}

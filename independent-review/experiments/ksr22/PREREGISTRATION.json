@@ -1,0 +1,57 @@
+{
+  "schema": "cain42.ksr22.preregistration.v1",
+  "created_utc": "2026-12-07T12:00:00Z",
+  "status": "FROZEN BEFORE EXECUTION",
+  "title": "KSR-22: does the improvement procedure itself improve across generations?",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "provenance": {
+    "builds_on": ["KSR-21", "KSR-83", "KSR-92", "E180"],
+    "note": "KSR-21 engine source is not published. This is an independent reimplementation of the permutation-closure task concept, not a re-run of the withheld engine. The KSR-21 headline is recomputed from its published rows separately.",
+    "external_review": "NOT OBTAINED",
+    "external_replication": "NONE"
+  },
+  "substrate": {
+    "domain": "permutation closure on Z/64",
+    "primitives": 8,
+    "primitive_form": "p_i(x) = (a_i*x + b_i) mod 64, a_i odd",
+    "mechanism": "composition of depth 1 or 2 primitives",
+    "candidate_space": 72,
+    "train_points": 6,
+    "query_points": 4,
+    "task_budget_per_task": 24,
+    "generations": 10,
+    "tasks_per_generation": 10,
+    "policy_candidates_per_generation": 4,
+    "meta_candidates_per_generation": 2,
+    "seeds": 30,
+    "seed_list": [2201, 2202, 2203, 2204, 2205, 2206, 2207, 2208, 2209, 2210, 2211, 2212, 2213, 2214, 2215, 2216, 2217, 2218, 2219, 2220, 2221, 2222, 2223, 2224, 2225, 2226, 2227, 2228, 2229, 2230],
+    "family_rotation": "generations 0-1 family 0, 2-3 family 1, 4-5 family 2, 6-7 family 3, 8-9 the same but held-out query seeds; final test is family 4, never used for development",
+    "heldout": "final test tasks are drawn from a family and seed range excluded from all development and selection"
+  },
+  "arms": [
+    "NO_INHERITANCE", "RESET_EVERY_GENERATION", "FROZEN_KSR21",
+    "HUMAN_DESIGNED_IMPROVER", "RANDOM_IMPROVER", "NO_FAILURE_MEMORY",
+    "SHUFFLED_FAILURE_MEMORY", "NO_CAUSAL_DIAGNOSIS", "NO_AUTONOMOUS_INVENTION",
+    "FROZEN_META_SELECTOR", "RANDOM_META_SELECTOR", "COMPUTE_MATCHED_NONRECURSIVE",
+    "FULL_RECURSIVE_META_IMPROVER"
+  ],
+  "hypotheses": {
+    "H1_first_order": {"null": "FULL equals FROZEN_KSR21 on the held-out family.", "alternative": "FULL > FROZEN_KSR21.", "sesoi": 0.05},
+    "H2_second_order": {"null": "FULL equals FROZEN_META_SELECTOR on the held-out family.", "alternative": "evolving the meta-selector improves future first-order improvements.", "sesoi": 0.05, "role": "the central KSR-22 question"},
+    "H3_compute": {"null": "FULL equals COMPUTE_MATCHED_NONRECURSIVE.", "alternative": "FULL > compute-matched nonrecursive search.", "sesoi": 0.05},
+    "H4_inheritance": {"null": "NO_INHERITANCE equals RESET_EVERY_GENERATION.", "alternative": "NO_INHERITANCE > RESET_EVERY_GENERATION.", "sesoi": 0.05},
+    "H5_failure_memory": {"null": "FULL equals NO_FAILURE_MEMORY.", "alternative": "FULL > NO_FAILURE_MEMORY.", "sesoi": 0.05},
+    "H6_compounding": {"null": "the generational slope of FULL is zero or negative.", "alternative": "the slope is positive and late-minus-early exceeds SESOI.", "sesoi": 0.05},
+    "H7_transfer": {"null": "FULL held-out success equals RANDOM_IMPROVER.", "alternative": "FULL > RANDOM_IMPROVER on the unseen family.", "sesoi": 0.05}
+  },
+  "controls": {
+    "matched_budget": "one shared candidate-evaluation pool per seed; all policy search, meta search and admissions are charged to it",
+    "paired_seeds": "same seed drives task draws and policy mutations for every arm",
+    "no_hidden_search": "every candidate evaluated by an arm is counted",
+    "negative_controls": ["RANDOM_IMPROVER", "RESET_EVERY_GENERATION", "SHUFFLED_FAILURE_MEMORY"],
+    "multiple_comparisons": "Holm-Bonferroni over H1-H7",
+    "analysis": "tools/stats.py, paired tests across seeds"
+  },
+  "stopping_rule": "exactly one frozen run; no arm added or removed after execution",
+  "reporting_rule": "report every arm, including nulls and negatives; a flat or negative curve is the result"
+}

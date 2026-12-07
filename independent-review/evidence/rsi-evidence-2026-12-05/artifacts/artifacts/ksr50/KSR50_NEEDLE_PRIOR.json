@@ -1,0 +1,459 @@
+{
+  "schema": "cain42.ksr50.needle_prior.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "design": {
+    "features": 40,
+    "target_literals": 4,
+    "max_depth": 4,
+    "dev_examples": 200,
+    "test_examples": 500,
+    "tree_evaluations_per_arm": 3000,
+    "seeds": 20
+  },
+  "means": {
+    "UNIFORM_test": 0.773625,
+    "MI_PRIOR_test": 0.964156,
+    "UNIFORM_dev": 0.837472,
+    "MI_PRIOR_dev": 0.984681,
+    "mean_top_feature_hits": 3.95
+  },
+  "mi_vs_uniform": {
+    "n": 20,
+    "mean_diff": 0.190531,
+    "ci95": [
+      0.159068,
+      0.221995
+    ],
+    "mde80": 0.044948,
+    "status": "CONFIRMED"
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "UNIFORM_dev": 0.908602,
+      "UNIFORM_test": 0.901261,
+      "MI_PRIOR_dev": 0.983871,
+      "MI_PRIOR_test": 0.965336,
+      "positive_rate": 0.048,
+      "top_features": [
+        1,
+        15,
+        37,
+        33
+      ],
+      "true_features": [
+        33,
+        37,
+        15,
+        1
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 1,
+      "UNIFORM_dev": 0.810526,
+      "UNIFORM_test": 0.790426,
+      "MI_PRIOR_dev": 0.984211,
+      "MI_PRIOR_test": 0.959574,
+      "positive_rate": 0.06,
+      "top_features": [
+        8,
+        5,
+        26,
+        28
+      ],
+      "true_features": [
+        5,
+        26,
+        28,
+        8
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 2,
+      "UNIFORM_dev": 0.820922,
+      "UNIFORM_test": 0.744965,
+      "MI_PRIOR_dev": 1.0,
+      "MI_PRIOR_test": 1.0,
+      "positive_rate": 0.074,
+      "top_features": [
+        32,
+        30,
+        18,
+        25
+      ],
+      "true_features": [
+        25,
+        18,
+        30,
+        32
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 3,
+      "UNIFORM_dev": 0.831579,
+      "UNIFORM_test": 0.816631,
+      "MI_PRIOR_dev": 1.0,
+      "MI_PRIOR_test": 1.0,
+      "positive_rate": 0.062,
+      "top_features": [
+        37,
+        14,
+        35,
+        31
+      ],
+      "true_features": [
+        31,
+        35,
+        14,
+        37
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 4,
+      "UNIFORM_dev": 0.833333,
+      "UNIFORM_test": 0.827174,
+      "MI_PRIOR_dev": 0.978836,
+      "MI_PRIOR_test": 0.965217,
+      "positive_rate": 0.08,
+      "top_features": [
+        33,
+        12,
+        39,
+        3
+      ],
+      "true_features": [
+        33,
+        39,
+        12,
+        3
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 5,
+      "UNIFORM_dev": 0.828877,
+      "UNIFORM_test": 0.81639,
+      "MI_PRIOR_dev": 0.97861,
+      "MI_PRIOR_test": 0.965768,
+      "positive_rate": 0.036,
+      "top_features": [
+        4,
+        30,
+        38,
+        25
+      ],
+      "true_features": [
+        4,
+        25,
+        30,
+        38
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 6,
+      "UNIFORM_dev": 0.805263,
+      "UNIFORM_test": 0.721154,
+      "MI_PRIOR_dev": 0.973684,
+      "MI_PRIOR_test": 0.96688,
+      "positive_rate": 0.064,
+      "top_features": [
+        36,
+        39,
+        21,
+        35
+      ],
+      "true_features": [
+        21,
+        39,
+        36,
+        35
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 7,
+      "UNIFORM_dev": 0.820035,
+      "UNIFORM_test": 0.762105,
+      "MI_PRIOR_dev": 1.0,
+      "MI_PRIOR_test": 1.0,
+      "positive_rate": 0.05,
+      "top_features": [
+        24,
+        7,
+        27,
+        9
+      ],
+      "true_features": [
+        24,
+        27,
+        7,
+        9
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 8,
+      "UNIFORM_dev": 0.788889,
+      "UNIFORM_test": 0.700097,
+      "MI_PRIOR_dev": 0.969444,
+      "MI_PRIOR_test": 0.970464,
+      "positive_rate": 0.052,
+      "top_features": [
+        13,
+        29,
+        23,
+        38
+      ],
+      "true_features": [
+        29,
+        23,
+        38,
+        13
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 9,
+      "UNIFORM_dev": 0.826087,
+      "UNIFORM_test": 0.792735,
+      "MI_PRIOR_dev": 1.0,
+      "MI_PRIOR_test": 1.0,
+      "positive_rate": 0.064,
+      "top_features": [
+        1,
+        16,
+        23,
+        3
+      ],
+      "true_features": [
+        1,
+        23,
+        3,
+        16
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 10,
+      "UNIFORM_dev": 0.833333,
+      "UNIFORM_test": 0.824153,
+      "MI_PRIOR_dev": 1.0,
+      "MI_PRIOR_test": 1.0,
+      "positive_rate": 0.056,
+      "top_features": [
+        37,
+        8,
+        20,
+        22
+      ],
+      "true_features": [
+        20,
+        22,
+        37,
+        8
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 11,
+      "UNIFORM_dev": 0.8,
+      "UNIFORM_test": 0.796137,
+      "MI_PRIOR_dev": 1.0,
+      "MI_PRIOR_test": 1.0,
+      "positive_rate": 0.068,
+      "top_features": [
+        28,
+        3,
+        2,
+        0
+      ],
+      "true_features": [
+        3,
+        2,
+        28,
+        0
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 12,
+      "UNIFORM_dev": 0.82337,
+      "UNIFORM_test": 0.837259,
+      "MI_PRIOR_dev": 0.961957,
+      "MI_PRIOR_test": 0.972163,
+      "positive_rate": 0.066,
+      "top_features": [
+        11,
+        39,
+        16,
+        1
+      ],
+      "true_features": [
+        39,
+        11,
+        16,
+        1
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 13,
+      "UNIFORM_dev": 0.827957,
+      "UNIFORM_test": 0.70814,
+      "MI_PRIOR_dev": 0.983871,
+      "MI_PRIOR_test": 0.966457,
+      "positive_rate": 0.046,
+      "top_features": [
+        6,
+        29,
+        24,
+        28
+      ],
+      "true_features": [
+        29,
+        24,
+        28,
+        6
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 14,
+      "UNIFORM_dev": 0.820312,
+      "UNIFORM_test": 0.684836,
+      "MI_PRIOR_dev": 1.0,
+      "MI_PRIOR_test": 1.0,
+      "positive_rate": 0.066,
+      "top_features": [
+        7,
+        10,
+        26,
+        32
+      ],
+      "true_features": [
+        10,
+        32,
+        26,
+        7
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 15,
+      "UNIFORM_dev": 0.954315,
+      "UNIFORM_test": 0.638111,
+      "MI_PRIOR_dev": 0.984772,
+      "MI_PRIOR_test": 0.686223,
+      "positive_rate": 0.062,
+      "top_features": [
+        1,
+        33,
+        18,
+        12
+      ],
+      "true_features": [
+        1,
+        16,
+        33,
+        12
+      ],
+      "top_hits": 3
+    },
+    {
+      "seed": 16,
+      "UNIFORM_dev": 0.904145,
+      "UNIFORM_test": 0.856342,
+      "MI_PRIOR_dev": 0.974093,
+      "MI_PRIOR_test": 0.963283,
+      "positive_rate": 0.074,
+      "top_features": [
+        19,
+        6,
+        38,
+        36
+      ],
+      "true_features": [
+        36,
+        19,
+        38,
+        6
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 17,
+      "UNIFORM_dev": 0.824944,
+      "UNIFORM_test": 0.678347,
+      "MI_PRIOR_dev": 0.971503,
+      "MI_PRIOR_test": 0.966809,
+      "positive_rate": 0.066,
+      "top_features": [
+        9,
+        39,
+        13,
+        10
+      ],
+      "true_features": [
+        9,
+        13,
+        10,
+        39
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 18,
+      "UNIFORM_dev": 0.817376,
+      "UNIFORM_test": 0.781968,
+      "MI_PRIOR_dev": 0.981383,
+      "MI_PRIOR_test": 0.969828,
+      "positive_rate": 0.072,
+      "top_features": [
+        7,
+        3,
+        2,
+        19
+      ],
+      "true_features": [
+        2,
+        7,
+        19,
+        3
+      ],
+      "top_hits": 4
+    },
+    {
+      "seed": 19,
+      "UNIFORM_dev": 0.869565,
+      "UNIFORM_test": 0.79426,
+      "MI_PRIOR_dev": 0.967391,
+      "MI_PRIOR_test": 0.965116,
+      "positive_rate": 0.054,
+      "top_features": [
+        11,
+        30,
+        10,
+        18
+      ],
+      "true_features": [
+        11,
+        18,
+        10,
+        30
+      ],
+      "top_hits": 4
+    }
+  ],
+  "reading": "Condition #1: a learned prior should find what uniform search cannot. MI_PRIOR is a fixed prior given the dev data; beating UNIFORM is a prior-learning gain, not yet compounding beyond the strongest fixed prior.",
+  "limitations": [
+    "synthetic Boolean needle",
+    "depth-4 trees",
+    "no external reproduction"
+  ],
+  "model_calls": 0
+}

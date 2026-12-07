@@ -1,0 +1,103 @@
+{
+  "schema": "cain42.ksr49.program_search.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "design": {
+    "slots": 4,
+    "prototypes": 12,
+    "gens": 5,
+    "n_per_arm_per_gen": 16,
+    "eval_gens": 2,
+    "test_worlds": 4,
+    "test_salt": "ksr49-test-2026-12-05"
+  },
+  "curves": {
+    "UNIFORM": [
+      0.800097,
+      0.866373,
+      0.866373,
+      0.866373,
+      0.866373
+    ],
+    "CEM": [
+      0.866373,
+      0.866373,
+      0.866373,
+      0.866373,
+      0.866373
+    ]
+  },
+  "per_gen": [
+    {
+      "gen": 0,
+      "n_per_arm": 16,
+      "cum": 16,
+      "uniform_train": 0.854111,
+      "cem_train": 0.852122,
+      "uniform_test": 0.800097,
+      "cem_test": 0.866373
+    },
+    {
+      "gen": 1,
+      "n_per_arm": 16,
+      "cum": 32,
+      "uniform_train": 0.886905,
+      "cem_train": 0.886905,
+      "uniform_test": 0.866373,
+      "cem_test": 0.866373
+    },
+    {
+      "gen": 2,
+      "n_per_arm": 16,
+      "cum": 48,
+      "uniform_train": 0.857407,
+      "cem_train": 0.857407,
+      "uniform_test": 0.866373,
+      "cem_test": 0.866373
+    },
+    {
+      "gen": 3,
+      "n_per_arm": 16,
+      "cum": 64,
+      "uniform_train": 0.797554,
+      "cem_train": 0.788043,
+      "uniform_test": 0.866373,
+      "cem_test": 0.866373
+    },
+    {
+      "gen": 4,
+      "n_per_arm": 16,
+      "cum": 80,
+      "uniform_train": 0.841667,
+      "cem_train": 0.816667,
+      "uniform_test": 0.866373,
+      "cem_test": 0.866373
+    }
+  ],
+  "final_programs": {
+    "UNIFORM": "program(mine_again(6), mine(16), mine_again(6), mine(12))",
+    "CEM": "program(mine(8), mine_again(4), mine(16), mine(16))"
+  },
+  "final_train": {
+    "UNIFORM": 0.886905,
+    "CEM": 0.886905
+  },
+  "final_test_contrast": {
+    "n": 4,
+    "mean_diff": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "mde80": 0.0,
+    "status": "INFORMATIVE_NULL"
+  },
+  "reading": "CEM vs uniform at matched cumulative evaluations. A win is a search-efficiency gain from the learned program prior; a tie means the prior adds nothing at this budget.",
+  "limitations": [
+    "constructed permutation substrate",
+    "declared program grammar",
+    "small evaluation budget",
+    "no external reproduction"
+  ],
+  "wall_clock_s": 133.75,
+  "model_calls": 0
+}

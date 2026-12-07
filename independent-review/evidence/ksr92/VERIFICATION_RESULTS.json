@@ -1,0 +1,82 @@
+{
+ "ok": true,
+ "n_checks": 15,
+ "n_passed": 15,
+ "checks": [
+  {
+   "check": "manifest_hashes",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no_unlisted_files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "merkle_root",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "prereg_hash_bound",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "salt_commitment",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "all_arms_all_seeds",
+   "ok": true,
+   "detail": "{'NO_SHARING': 20, 'TASK_SPECIFIC_FIT': 20, 'HUMAN_SHARED_MODEL': 20, 'RANDOM_SHARED_MODEL': 20, 'SHUFFLED_TASKS': 20, 'SHUFFLED_ARGUMENTS': 20, 'NO_LATENT_MAPPING': 20, 'NO_SYMMETRY_SEARCH': 20, 'NO_INVARIANCE_LEARNING': 20, 'FROZEN_DISCOVERY': 20, 'RESET_DISCOVERY': 20, 'COMPUTE_MATCHED_NONRECURSI"
+  },
+  {
+   "check": "all_generations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "paired_tests_recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "reliability_recomputed",
+   "ok": true,
+   "detail": "(0.014285714285714285, 0.015714285714285715)"
+  },
+  {
+   "check": "orbit_analysis_recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "identity_verdict_follows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "verdicts_follow_from_tests",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "external_pending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "status_line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "zero_model_calls",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

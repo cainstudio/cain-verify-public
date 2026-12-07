@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.release_key.v1",
+ "key_id": "cain42-auditor-kit-release-2026-10",
+ "algorithm": "ed25519",
+ "public_key_b64": "XhK+pwJlsTymjoA8rnJBiGP344rTKK1qD5xTtbkbZlY=",
+ "fingerprint_sha256": "d0f5f17ca2be05600042f4dd336b8e9a55f58ef14c83dc717f13bfb85e0afa20",
+ "created_at_utc": "2026-10-11T03:25:10Z",
+ "expires_at_utc": "2027-10-11T03:25:10Z",
+ "purpose": "signs CAIN-42 auditor-kit release manifests only",
+ "supersedes": {
+  "key_id": "cain-root-release-key-2026",
+  "public_key_b64": "n8Pgu+TSnO0D81myJKzkVxM2GBJl4rivPM1oiFrhihw=",
+  "fingerprint_sha256": "5267e3f5adeb028afd261e655c0515db206a2a182296acdb01577c0d0358b6bc",
+  "reason": "private key not locatable by the owner on 2026-10-11; it cannot sign new releases",
+  "continuity": "NOT_CRYPTOGRAPHICALLY_PROVEN: the old key did not (could not) sign this new key"
+ },
+ "custody": "single Ed25519 key in a 0600 PEM file on the operator host; no HSM, no threshold, no transparency log"
+}

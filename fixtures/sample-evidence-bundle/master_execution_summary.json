@@ -1,0 +1,12 @@
+{
+  "generation": "CAIN 14.0 THE AGENTIC TRUST INTELLIGENCE ENGINE",
+  "execution_epoch": "2026-09-14T17:15:38.614652+00:00",
+  "cluster_nodes_reachable": "5/5",
+  "invariants_passed": "200/200",
+  "canonical_invariant_hash": "75a1c0a79e5e3dfd6f07ca86410b0cdbad1d22c68ec8d9700b3a5337c91ab623",
+  "redteam_vectors_blocked": "120/120",
+  "frontier_knowledge_hash": "28264f3f5916f5e3db907cc89f7577537f4dc21503f431b24b569fc0b1308fee",
+  "claims_count": 8,
+  "meta_assurance_detected": "8/8",
+  "overall_verdict": "NOMINAL_FULL_COMPLIANCE"
+}

@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.ksr83.lineage_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-06T12:24:48.798817+00:00",
+ "ksr80": {
+  "completed": [
+   "forensic reconstruction",
+   "separate 20x16 portfolio track (internal PASS)",
+   "four-domain open-synthesis engine built"
+  ],
+  "failed": [
+   "30x20 open-synthesis confirm terminated with no raw lineages after 20 min"
+  ],
+  "scientific_question_left_open": "can an evolving meta-portfolio beat a frozen one?",
+  "result_used_here": "META_FROZEN beat the evolving portfolio -> informative null"
+ },
+ "ksr81": {
+  "completed": [
+   "40 seeds x 12 generations x 13 arms",
+   "7 preregistered contrasts",
+   "seal OMEGA-000002015"
+  ],
+  "headline": {
+   "P1_vs_no_inheritance": 0.256,
+   "P3_failure_directed": 0.185,
+   "P5_meta_vs_frozen": 0.0,
+   "meta_headroom": 0.0
+  },
+  "structural_limits": [
+   "novelty = not a depth-1 atom (still inside the base closure at depth>1)",
+   "held-out 'unsolvable' tasks were not certified impossible",
+   "transfer at ceiling for all arms"
+  ]
+ },
+ "ksr82": {
+  "completed": [
+   "design v0",
+   "calibration 10 seeds",
+   "G0a FAIL -0.003 on completion x pooling"
+  ],
+  "blocked": [
+   "confirmatory never frozen, never run"
+  ],
+  "design_contribution_used": [
+   "exact outside-closure certificates",
+   "held-out impossible tasks",
+   "pre-freeze headroom / ceiling / feasibility gates"
+  ]
+ },
+ "ksr83": {
+  "started_from": "ksr82 design + ksr82 calibration",
+  "implemented": [
+   "probe-allocation axis (design S4, previously unimplemented)",
+   "certified out-of-closure admission",
+   "10-arm confirmatory",
+   "record-level offline verifier",
+   "live interactive portal"
+  ],
+  "gates": {
+   "G0a_headroom": {
+    "value": 0.0069444444444444475,
+    "threshold": 0.1,
+    "pass": false
+   },
+   "G0a_hindsight_headroom": {
+    "value": 0.017361111111111105,
+    "threshold": 0.1,
+    "pass": false,
+    "gated": false
+   },
+   "G0a_transfer_headroom": {
+    "value": -0.020833333333333315,
+    "threshold": 0.1,
+    "pass": false,
+    "gated": false
+   },
+   "G0b_transfer_ceiling": {
+    "value": {
+     "Z7": 0.052083333333333336,
+     "LAT7": 0.4479166666666667,
+     "S3": 0.4270833333333333
+    },
+    "threshold": 0.8,
+    "pass": true
+   },
+   "G0c_feasibility": {
+    "value": "6/6",
+    "threshold": "8/10",
+    "pass": true
+   },
+   "G0d_power": {
+    "event_sd": 0.10553676424449798,
+    "n_required": 3,
+    "pass": true,
+    "gated": false
+   }
+  },
+  "confirmatory": {
+   "seeds": [
+    8100,
+    8101,
+    8102,
+    8103,
+    8104,
+    8105,
+    8106,
+    8107,
+    8108,
+    8109,
+    8110,
+    8111,
+    8112,
+    8113,
+    8114,
+    8115
+   ],
+   "lineages": 160,
+   "arms": [
+    "COMPUTE_2X_NONRECURSIVE",
+    "FULL_RECURSIVE_META",
+    "HUMAN_DESIGNED_META",
+    "META_FROZEN_BEST",
+    "META_FROZEN_DEFAULT",
+    "NO_DIAGNOSIS",
+    "NO_INHERITANCE",
+    "RANDOM_META_CHANGE",
+    "RESET_META",
+    "SHUFFLED_FAILURE_MEMORY"
+   ]
+  }
+ },
+ "duplication_and_staleness": {
+  "duplicated": [
+   "KSR-80/81/82 each re-ran the meta-headroom question on a different procedure space"
+  ],
+  "contradictions_resolved": [
+   "KSR-80 META_FROZEN win vs KSR-81 INVALID_NO_HEADROOM are the same information-limited signature problem, not a contradiction"
+  ],
+  "stale_artifacts": [
+   "artifacts/ksr80 open-track directories contain no raw lineages"
+  ]
+ },
+ "largest_bottleneck": {
+  "statement": "the failure signature does not identify the failure mechanism, and the completion hypothesis space has almost no procedure-level leverage, so no meta-policy can beat the best fixed procedure. Z5 probe success is 0.062 for all 16 procedures; GF2 spans 0.260-0.469 but its signature is shared with Z5/LAT5.",
+  "evidence": "G0a v1 -0.0031 (8 procs), G0a v2 +0.0069 (16 procs), hindsight ceilings 0.216 vs 0.189 and 0.196 vs 0.189",
+  "consequence": "object-level invention, failure-directed learning and inheritance can be tested; second-order meta-improvement cannot be established on this substrate today."
+ }
+}

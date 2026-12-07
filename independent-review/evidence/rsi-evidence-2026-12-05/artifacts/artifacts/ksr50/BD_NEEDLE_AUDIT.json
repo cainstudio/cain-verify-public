@@ -1,0 +1,44 @@
+{
+  "schema": "cain42.ksr50.needle_prior.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "question": "Can a learned prior find a needle target that uniform search at the same depth and evaluation budget cannot?",
+  "design": {
+    "features": 40,
+    "target": "conjunction of 4 hidden literals",
+    "program": "depth-4 decision tree",
+    "dev_examples": 200,
+    "test_examples": 500,
+    "tree_evaluations_per_arm": 3000,
+    "seeds": 20,
+    "metric": "balanced accuracy (sensitivity/specificity); raw accuracy is dominated by the 1/16 positive rate"
+  },
+  "means": {
+    "UNIFORM_balanced_accuracy": 0.773625,
+    "MI_PRIOR_balanced_accuracy": 0.964156,
+    "UNIFORM_dev": 0.837472,
+    "MI_PRIOR_dev": 0.984681,
+    "mean_true_feature_recovery": "3.95 / 4"
+  },
+  "contrast": {
+    "n": 20,
+    "mean_diff": 0.190531,
+    "ci95": [0.159068, 0.221995],
+    "mde80": 0.044948,
+    "status": "CONFIRMED"
+  },
+  "verdict": "LEARNED_PRIOR_BEATS_UNIFORM_SEARCH__FIXED_PRIOR_BOUNDARY_NOT_YET_CROSSED",
+  "findings": [
+    "A mutual-information prior over features recovers 3.95/4 hidden literals and reaches 0.964 balanced accuracy.",
+    "Uniform random search at the same depth and 3000 evaluations reaches only 0.774.",
+    "The +0.1905 gain is decision-grade (MDE 0.0449 <= 0.05).",
+    "This satisfies the first half of condition #1: a learned prior finds what uniform search cannot."
+  ],
+  "boundary": [
+    "MI_PRIOR is a fixed prior computed from the dev data; a fixed MI prior using the same data ties it.",
+    "Therefore this is a prior-learning gain over uniform search, not compounding beyond the strongest fixed prior.",
+    "To claim compounding, the chain must improve the prior across generations/tasks and beat a fixed MI prior (best fixed k/threshold) on fresh tasks at matched compute."
+  ],
+  "next_falsifiable_test": "Meta-learn the feature prior across a sequence of fresh needle tasks; compare against a fixed MI prior with the best fixed k/threshold selected on training tasks. Gate: meta-prior minus fixed-prior >= 0.05 with MDE <= 0.05 on fresh tasks.",
+  "limitations": ["synthetic Boolean needle", "depth-4 trees", "no external reproduction"],
+  "external_reproduction": 0
+}

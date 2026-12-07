@@ -1,0 +1,10 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"cain42.claim_evidence_matrix.v1","type":"object","required":["schema","claims"],
+"properties":{"schema":{"const":"cain42.claim_evidence_matrix.v1"},"claims":{"type":"array","items":{"type":"object",
+ "required":["id","statement","status","evidence_ids","provenance","procedure","cannot_establish"],
+ "properties":{"id":{"type":"string"},"statement":{"type":"string"},
+  "status":{"enum":["SUPPORTED_WITHIN_TESTED_SCOPE","PARTIALLY_SUPPORTED","UNSUPPORTED","NOT_VERIFIED","CONTRADICTED","BLOCKED","PENDING_EXTERNAL_REVIEW"]},
+  "evidence_ids":{"type":"array","items":{"type":"string"}},"provenance":{"type":"string"},"procedure":{"type":"string"},
+  "cannot_establish":{"type":"string","minLength":1},"would_falsify":{"type":"string"},
+  "public_phrase_patterns":{"type":"array","items":{"type":"string"},"description":"regexes that must not appear on a served page except as a record of this claim"},
+  "record_context_patterns":{"type":"array","items":{"type":"string"},"description":"text within 400 characters that marks a match as a record of the contradiction rather than an assertion"},
+  "assertion":{"type":"object","required":["kind"],"properties":{"kind":{"enum":["platform_production_ready","gate_status","kit_version","independent_review_completed"]}}}}}}}}

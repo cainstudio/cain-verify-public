@@ -1,0 +1,298 @@
+{
+ "schema": "cain42.ksr48.program_improver.rows.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "mode": "smoke",
+ "exploratory": true,
+ "readiness_at_start": {
+  "readiness": "BLOCKED",
+  "blockers": [
+   "load 89.0 on 8 cores (11.1x oversubscribed)",
+   "swap exhausted (0.40/15.7 GiB free)"
+  ]
+ },
+ "salts": [
+  "ksr48p-smoke-2026-12-05"
+ ],
+ "sizes": {
+  "salts": 1,
+  "worlds": 1,
+  "gens": 1,
+  "eval_gens": 1,
+  "candidates": 1
+ },
+ "arms": [
+  "PROGRAM",
+  "RANDOM_COMMITTED",
+  "FIXED_G0"
+ ],
+ "sesoi": 0.05,
+ "model_calls": 0,
+ "rows": [
+  {
+   "arm": "PROGRAM",
+   "salt": "ksr48p-smoke-2026-12-05",
+   "world_id": 0,
+   "generations": 1,
+   "eval_gens": 1,
+   "curve_fresh": [
+    0.533333
+   ],
+   "curve_fixed": [
+    0.846154
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.533333,
+   "final_fixed": 0.846154,
+   "gen_gain_fresh": 0.0,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 4,
+   "meta_units": 4,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.181818,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.533333,
+     "fixed": 0.846154
+    }
+   ]
+  },
+  {
+   "arm": "RANDOM_COMMITTED",
+   "salt": "ksr48p-smoke-2026-12-05",
+   "world_id": 0,
+   "generations": 1,
+   "eval_gens": 1,
+   "curve_fresh": [
+    0.666667
+   ],
+   "curve_fixed": [
+    0.961538
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.666667,
+   "final_fixed": 0.961538,
+   "gen_gain_fresh": 0.0,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 4,
+   "meta_units": 4,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), mine(20;verify=False), ir(160), trim(128))",
+     "incumbent_score": 0.181818,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.666667,
+     "fixed": 0.961538
+    }
+   ]
+  },
+  {
+   "arm": "FIXED_G0",
+   "salt": "ksr48p-smoke-2026-12-05",
+   "world_id": 0,
+   "generations": 1,
+   "eval_gens": 1,
+   "curve_fresh": [
+    0.533333
+   ],
+   "curve_fixed": [
+    0.807692
+   ],
+   "final_program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+   "final_program_root": "17e06ed0a7199ef2e440a687e84048df4e353a80d92aa5525600b3f86ae6e6c3",
+   "final_fresh": 0.533333,
+   "final_fixed": 0.807692,
+   "gen_gain_fresh": 0.0,
+   "gen_gain_fixed": 0.0,
+   "admitted": 0,
+   "program_evals": 4,
+   "meta_units": 4,
+   "archive_root": "4e96d78e06d31717b7c9c754645e993136a89e2c52592e07e99b5de016685d07",
+   "archive": [
+    {
+     "root": "17e06ed0a7199ef2",
+     "score": 0.0,
+     "generation": 0,
+     "kind": "seed",
+     "program": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))"
+    }
+   ],
+   "history": [
+    {
+     "gen": 1,
+     "incumbent": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "kept": "program(mine(16), mine_again(6), pairs(8), ir(160), trim(128))",
+     "incumbent_score": 0.181818,
+     "adopted": false,
+     "adopted_root": null,
+     "yield": 0.0,
+     "fresh": 0.533333,
+     "fixed": 0.807692
+    }
+   ]
+  }
+ ],
+ "analysis": {
+  "per_arm": {
+   "FIXED_G0": {
+    "n": 1,
+    "fresh_mean_final": 0.533333,
+    "fixed_mean_final": 0.807692,
+    "admitted_mean": 0.0,
+    "meta_units_mean": 4.0
+   },
+   "PROGRAM": {
+    "n": 1,
+    "fresh_mean_final": 0.533333,
+    "fixed_mean_final": 0.846154,
+    "admitted_mean": 0.0,
+    "meta_units_mean": 4.0
+   },
+   "RANDOM_COMMITTED": {
+    "n": 1,
+    "fresh_mean_final": 0.666667,
+    "fixed_mean_final": 0.961538,
+    "admitted_mean": 0.0,
+    "meta_units_mean": 4.0
+   }
+  },
+  "hypotheses": [
+   {
+    "n": 1,
+    "mean_diff": 0.0,
+    "sd_diff": 0.0,
+    "se": 0.0,
+    "t": 0.0,
+    "df": 0,
+    "p": 1.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": Infinity,
+    "n_required_sesoi": 1,
+    "id": "H1_PROGRAM_VS_FIXED_FRESH",
+    "treatment": "PROGRAM",
+    "control": "FIXED_G0",
+    "metric": "final_fresh",
+    "sesoi": 0.05,
+    "direction": ">",
+    "holm_p": 1.0,
+    "status": "UNDERPOWERED"
+   },
+   {
+    "n": 1,
+    "mean_diff": -0.13333400000000006,
+    "sd_diff": 0.0,
+    "se": 0.0,
+    "t": 0.0,
+    "df": 0,
+    "p": 0.0,
+    "ci95": [
+     -0.13333400000000006,
+     -0.13333400000000006
+    ],
+    "mde80": Infinity,
+    "n_required_sesoi": 1,
+    "id": "H2_PROGRAM_VS_RANDOM_FRESH",
+    "treatment": "PROGRAM",
+    "control": "RANDOM_COMMITTED",
+    "metric": "final_fresh",
+    "sesoi": 0.05,
+    "direction": ">",
+    "holm_p": 1.0,
+    "status": "UNDERPOWERED"
+   },
+   {
+    "n": 1,
+    "mean_diff": 0.0,
+    "sd_diff": 0.0,
+    "se": 0.0,
+    "t": 0.0,
+    "df": 0,
+    "p": 1.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": Infinity,
+    "n_required_sesoi": 1,
+    "id": "H3_PROGRAM_VS_FIXED_GAIN",
+    "treatment": "PROGRAM",
+    "control": "FIXED_G0",
+    "metric": "gen_gain_fixed",
+    "sesoi": 0.05,
+    "direction": ">",
+    "holm_p": 1.0,
+    "status": "UNDERPOWERED"
+   }
+  ],
+  "h1": {
+   "n": 1,
+   "mean_diff": 0.0,
+   "sd_diff": 0.0,
+   "se": 0.0,
+   "t": 0.0,
+   "df": 0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": Infinity,
+   "n_required_sesoi": 1,
+   "id": "H1_PROGRAM_VS_FIXED_FRESH",
+   "treatment": "PROGRAM",
+   "control": "FIXED_G0",
+   "metric": "final_fresh",
+   "sesoi": 0.05,
+   "direction": ">",
+   "holm_p": 1.0,
+   "status": "UNDERPOWERED"
+  },
+  "kill_criterion": {
+   "question": "does the program space beat the best fixed operator?",
+   "supported": false,
+   "verdict": "UNDERPOWERED"
+  }
+ },
+ "wall_clock_s": 27.89,
+ "limits": [
+  "program space composes declared mechanisms; it does not invent a primitive",
+  "same substrate family (perm_deep); within-family generalisation only",
+  "selection uses dev_a; endpoints use dev_b / fresh salt",
+  "no external reproduction"
+ ]
+}

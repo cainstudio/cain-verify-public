@@ -1,0 +1,12 @@
+{
+  "schema": "cain42.ksr40.bd.failure_memory.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "status": "NOT_IMPLEMENTED",
+  "preserved": [
+    "KSR-39 regime-shift headroom 0.0000",
+    "KSR-39 typed cap32 headroom 0.0677",
+    "KSR-40 shared-budget permutation headroom 0.0521",
+    "KSR-40 selection chain vs best fixed portfolio: INFORMATIVE_NULL",
+    "KSR-40 high-noise selection chain vs best fixed portfolio: 0.0"
+  ]
+}

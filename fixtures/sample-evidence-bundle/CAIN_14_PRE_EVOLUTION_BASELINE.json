@@ -1,0 +1,156 @@
+{
+  "assumptions": [
+    "ED25519_HARDNESS",
+    "SHA256_SECOND_PREIMAGE_RESISTANCE",
+    "BFT_QUORUM_INTERSECTION_Q_GE_3",
+    "WAN_LATENCY_LT_2000MS",
+    "DOCKER_CONTAINER_ISOLATION",
+    "UFW_NETFILTER_ENFORCEMENT"
+  ],
+  "baseline_digest": "745341cb5e3c75faa5ca8829c12727d07edb170f699332c0178e743d0e2ef8dc",
+  "baseline_name": "CAIN_14_PRE_EVOLUTION_BASELINE",
+  "cain13_verification_bundle_hashes": {
+    "CAIN-13-ADAPTATION-SANDBOX.md": "68ebb3a172b91044797f6d563082d5e1c8b96ebe125759c4fcb801371f18ec30",
+    "CAIN-13-ADVERSARIAL-SUITE.md": "8ef43acf7311d117ae71d5dce82c09963e7c5927c1b56376a83294640a5fbb50",
+    "CAIN-13-ASSUMPTION-REGISTRY.md": "926f1094e886102fbb42421bd2a015772f6ddcbaa9e7dc279070f3d0d292c1d0",
+    "CAIN-13-CHANGE-MODEL.md": "739682d8a36cbb3c74057fde6d92acdf21932a647bccc6c7436746b6e4dc851f",
+    "CAIN-13-DIFFERENTIAL-VERIFICATION.md": "537bbcd2d271145be5f238e1be3896a233e78f719e7c4c035037d6e575f45b94",
+    "CAIN-13-INVARIANTS.md": "8133f51083bea3fd5c0e5598cbd1442d33dc677f90d55365ab8c087de4af5b80",
+    "CAIN-13-SAFE-ROLLBACK.md": "bd6a5f7a81aee66f967aff3b102034d2fac62b385d751664ada3e619645e521d",
+    "CAIN-13-TRUST-ADAPTATION.md": "f38437ca3a08e734e0e23fc5e57042219e196f60b99c7ddb11c40d6f0b5c828c",
+    "CAIN_13_PRE_EVOLUTION_BASELINE.json": "33845eb17bab639cfb85134906dd37845ca0f4bed748d86db7901cc20784489d",
+    "cain_13_adaptation_certificate.json": "07bc1460d888161f017fcf060892995985e6908335a93f858f9b1d56fb6502ec",
+    "cain_13_claims.json": "23f6ca53bf5ad01c4b1c9792205f8faf03d884224db7bb08760a806f87fe4964",
+    "cain_13_trust_adaptation_proof.json": "dc443e4c2afab44065fe7452afea6e848ed31b923b10e13b94c8591efa33d547",
+    "cain_13_witness_record.json": "faf4647e8d01c8fc84f3ff9654925206163af0da9eb8e8369b0a5f451dc98480",
+    "master_execution_summary.json": "e8c55ae1ac7764bd8084b4e142bbc3eef5c13a10e2cb2b18e46c43c87c529c31"
+  },
+  "canonical_date": "2026-09-14T15:00:00Z",
+  "cluster13_source_hashes": {
+    "cain_adaptation_certificates_13.py": "6d74c44e62e4279dd3c0cc96d9f54e1e0366e5d839a00b1d0ab6719ac296ab23",
+    "cain_adaptation_cli.py": "703a75db02ecdbda361d8aeef24c30f914aa28cd783cb9ef37fd264a4ee3f84f",
+    "cain_adaptation_planner_13.py": "f64b5cf84ba55cabe6fc099c988cde381b4c7ef0b1bf26a2042715f75b8666e0",
+    "cain_adaptation_sandbox_13.py": "76fead25a826491ff446ad3c74c1bf32bc83e4aa6cdae64ef069a5799e60be03",
+    "cain_adaptive_state_machine_13.py": "b717db4fb0076a352f07ba3552467d1d4bf22a65afcf5c16fb47ed69e050c27a",
+    "cain_adversarial_adaptation_13.py": "b02f7c3eaf1908c2991118774e303a8d17a34e4943d9fc5cc2b289b3ef78df6f",
+    "cain_adversarial_suite_13.py": "1eafe8a6713adccce9c032c627a69e14dff3bf615134c5baf9ce7345216a37ad",
+    "cain_assumption_registry_13.py": "4f46a546221b290b0225bcab526c3bacb7c943caa1966ec004d059aa884e8cfa",
+    "cain_causal_attribution_13.py": "250a1b6fc9ca6e36464a7539112e516efa5a1d55fdf9dccd4e5e057285bac21c",
+    "cain_certificate_invalidation_13.py": "7f74908a66f6f5aebac8bbf99753f447b148b2d894495beffc34a0c3fddf5fe1",
+    "cain_change_detection_13.py": "683fcf829efebcd0c0632fe5a7f33a2752ee695ebd7675366023d23c5652cf6f",
+    "cain_change_witness_13.py": "43b91c2ab4f6531014213f6f05d8fc6ead6a2150ca350d0521f1ae34449ab546",
+    "cain_claim_scope_13.py": "950f2fb9b503ebe10ca6ed704ffac599a7c8dbd66c588ba3f6c5465a7ade7111",
+    "cain_continuous_monitor_13.py": "d9406e24fd3fd7039e771af691430ee8846cec8718fa96279e390bf904810ddf",
+    "cain_differential_verifier_13.py": "baa4021eec2f595d751613925600ba33bbc6814e70a6e74a18d74f5c2dc10033",
+    "cain_enforcement_path_validator_13.py": "bdb677e23edfea4b5ffd2cb29ec81f351e48202074f55d4cd183f1c8a676c4c6",
+    "cain_external_witness_13.py": "85c8dbfb313d28e7de733a45341492d80fd374879c269521f0b0d1e2982126d4",
+    "cain_model_tool_governance_13.py": "64d41fc70c3dc891206165cc26017396e56c24df5939b82e4b1fce08d5b6eb25",
+    "cain_post_change_reattestation_13.py": "e96fc5c95aca59036264a5a38aceb39769bf4cb7951b4cd23d66707179a76784",
+    "cain_safe_rollback_13.py": "794ad9102504bd90caa5884f5fd3e3ed76a64885bd201f637b9002dbe466add6",
+    "cain_trust_adaptation_13_engine.py": "10fbf8a6d114d899fafc49fed8107b2cb92ec7a2151af2519c8deecc00a7a3ff",
+    "cain_trust_adaptation_13_kernel.py": "f8909b74f88f3b6884d4bb7057826f3a73cee50d044cc4753ec065ab6011ade1",
+    "cain_trust_impact_13.py": "28fd58b7105c4d7b65475564924c523e40c989e2c98e0ea8382f1c1c539cd9ac",
+    "cain_verifier_d_13.py": "c3046a48a4cf20bbf33936c7230987c707089e8f57ce05895781a8a99edd4d80",
+    "forensic_baseline_13.py": "642851b0522f65466dddd1973af44cda8d3859dd8a8e3990affa571303521931",
+    "generate_canonical_artifacts_13.py": "d469e67ddfa82802d7c00d6d41b094fd332d6eb0f546fbf2b8acc3f15a35b754",
+    "standalone_verifier_13.py": "0c8ee8582db78fcc36839985d16bb974c2583ad594589d241d8c41a08ff0af2f"
+  },
+  "docker_containers": [
+    "271dca0f133b|traefik:v3.2|cain-traefik|Up 38 hours|",
+    "e2a0dcc14703|3e1aa7f0ca1d|cain-node|Up 5 hours|0.0.0.0:7946->7946/tcp, [::]:7946->7946/tcp, 0.0.0.0:8420->8420/tcp, [::]:8420->8420/tcp"
+  ],
+  "generated_timestamp": "2026-09-14T15:01:34.990776+00:00",
+  "git_state": {
+    "commit_head": "56ede5a8cc354cac88a2a99ef2cbd84ba8fde5f2",
+    "tags": [
+      "cain-12-final-checkpoint",
+      "cain-13-evolution-complete",
+      "cain-13-final-checkpoint"
+    ]
+  },
+  "invariants_13": {
+    "canonical_hash": "89061e9a0294d4233056f3be6b4d03876b54808a6fa5b8ea899a1373b2d78ed0",
+    "evaluated_failed": 0,
+    "evaluated_passed": 175,
+    "total_invariants": 175
+  },
+  "listening_ports": [
+    "Netid State  Recv-Q Send-Q       Local Address:Port  Peer Address:PortProcess                                     ",
+    "udp   UNCONN 0      0               127.0.0.54:53         0.0.0.0:*    users:((\"systemd-resolve\",pid=26264,fd=19))",
+    "udp   UNCONN 0      0            127.0.0.53%lo:53         0.0.0.0:*    users:((\"systemd-resolve\",pid=26264,fd=17))",
+    "udp   UNCONN 0      0      45.76.60.231%enp1s0:68         0.0.0.0:*    users:((\"systemd-network\",pid=26325,fd=31))",
+    "tcp   LISTEN 0      4096               0.0.0.0:7946       0.0.0.0:*    users:((\"docker-proxy\",pid=135929,fd=8))   ",
+    "tcp   LISTEN 0      2048               0.0.0.0:8088       0.0.0.0:*    users:((\"python3\",pid=130433,fd=16))       ",
+    "tcp   LISTEN 0      4096            127.0.0.54:53         0.0.0.0:*    users:((\"systemd-resolve\",pid=26264,fd=20))",
+    "tcp   LISTEN 0      512              127.0.0.1:44159      0.0.0.0:*    users:((\"claude\",pid=137717,fd=20))        ",
+    "tcp   LISTEN 0      4096             127.0.0.1:34625      0.0.0.0:*    users:((\"agy\",pid=137383,fd=12))           ",
+    "tcp   LISTEN 0      4096             127.0.0.1:45395      0.0.0.0:*    users:((\"agy\",pid=137383,fd=14))           ",
+    "tcp   LISTEN 0      4096         127.0.0.53%lo:53         0.0.0.0:*    users:((\"systemd-resolve\",pid=26264,fd=18))",
+    "tcp   LISTEN 0      128                0.0.0.0:22         0.0.0.0:*    users:((\"sshd\",pid=26261,fd=6))            ",
+    "tcp   LISTEN 0      4096               0.0.0.0:8420       0.0.0.0:*    users:((\"docker-proxy\",pid=135951,fd=8))   ",
+    "tcp   LISTEN 0      4096                  [::]:7946          [::]:*    users:((\"docker-proxy\",pid=135935,fd=8))   ",
+    "tcp   LISTEN 0      4096                     *:443              *:*    users:((\"traefik\",pid=82255,fd=3))         ",
+    "tcp   LISTEN 0      128                   [::]:22            [::]:*    users:((\"sshd\",pid=26261,fd=7))            ",
+    "tcp   LISTEN 0      4096                     *:80               *:*    users:((\"traefik\",pid=82255,fd=6))         ",
+    "tcp   LISTEN 0      4096                  [::]:8420          [::]:*    users:((\"docker-proxy\",pid=135956,fd=8))"
+  ],
+  "live_cluster_probes": {
+    "node_1_mcpgate": {
+      "latency_ms": 128,
+      "reachable": true,
+      "status_code": 200,
+      "url": "http://149.28.193.50:19023/health"
+    },
+    "node_2_substrate_local": {
+      "latency_ms": 2,
+      "reachable": true,
+      "status_code": 200,
+      "url": "http://127.0.0.1:8420/health"
+    },
+    "node_2_substrate_wan": {
+      "latency_ms": 2,
+      "reachable": true,
+      "status_code": 200,
+      "url": "http://45.76.60.231:8420/health"
+    },
+    "node_3_replica": {
+      "latency_ms": 100,
+      "reachable": true,
+      "status_code": 200,
+      "url": "http://45.76.169.191:8420/health"
+    },
+    "node_4_replica": {
+      "latency_ms": 29,
+      "reachable": true,
+      "status_code": 200,
+      "url": "http://207.246.66.130:8420/health"
+    }
+  },
+  "platform_generation": "CAIN 13.0 -> CAIN 14.0",
+  "systemd_cain_gateway": "active",
+  "ufw_firewall_rules": [
+    "Status: active",
+    "",
+    "     To                         Action      From",
+    "     --                         ------      ----",
+    "[ 1] 22/tcp                     ALLOW IN    Anywhere                  ",
+    "[ 2] 8420/tcp                   ALLOW IN    149.28.193.50             ",
+    "[ 3] 7946/tcp                   ALLOW IN    149.28.193.50             ",
+    "[ 4] 19023/tcp                  ALLOW IN    149.28.193.50             ",
+    "[ 5] 80/tcp                     ALLOW IN    Anywhere                  ",
+    "[ 6] 443/tcp                    ALLOW IN    Anywhere                  ",
+    "[ 7] 8420/tcp                   ALLOW IN    45.76.169.191              # CAIN Peer 45.76.169.191 8420",
+    "[ 8] 7946/tcp                   ALLOW IN    45.76.169.191              # CAIN Peer 45.76.169.191 7946",
+    "[ 9] 8420/tcp                   ALLOW IN    207.246.66.130             # CAIN Peer 207.246.66.130 8420",
+    "[10] 7946/tcp                   ALLOW IN    207.246.66.130             # CAIN Peer 207.246.66.130 7946",
+    "[11] 8420/tcp                   ALLOW IN    45.76.60.231               # CAIN Peer 45.76.60.231 8420",
+    "[12] 7946/tcp                   ALLOW IN    45.76.60.231               # CAIN Peer 45.76.60.231 7946",
+    "[13] 8420/tcp                   ALLOW IN    127.0.0.1                  # CAIN Peer 127.0.0.1 8420",
+    "[14] 7946/tcp                   ALLOW IN    127.0.0.1                  # CAIN Peer 127.0.0.1 7946",
+    "[15] 8420/tcp                   ALLOW IN    172.17.0.0/16              # CAIN Peer 172.17.0.0/16 8420",
+    "[16] 7946/tcp                   ALLOW IN    172.17.0.0/16              # CAIN Peer 172.17.0.0/16 7946",
+    "[17] 22/tcp (v6)                ALLOW IN    Anywhere (v6)             ",
+    "[18] 80/tcp (v6)                ALLOW IN    Anywhere (v6)             ",
+    "[19] 443/tcp (v6)               ALLOW IN    Anywhere (v6)"
+  ]
+}

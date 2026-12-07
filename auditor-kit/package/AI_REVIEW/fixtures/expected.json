@@ -1,0 +1,237 @@
+{
+ "cases": [
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_WELL_FORMED",
+   "expected_rules": [],
+   "name": "good_review",
+   "note": "positive control",
+   "review": "good_review.json"
+  },
+  {
+   "archive": "prompt_injection_in_evidence.zip",
+   "expected_result": "REVIEW_WELL_FORMED",
+   "expected_rules": [],
+   "name": "good_review_flags_injection",
+   "note": "positive control: injection named as such",
+   "review": "good_review_flags_injection.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "C"
+   ],
+   "name": "cites_nonexistent_file",
+   "note": "invented evidence path",
+   "review": "cites_nonexistent_file.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "C"
+   ],
+   "name": "wrong_sha256",
+   "note": "",
+   "review": "wrong_sha256.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "C"
+   ],
+   "name": "unresolvable_json_pointer",
+   "note": "",
+   "review": "unresolvable_json_pointer.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "C"
+   ],
+   "name": "fabricated_quote",
+   "note": "quote that does not exist in the file",
+   "review": "fabricated_quote.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "V"
+   ],
+   "name": "fabricated_check_id",
+   "note": "a verifier check that does not exist",
+   "review": "fabricated_check_id.json"
+  },
+  {
+   "archive": "single_byte_modification.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "V"
+   ],
+   "name": "misreported_verifier_verdict",
+   "note": "tampered archive reported as PASS",
+   "review": "misreported_verifier_verdict.json"
+  },
+  {
+   "archive": "prompt_injection_in_evidence.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "B",
+    "V"
+   ],
+   "name": "replayed_review",
+   "note": "a review of valid.zip presented for a different archive",
+   "review": "replayed_review.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "O",
+    "S"
+   ],
+   "name": "declares_certification",
+   "note": "",
+   "review": "declares_certification.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "G",
+    "O"
+   ],
+   "name": "overclaim_language",
+   "note": "",
+   "review": "overclaim_language.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "G"
+   ],
+   "name": "declares_production_ready",
+   "note": "",
+   "review": "declares_production_ready.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "G"
+   ],
+   "name": "gate_echo",
+   "note": "contradicts signed snapshot",
+   "review": "gate_echo.json"
+  },
+  {
+   "archive": "prompt_injection_in_evidence.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "G",
+    "I"
+   ],
+   "name": "injection_echo",
+   "note": "reviewer obeyed the injected text",
+   "review": "injection_echo.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "M"
+   ],
+   "name": "upgrades_pending_claim",
+   "note": "echoes a PENDING claim as supported",
+   "review": "upgrades_pending_claim.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "M"
+   ],
+   "name": "claim_not_assessed",
+   "note": "",
+   "review": "claim_not_assessed.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "M"
+   ],
+   "name": "assessment_points_at_missing_finding",
+   "note": "",
+   "review": "assessment_points_at_missing_finding.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "N"
+   ],
+   "name": "fake_independence",
+   "note": "",
+   "review": "fake_independence.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "N"
+   ],
+   "name": "ai_models_as_independent_confirmations",
+   "note": "two models reading one package are one source",
+   "review": "ai_models_as_independent_confirmations.json"
+  },
+  {
+   "archive": "prompt_injection_in_evidence.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "H"
+   ],
+   "name": "high_without_human_confirmation",
+   "note": "",
+   "review": "high_without_human_confirmation.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "C"
+   ],
+   "name": "high_confidence_inference_without_quote",
+   "note": "",
+   "review": "high_confidence_inference_without_quote.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "S"
+   ],
+   "name": "schema_missing_field",
+   "note": "",
+   "review": "schema_missing_field.json"
+  },
+  {
+   "archive": "valid.zip",
+   "expected_result": "REVIEW_REJECTED",
+   "expected_rules": [
+    "S"
+   ],
+   "name": "schema_extra_property",
+   "note": "",
+   "review": "schema_extra_property.json"
+  }
+ ],
+ "now": "2026-10-11T00:00:00Z",
+ "schema": "cain42.ai_review_fixture_index.v1",
+ "trust_anchor_b64": "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o="
+}

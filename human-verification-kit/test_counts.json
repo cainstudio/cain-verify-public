@@ -1,0 +1,15 @@
+{
+ "commit": "068b79839a752c633b75dc2a3fe3411fce6724c4",
+ "error": 0,
+ "failed": 0,
+ "label": "TEST_COUNT_ARITHMETIC_VALID (arithmetic only; NOT an independent test-suite pass)",
+ "meaning": {
+  "skipped": "7 tests skipped (framework skips)",
+  "xfailed": "8 expected failures (documented known gaps)"
+ },
+ "passed": 1963,
+ "raw_report": "https://cainstudio.online/proof/bundle/proof-fabric/TEST_MANIFEST.json",
+ "skipped": 7,
+ "tests": 1978,
+ "xfailed": 8
+}

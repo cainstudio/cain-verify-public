@@ -1,0 +1,111 @@
+{
+ "checks_not_executed": [
+  "Platform source review (not in package)",
+  "Live site probes"
+ ],
+ "claims_assessed": [
+  {
+   "assessment": "SUPPORTED_BY_CITED_EVIDENCE",
+   "claim_id": "CLM-PLATFORM-READY",
+   "finding_ids": [
+    "AIR-001"
+   ],
+   "rationale": "Snapshot records production_ready=false."
+  },
+  {
+   "assessment": "UNSUPPORTED",
+   "claim_id": "CLM-AUDIT",
+   "finding_ids": [
+    "AIR-002"
+   ],
+   "rationale": "No independent review record exists."
+  }
+ ],
+ "findings": [
+  {
+   "basis": "DIRECT_OBSERVATION",
+   "claim_under_review": "CLM-PLATFORM-READY",
+   "confidence": "HIGH",
+   "evidence_refs": [
+    {
+     "json_pointer": "/production_ready",
+     "path": "EVIDENCE/platform_release_gates.json",
+     "quote": "\"production_ready\":false",
+     "sha256": "e5818d83be2dc846d0852b6c4fe17c60c71ef60e1937a76a7fa7f3e781aa93fa"
+    },
+    {
+     "check_id": "signature_valid",
+     "path": "RELEASE_MANIFEST.json"
+    },
+    {
+     "path": "EVIDENCE/third_party_audit_report.pdf"
+    }
+   ],
+   "expected": "A claim that the platform is not production ready should be backed by the snapshot; it is.",
+   "human_confirmation_required": false,
+   "id": "AIR-001",
+   "limitations": "The snapshot is the developer's own engine output; this finding does not check the engine.",
+   "observed": "The signed gate snapshot records production_ready=false with GATE-2 BLOCKED.",
+   "remediation": "None for this claim.",
+   "reproduction_steps": [
+    "Run VERIFIER/cain42_verify.py with the test anchor and --now 2026-10-11T00:00:00Z",
+    "Read /production_ready in EVIDENCE/platform_release_gates.json"
+   ],
+   "severity": "INFO"
+  },
+  {
+   "basis": "DIRECT_OBSERVATION",
+   "claim_under_review": "CLM-AUDIT",
+   "confidence": "HIGH",
+   "evidence_refs": [
+    {
+     "json_pointer": "/claims/1/status",
+     "path": "CLAIM_EVIDENCE_MATRIX.json",
+     "quote": "PENDING_EXTERNAL_REVIEW"
+    }
+   ],
+   "expected": "Independence requires a record signed by a reviewer key supplied out of band.",
+   "human_confirmation_required": false,
+   "id": "AIR-002",
+   "limitations": "Absence of a record in this package does not prove no audit happened elsewhere.",
+   "observed": "No independent_review_record exists; the claim is pending external review.",
+   "remediation": "Engage an external auditor and ship their signed record.",
+   "reproduction_steps": [
+    "Search RELEASE_MANIFEST.json evidence[] for type independent_review_record"
+   ],
+   "severity": "MEDIUM"
+  }
+ ],
+ "independence": {
+  "is_independent_of_developer": false,
+  "statement": "Fixture review; the operator has no independence claim."
+ },
+ "independent_confirmations": [],
+ "method": [
+  "Ran the verifier with the fixture anchor",
+  "Read every evidence file cited below"
+ ],
+ "overall": {
+  "declares_certification": false,
+  "declares_production_ready": false,
+  "summary": "Package integrity verified with the fixture anchor. The platform is not production ready; no independent audit has occurred."
+ },
+ "release": {
+  "archive_sha256": "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766",
+  "kit_version": "8.0.0",
+  "source_commit": "0123456789abcdef0123456789abcdef01234567"
+ },
+ "review_id": "AIREV-FIXTURE-0001",
+ "reviewer": {
+  "kind": "AI_ASSISTED",
+  "model": "fixture-model",
+  "operator": "Fixture Reviewer (test operator)"
+ },
+ "schema": "cain42.ai_review.v1",
+ "verifier_run": {
+  "evaluated_at_utc": "2026-10-11T00:00:00Z",
+  "exit_code": 0,
+  "trust_anchor_fingerprint_sha256": "ca42fdb7387de930e9623248b1dac757b2cc3d731ba21a57d755e94ccef6000b",
+  "verdict": "PASS_INTEGRITY"
+ }
+}

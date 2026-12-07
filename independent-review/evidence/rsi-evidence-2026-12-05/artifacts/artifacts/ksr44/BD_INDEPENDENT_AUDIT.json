@@ -1,0 +1,46 @@
+{
+  "schema": "cain42.ksr44.independent_audit.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "audited_artifact": "artifacts/ksr44/KSR44_RESPONSE_ROUTER_CHAIN.json",
+  "generator": "scripts/ksr44/response_router_chain_v2.py",
+  "question": "Does the six-kind, five-operator chain compound beyond the strongest fixed composition?",
+  "fixed_level_means_on_final_suite": {
+    "L0": 0.2840, "L1": 0.3870, "L2": 0.4548, "L3": 0.5564, "L4": 0.6480, "L5": 0.7412
+  },
+  "fixed_rung_steps": {
+    "L1_vs_L0": {"mean_diff": 0.1030, "ci95": [0.0786, 0.1274], "mde80": 0.0349, "status": "CONFIRMED"},
+    "L2_vs_L1": {"mean_diff": 0.0679, "ci95": [0.0568, 0.0790], "mde80": 0.0159, "status": "CONFIRMED"},
+    "L3_vs_L2": {"mean_diff": 0.1016, "ci95": [0.0822, 0.1210], "mde80": 0.0277, "status": "CONFIRMED"},
+    "L4_vs_L3": {"mean_diff": 0.0916, "ci95": [0.0747, 0.1085], "mde80": 0.0242, "status": "CONFIRMED"},
+    "L5_vs_L4": {"mean_diff": 0.0932, "ci95": [0.0759, 0.1104], "mde80": 0.0246, "status": "CONFIRMED"}
+  },
+  "compounding_test": {
+    "contrast": "CHAIN(final) vs FIXED_L5 deployed at generation 0",
+    "n": 576,
+    "chain_mean": 0.7412,
+    "fixed_l5_mean": 0.7412,
+    "mean_diff": 0.0,
+    "ci95": [0.0, 0.0],
+    "mde80": 0.0,
+    "status": "IDENTICAL"
+  },
+  "k44_reported_control": {
+    "best_fixed_component": 0.387066,
+    "note": "this is L1, the first rung, not the strongest fixed composition L5 = 0.7412"
+  },
+  "verdict": "FOUR_REAL_RUNGS__NO_COMPOUNDING_BEYOND_FIXED_COMPOSITION",
+  "findings": [
+    "Each of the five rungs is a real decision-grade capability gain: +0.103, +0.068, +0.102, +0.092, +0.093.",
+    "The chain reliably reaches L5 on all 8 salts and scores exactly the fixed-L5 value (0.7412).",
+    "KSR-44's +0.3325 'chain vs best fixed' is measured against L1 (0.387), the first rung.",
+    "The report's G5 row (0.719, below G4 0.735) does not match the artifact (both 0.7412); the base script has no allocation operator, while v2 does. Documentation/version inconsistency.",
+    "In a finite, stationary, declared mechanism space the best fixed composition is an upper bound on any adaptive chain. The chain reaches it exactly; it does not exceed it."
+  ],
+  "what_would_change_the_verdict": [
+    "An open-ended generative operator space, compared against the best fixed program at equal synthesis depth.",
+    "A non-stationary world where no fixed composition stays optimal, with adaptation speed measured across shifts.",
+    "A sample-efficiency gain at matched compute that no fixed policy can match."
+  ],
+  "limitations": ["constructed payoff-table world", "hand-coded operator ladder", "external reproduction 0"],
+  "preserved_not_deleted": true
+}

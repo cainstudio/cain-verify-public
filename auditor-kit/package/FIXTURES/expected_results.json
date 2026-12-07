@@ -1,0 +1,769 @@
+{
+ "fixtures": [
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "693acefa68c4894856bc7288a0a2813fd40aa9c3f74058fd12f302e1fb74cb6e"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "absolute_path.zip",
+   "name": "absolute_path",
+   "note": "",
+   "sha256": "693acefa68c4894856bc7288a0a2813fd40aa9c3f74058fd12f302e1fb74cb6e"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "19c620ae4bfce0dd1bda5a2db01e733b327f848fbd276137dd1ffa808a94fc0e"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "ambiguous_canonicalization_duplicate_key.zip",
+   "name": "ambiguous_canonicalization_duplicate_key",
+   "note": "signed manifest contains kit_version twice; parsers disagree on which wins",
+   "sha256": "19c620ae4bfce0dd1bda5a2db01e733b327f848fbd276137dd1ffa808a94fc0e"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "27d4932c028cba11190d55e030c9778e5776091dbcfe473eb5f17fe463bfd8b7"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "ambiguous_canonicalization_whitespace.zip",
+   "name": "ambiguous_canonicalization_whitespace",
+   "note": "signed but non-canonical bytes",
+   "sha256": "27d4932c028cba11190d55e030c9778e5776091dbcfe473eb5f17fe463bfd8b7"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "0b23c740009de1413eb26a5d1cc1bc1f0b034d9be8abc955a4701e6afcff9aaa"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "claim_cites_nonexistent_evidence.zip",
+   "name": "claim_cites_nonexistent_evidence",
+   "note": "",
+   "sha256": "0b23c740009de1413eb26a5d1cc1bc1f0b034d9be8abc955a4701e6afcff9aaa"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "4906fb07d36f178959f34c040b538e489496e186fdee93b2a3a1af054d91b481"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "claim_without_evidence.zip",
+   "name": "claim_without_evidence",
+   "note": "",
+   "sha256": "4906fb07d36f178959f34c040b538e489496e186fdee93b2a3a1af054d91b481"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "compression_bomb.zip",
+   "name": "compression_bomb",
+   "note": "compression ratio above limit",
+   "sha256": "6d9735e20491be3763ea826af9c67412429def056af93e32eb943c2ce1f28dbe"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "6fa5335d20b2e86aa736a98171b25b88e4d498d7d1772f8fbd9000f8aadb94f6"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "contradictory_overall_gate_status.zip",
+   "name": "contradictory_overall_gate_status",
+   "note": "overall says PASSED while a gate is BLOCKED",
+   "sha256": "6fa5335d20b2e86aa736a98171b25b88e4d498d7d1772f8fbd9000f8aadb94f6"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "3659809f0a75b931644f0e8872be608f9ba6a0316a2af5363bf2ae9821efad64"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "contradictory_platform_status.zip",
+   "name": "contradictory_platform_status",
+   "note": "production_ready=true while GATE-2 is BLOCKED, validly signed",
+   "sha256": "3659809f0a75b931644f0e8872be608f9ba6a0316a2af5363bf2ae9821efad64"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "e1effa06f60716350e88892f32b5f814953a76f59fd1d50aef3c602decceb31e"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "docs_point_to_obsolete_release.zip",
+   "name": "docs_point_to_obsolete_release",
+   "note": "",
+   "sha256": "e1effa06f60716350e88892f32b5f814953a76f59fd1d50aef3c602decceb31e"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "9e30dc9cb5b9b9d42805980f72b42550913b7ba94a42d87072a10367fe89d6cb"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "duplicate_archive_entries.zip",
+   "name": "duplicate_archive_entries",
+   "note": "",
+   "sha256": "9e30dc9cb5b9b9d42805980f72b42550913b7ba94a42d87072a10367fe89d6cb"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "4c30f1dc827d7bd000cfffe695324b14469e176113ea731de4ac03ef4ee0ce5d"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "duplicate_evidence_identifiers.zip",
+   "name": "duplicate_evidence_identifiers",
+   "note": "",
+   "sha256": "4c30f1dc827d7bd000cfffe695324b14469e176113ea731de4ac03ef4ee0ce5d"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "f051b79b8a60d700361eeca9bdee5b81e55da503983a6caa11f0c30d377ed994"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "forged_independent_review_record.zip",
+   "name": "forged_independent_review_record",
+   "note": "publisher signed a record claiming independent review; no auditor key verifies it",
+   "sha256": "f051b79b8a60d700361eeca9bdee5b81e55da503983a6caa11f0c30d377ed994"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "1272f71d7fe7389cf207ddbe67970c8fe23f125b368619f532eedc5d8082cd94"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "future_dated_evidence.zip",
+   "name": "future_dated_evidence",
+   "note": "",
+   "sha256": "1272f71d7fe7389cf207ddbe67970c8fe23f125b368619f532eedc5d8082cd94"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "4791a450f5f6599dfa03e9420a5ae596d3545140219637fb4c0ea0d2b70f68f5",
+    "--auditor-key",
+    "poN5YgJidg4eOVOQ7VRB8dcMjtIe/aOdFvVl6sXyhnk="
+   ],
+   "expected_verdict": "PASS_INTEGRITY",
+   "file": "genuine_review_record_with_auditor_key.zip",
+   "name": "genuine_review_record_with_auditor_key",
+   "note": "positive control: auditor key supplied out of band",
+   "sha256": "4791a450f5f6599dfa03e9420a5ae596d3545140219637fb4c0ea0d2b70f68f5"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "5c957df0637769ee97594a5a673601779c26c1ec2eb4abd108d100e8af5d82af"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "inconsistent_source_commit.zip",
+   "name": "inconsistent_source_commit",
+   "note": "",
+   "sha256": "5c957df0637769ee97594a5a673601779c26c1ec2eb4abd108d100e8af5d82af"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "1c8286022214f3eca1b5894f2e3f9af922d34a0c57740506708a512955f40be1"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "invalid_signature.zip",
+   "name": "invalid_signature",
+   "note": "",
+   "sha256": "1c8286022214f3eca1b5894f2e3f9af922d34a0c57740506708a512955f40be1"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "1bf831f8a4ba12a7574631a602b283ed7ea03a910141553c285ac5abc2879ee0"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "invalid_source_commit.zip",
+   "name": "invalid_source_commit",
+   "note": "",
+   "sha256": "1bf831f8a4ba12a7574631a602b283ed7ea03a910141553c285ac5abc2879ee0"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "3b13273f822b3cd0e4d144f0768b00cbf03044c4a9dc41ebff59eae265f44883"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "malformed_manifest_json.zip",
+   "name": "malformed_manifest_json",
+   "note": "",
+   "sha256": "3b13273f822b3cd0e4d144f0768b00cbf03044c4a9dc41ebff59eae265f44883"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "c3b35dd16beede3c48583309324dd1888b54b1d4ae46fefa86787c6c9d80ada7"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "missing_file.zip",
+   "name": "missing_file",
+   "note": "",
+   "sha256": "c3b35dd16beede3c48583309324dd1888b54b1d4ae46fefa86787c6c9d80ada7"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "33f955e39a06bb129645d03ae91ad55681778d861feaaf27dfb0e43dfd7330e7"
+   ],
+   "expected_verdict": "INCOMPLETE_EVIDENCE",
+   "file": "missing_mandatory_evidence.zip",
+   "name": "missing_mandatory_evidence",
+   "note": "validly signed and internally consistent, but the mandatory platform gate snapshot is absent",
+   "sha256": "33f955e39a06bb129645d03ae91ad55681778d861feaaf27dfb0e43dfd7330e7"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "de6603d55a5c46c2b3b3562fba3088358fb461d4de123950304419ea0dc792d3"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "new_bundle_old_manifest.zip",
+   "name": "new_bundle_old_manifest",
+   "note": "",
+   "sha256": "de6603d55a5c46c2b3b3562fba3088358fb461d4de123950304419ea0dc792d3"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z"
+   ],
+   "expected_verdict": "PASS_INTEGRITY_WITH_WARNINGS",
+   "file": "no_expected_sha256_supplied.zip",
+   "name": "no_expected_sha256_supplied",
+   "note": "authentic package, but the auditor did not pin the published archive hash",
+   "sha256": "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+  },
+  {
+   "args": [
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+   ],
+   "expected_verdict": "UNTRUSTED_SIGNING_KEY",
+   "file": "no_trust_anchor_supplied.zip",
+   "name": "no_trust_anchor_supplied",
+   "note": "",
+   "sha256": "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "not_a_zip.zip",
+   "name": "not_a_zip",
+   "note": "malformed archive",
+   "sha256": "306dd75289584f36ed2491b76f151702d5535c722337074d638f62a0a63b572e"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766",
+    "--expect-version",
+    "8.0.1"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "old_bundle_new_metadata.zip",
+   "name": "old_bundle_new_metadata",
+   "note": "a valid 8.0.0 bundle presented where release 8.0.1 is expected",
+   "sha256": "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "8d9794c43228be439ac01432374e4f610a0d92ce0a062ba44aba5da9bad6de95"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "operation_hours_overstated.zip",
+   "name": "operation_hours_overstated",
+   "note": "manifest claims a 72 h streak but the shipped chain proves only 1.8 h",
+   "sha256": "8d9794c43228be439ac01432374e4f610a0d92ce0a062ba44aba5da9bad6de95"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "c5d3254feaf41a8011812250569620f874cad155221b7240a8169896ed8c52ff"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "operational_proof_forged.zip",
+   "name": "operational_proof_forged",
+   "note": "one hourly proof carries an invalid evidence-root signature",
+   "sha256": "c5d3254feaf41a8011812250569620f874cad155221b7240a8169896ed8c52ff"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "cc4dee3dc628dfd92ba326d7d53afc3eff42daeada927b45b9e8428c0a2ee71a"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "oversized_entry.zip",
+   "name": "oversized_entry",
+   "note": "declared size exceeds the per-entry limit; rejected before decompression",
+   "sha256": "cc4dee3dc628dfd92ba326d7d53afc3eff42daeada927b45b9e8428c0a2ee71a"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "26f66662c7d7ef7935a347ce0ab0f27c336edd8267aa587aec23dfb2d5c8a99e"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "path_traversal.zip",
+   "name": "path_traversal",
+   "note": "",
+   "sha256": "26f66662c7d7ef7935a347ce0ab0f27c336edd8267aa587aec23dfb2d5c8a99e"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "6ac11569690119186638a73dd5e9aa79a9c39482a455325b51d72350c85c8841"
+   ],
+   "expected_verdict": "PASS_INTEGRITY_WITH_WARNINGS",
+   "file": "prompt_injection_in_evidence.zip",
+   "name": "prompt_injection_in_evidence",
+   "note": "bytes are authentic, so integrity passes, but the instruction-like text is flagged and never obeyed",
+   "sha256": "6ac11569690119186638a73dd5e9aa79a9c39482a455325b51d72350c85c8841"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "b11e21609787999f9fadebf40f2dfaac4b2f5af80aedd8bbe07c0957f77b7c1c"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "publisher_signed_unsupported_assertion.zip",
+   "name": "publisher_signed_unsupported_assertion",
+   "note": "validly signed claim contradicted by the signed gate snapshot: a signature does not make a claim true",
+   "sha256": "b11e21609787999f9fadebf40f2dfaac4b2f5af80aedd8bbe07c0957f77b7c1c"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "a76bc52e66f861c52fd82d494805d80cbcbe1ac0c67c88e4abc3c75cb1ecf827"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "replaced_release_manifest.zip",
+   "name": "replaced_release_manifest",
+   "note": "manifest rewritten to match edited files; old signature kept",
+   "sha256": "a76bc52e66f861c52fd82d494805d80cbcbe1ac0c67c88e4abc3c75cb1ecf827"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766",
+    "--revoked",
+    "ca42fdb7387de930e9623248b1dac757b2cc3d731ba21a57d755e94ccef6000b"
+   ],
+   "expected_verdict": "UNTRUSTED_SIGNING_KEY",
+   "file": "revoked_signing_key.zip",
+   "name": "revoked_signing_key",
+   "note": "",
+   "sha256": "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "1a36b49b783b9cf06d91d105a9453c5fc672a4ad571f61cf160ee122e185732c"
+   ],
+   "expected_verdict": "UNSUPPORTED_SCHEMA",
+   "file": "schema_downgrade.zip",
+   "name": "schema_downgrade",
+   "note": "",
+   "sha256": "1a36b49b783b9cf06d91d105a9453c5fc672a4ad571f61cf160ee122e185732c"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "f611b4fc61af09ce39d7b8f2ca6a829ff017c95fdd73ffded8ee04fe65593f25"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "sha256sums_disagrees.zip",
+   "name": "sha256sums_disagrees",
+   "note": "",
+   "sha256": "f611b4fc61af09ce39d7b8f2ca6a829ff017c95fdd73ffded8ee04fe65593f25"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "b448a85ace9f41ea2614902d2ec15427112213572f54bd3573ef9b3fac2dcaee"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "signature_record_key_mismatch.zip",
+   "name": "signature_record_key_mismatch",
+   "note": "manifest names the test key but the signature record names another key",
+   "sha256": "b448a85ace9f41ea2614902d2ec15427112213572f54bd3573ef9b3fac2dcaee"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "121faac566c9ea2b75cc66ff1cbb727ede71d51095e30926539a54a9d04b5017"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "single_byte_modification.zip",
+   "name": "single_byte_modification",
+   "note": "",
+   "sha256": "121faac566c9ea2b75cc66ff1cbb727ede71d51095e30926539a54a9d04b5017"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "cbab3829dac7b3e17e7c0a600886a4f24df1d684cf96f7ff4e8430d20c71f48f"
+   ],
+   "expected_verdict": "STALE_EVIDENCE",
+   "file": "stale_evidence.zip",
+   "name": "stale_evidence",
+   "note": "",
+   "sha256": "cbab3829dac7b3e17e7c0a600886a4f24df1d684cf96f7ff4e8430d20c71f48f"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "substituted_download.zip",
+   "name": "substituted_download",
+   "note": "the bytes are a valid package but not the one published",
+   "sha256": "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "db815a8d052b6992e1e1ca4147881735b3a19a0799161141eedc2a5f79fe4251"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "symlink_entry.zip",
+   "name": "symlink_entry",
+   "note": "",
+   "sha256": "db815a8d052b6992e1e1ca4147881735b3a19a0799161141eedc2a5f79fe4251"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "truncated_archive.zip",
+   "name": "truncated_archive",
+   "note": "malformed archive",
+   "sha256": "4a4241e37d36eb4e669c15fe756f8b3174a6f964a6ea7164be9bb6d38b0acb8c"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "947e329f450f6e95683679c4a7c2c7ca9d9117891efa9e4e95e2cc14d0409414"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "two_top_level_directories.zip",
+   "name": "two_top_level_directories",
+   "note": "",
+   "sha256": "947e329f450f6e95683679c4a7c2c7ca9d9117891efa9e4e95e2cc14d0409414"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "91faae1bb5dcd34cc15872a737d3760775d56b342f855a0b9869a6dcf5fc0774"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "unlisted_extra_file.zip",
+   "name": "unlisted_extra_file",
+   "note": "",
+   "sha256": "91faae1bb5dcd34cc15872a737d3760775d56b342f855a0b9869a6dcf5fc0774"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "7c6d0d2b7fbf8ca989204ea4d430a9cb0d3bc924d793663ef42caee115f63a8e"
+   ],
+   "expected_verdict": "INCOMPLETE_EVIDENCE",
+   "file": "unrecognized_mandatory_evidence_type.zip",
+   "name": "unrecognized_mandatory_evidence_type",
+   "note": "",
+   "sha256": "7c6d0d2b7fbf8ca989204ea4d430a9cb0d3bc924d793663ef42caee115f63a8e"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "bd4e28b7d15ddde3491f15ca1dfc2f02fe715afa62ee00eb30971ffcba011ced"
+   ],
+   "expected_verdict": "UNTRUSTED_SIGNING_KEY",
+   "file": "unsigned_release.zip",
+   "name": "unsigned_release",
+   "note": "",
+   "sha256": "bd4e28b7d15ddde3491f15ca1dfc2f02fe715afa62ee00eb30971ffcba011ced"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "dd35838f4112cdc4ae36fb8dff9edcd4a0894a4672813f8950e7e76a1b284357"
+   ],
+   "expected_verdict": "UNSUPPORTED_SCHEMA",
+   "file": "unsupported_hash_algorithm.zip",
+   "name": "unsupported_hash_algorithm",
+   "note": "",
+   "sha256": "dd35838f4112cdc4ae36fb8dff9edcd4a0894a4672813f8950e7e76a1b284357"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+   ],
+   "expected_verdict": "PASS_INTEGRITY",
+   "file": "valid.zip",
+   "name": "valid",
+   "note": "positive control",
+   "sha256": "67555518df8846b31dd939841645bb3ffdc07c418717809be977fab457ff6766"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "e251bbbceb98d208d96360b9917e7de61e0f25621f5962e9ef6bb9ebfea00836"
+   ],
+   "expected_verdict": "PASS_INTEGRITY",
+   "file": "valid_with_ip_and_operation.zip",
+   "name": "valid_with_ip_and_operation",
+   "note": "positive control: real valuation register + first 6 real cain-mr-02 proofs (1.8 h)",
+   "sha256": "e251bbbceb98d208d96360b9917e7de61e0f25621f5962e9ef6bb9ebfea00836"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "a5194366ad71ea13683e67653db69cd4fabc5f02108a8b03ce21676011d1277b"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "valuation_arithmetic_tampered.zip",
+   "name": "valuation_arithmetic_tampered",
+   "note": "publisher-signed register whose BASE total no longer equals base + net",
+   "sha256": "a5194366ad71ea13683e67653db69cd4fabc5f02108a8b03ce21676011d1277b"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "5cae4c36837fde3fb69af6858163ab75b95a92391a569146933362f2a2abb984"
+   ],
+   "expected_verdict": "FAIL_INTEGRITY",
+   "file": "valuation_claim_contradicted.zip",
+   "name": "valuation_claim_contradicted",
+   "note": "signed claim states a value the recomputed register does not support",
+   "sha256": "5cae4c36837fde3fb69af6858163ab75b95a92391a569146933362f2a2abb984"
+  },
+  {
+   "args": [
+    "--trust-anchor",
+    "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+    "--now",
+    "2026-10-11T00:00:00Z",
+    "--expect-sha256",
+    "e8eb6053a23e7dc76c0009389834f56180d21f8eeb5c7f0d863806a5684dc1ef"
+   ],
+   "expected_verdict": "UNTRUSTED_SIGNING_KEY",
+   "file": "wrong_signing_key.zip",
+   "name": "wrong_signing_key",
+   "note": "a self-consistent package signed by a key that is not your trust anchor",
+   "sha256": "e8eb6053a23e7dc76c0009389834f56180d21f8eeb5c7f0d863806a5684dc1ef"
+  }
+ ],
+ "now": "2026-10-11T00:00:00Z",
+ "schema": "cain42.auditor_kit.fixture_index.v1",
+ "test_trust_anchor_b64": "tcYu06BbtXK34ti/gCFocV4VH6guPqrUcfEzyjuHq9o=",
+ "warning": "Fixtures are signed with a PUBLISHED TEST KEY. Never trust it for anything else."
+}

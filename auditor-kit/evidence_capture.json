@@ -1,0 +1,13 @@
+{
+  "captured_at_utc": "2026-10-28T14:21:46Z",
+  "ip_valuation_record": "2026-10-12T13:19:45Z",
+  "merkle_fixture_set": "2026-10-28T14:21:46Z",
+  "operational_proof_chain": "2026-10-03T13:08:31Z",
+  "platform_release_gate_snapshot": "2026-10-28T14:21:46Z",
+  "quorum_certificate_sample": "2026-09-27T00:06:12Z",
+  "sources": {
+    "cluster_keys": "platform-gateway/frontend/evidence/verify/public_keys.json",
+    "merkle_fixture_set": "platform-gateway/frontend/evidence/verify/merkle_fixtures.json",
+    "quorum_certificate_sample": "platform-gateway/frontend/evidence/verify/certificate.json"
+  }
+}

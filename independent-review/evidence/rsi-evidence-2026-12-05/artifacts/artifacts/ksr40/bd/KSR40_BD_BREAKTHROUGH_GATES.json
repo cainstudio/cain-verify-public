@@ -1,0 +1,134 @@
+{
+  "schema": "cain42.ksr40.bd.gates.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "gates": {
+    "G0_substrate_validity": {
+      "status": "PASS",
+      "note": "two families, shared cap, family not exposed"
+    },
+    "G1_complementarity": {
+      "status": "PASS",
+      "measured": 0.338542,
+      "ci95": [
+        0.171875,
+        0.34375
+      ],
+      "gate": 0.15,
+      "definition": "oracle - best_fixed >= 0.15 with CI lower bound >= 0.15"
+    },
+    "G2_shared_budget": {
+      "status": "PASS",
+      "max_spent": 96,
+      "budget": 96
+    },
+    "G3_inheritance": {
+      "status": "UNDERPOWERED",
+      "contrast": {
+        "n": 16,
+        "mean_diff": 0.173828125,
+        "sd_diff": 0.22272248649290743,
+        "se": 0.05568062162322686,
+        "t": 3.1218783112056454,
+        "df": 15,
+        "p": 0.006997331139689589,
+        "ci95": [
+          0.055147689344697756,
+          0.29250856065530223
+        ],
+        "mde80": 0.1669134942407923,
+        "n_required_sesoi": 156,
+        "treatment": "CHAIN",
+        "control": "RESET",
+        "sesoi": 0.05,
+        "status": "UNDERPOWERED"
+      }
+    },
+    "G4_recursive_improvement": {
+      "status": "FAIL",
+      "note": "selection accuracy did not improve on the frozen portfolio",
+      "accuracy": {
+        "CHAIN": [
+          1.0,
+          1.0,
+          1.0,
+          0.625,
+          0.875,
+          1.0
+        ],
+        "FIXED_PORTFOLIO": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "RESET": [
+          1.0,
+          0.75,
+          0.5,
+          0.625,
+          0.5,
+          0.5
+        ],
+        "RANDOM": [
+          0.5,
+          0.25,
+          0.375,
+          0.25,
+          0.25,
+          0.5
+        ]
+      }
+    },
+    "G5_compounding_vs_best_fixed_portfolio": {
+      "status": "FAIL",
+      "contrast": {
+        "n": 16,
+        "mean_diff": -0.013671875,
+        "sd_diff": 0.0546875,
+        "se": 0.013671875,
+        "t": -1.0,
+        "df": 15,
+        "p": 0.3331701359154775,
+        "ci95": [
+          -0.04281278675569749,
+          0.01546903675569749
+        ],
+        "mde80": 0.040984104748597136,
+        "n_required_sesoi": 10,
+        "treatment": "CHAIN",
+        "control": "FIXED",
+        "sesoi": 0.05,
+        "status": "INFORMATIVE_NULL"
+      },
+      "robustness_high_noise": {
+        "n": 16,
+        "mean_diff": 0.0,
+        "sd_diff": 0.0,
+        "se": 0.0,
+        "t": 0.0,
+        "df": 15,
+        "p": 1.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mde80": 0.0,
+        "n_required_sesoi": 1,
+        "treatment": "CHAIN",
+        "control": "FIXED",
+        "sesoi": 0.05,
+        "status": "INFORMATIVE_NULL"
+      }
+    },
+    "G6_generalization": {
+      "status": "BLOCKED",
+      "reason": "no distribution-shift run at power"
+    },
+    "G7_independent_reproduction": {
+      "status": "BLOCKED",
+      "external_reproductions": 0
+    }
+  }
+}

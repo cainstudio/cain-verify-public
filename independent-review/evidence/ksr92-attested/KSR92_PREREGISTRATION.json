@@ -1,0 +1,152 @@
+{
+ "schema": "cain42.ksr92.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-07T05:53:48Z",
+ "question": "Can the discovery process find a reusable mechanism behind different operators, inherit it, transfer it to excluded families and domains, and improve itself across generations?",
+ "salt_commitment_sha256": "c206dc04d77cf9f72ecae6fc5ebbde3a00ac7c7083a3e82181da6e6d331f8a34",
+ "seeds": 20,
+ "generations": 10,
+ "arms": [
+  "NO_SHARING",
+  "TASK_SPECIFIC_FIT",
+  "HUMAN_SHARED_MODEL",
+  "RANDOM_SHARED_MODEL",
+  "SHUFFLED_TASKS",
+  "SHUFFLED_ARGUMENTS",
+  "NO_LATENT_MAPPING",
+  "NO_SYMMETRY_SEARCH",
+  "NO_INVARIANCE_LEARNING",
+  "FROZEN_DISCOVERY",
+  "RESET_DISCOVERY",
+  "COMPUTE_MATCHED_NONRECURSIVE",
+  "FULL_RECURSIVE_DISCOVERY"
+ ],
+ "train_family": "Q5L",
+ "heldout_families": [
+  "Q7L",
+  "Q11P",
+  "Q5ARG3",
+  "Q5LAT4",
+  "BOOL2",
+  "CUB5",
+  "LAT5"
+ ],
+ "primary_metric": "per seed: mean over held-out tasks in generations 7-9 of (observations/table size) + 1.0 per false identification; lower is better",
+ "sesoi": 0.02,
+ "alpha": 0.05,
+ "correction": "Holm over all paired comparisons below",
+ "comparisons": [
+  {
+   "id": "H1_reuse_vs_no_sharing",
+   "control": "NO_SHARING",
+   "families": null,
+   "meaning": "inherited mechanism beats memorising each task"
+  },
+  {
+   "id": "H2_reuse_vs_task_specific",
+   "control": "TASK_SPECIFIC_FIT",
+   "families": null,
+   "meaning": "inherited mechanism beats strong per-task search"
+  },
+  {
+   "id": "H3_vs_human_shared_model",
+   "control": "HUMAN_SHARED_MODEL",
+   "families": null,
+   "meaning": "beats a human-designed shared mechanism"
+  },
+  {
+   "id": "H4_invariance",
+   "control": "NO_INVARIANCE_LEARNING",
+   "families": null,
+   "meaning": "carrier/arity-invariant profile is causal"
+  },
+  {
+   "id": "H5_latent_mapping",
+   "control": "NO_LATENT_MAPPING",
+   "families": null,
+   "meaning": "latent-argument probing decision is causal"
+  },
+  {
+   "id": "H6_symmetry",
+   "control": "NO_SYMMETRY_SEARCH",
+   "families": null,
+   "meaning": "variable-symmetric mechanism is causal"
+  },
+  {
+   "id": "H7a_shuffled_tasks",
+   "control": "SHUFFLED_TASKS",
+   "families": null,
+   "meaning": "real task structure is causal"
+  },
+  {
+   "id": "H7b_shuffled_arguments",
+   "control": "SHUFFLED_ARGUMENTS",
+   "families": null,
+   "meaning": "argument identity is causal"
+  },
+  {
+   "id": "H7c_random_shared",
+   "control": "RANDOM_SHARED_MODEL",
+   "families": null,
+   "meaning": "learned (not random) shared model is causal"
+  },
+  {
+   "id": "H8_second_order_vs_frozen",
+   "control": "FROZEN_DISCOVERY",
+   "families": null,
+   "meaning": "evolving process beats its frozen predecessor"
+  },
+  {
+   "id": "H9_vs_reset",
+   "control": "RESET_DISCOVERY",
+   "families": null,
+   "meaning": "inheritance across generations beats per-generation reset"
+  },
+  {
+   "id": "H10_compounding_vs_compute_matched",
+   "control": "COMPUTE_MATCHED_NONRECURSIVE",
+   "families": null,
+   "meaning": "recursion beats the same training data used once, non-recursively"
+  },
+  {
+   "id": "H12_cross_domain_vs_task_specific",
+   "control": "TASK_SPECIFIC_FIT",
+   "families": [
+    "BOOL2",
+    "LAT5"
+   ],
+   "meaning": "mechanism learned on Z5 transfers to Boolean GF(2) and the lattice generator"
+  }
+ ],
+ "within_lineage": {
+  "id": "H11_within_lineage_improvement",
+  "test": "FULL gens 7-9 vs FULL gens 0-2, paired"
+ },
+ "reliability": {
+  "id": "H13_reliability",
+  "test": "FULL held-out false-identification rate <= 1% and <= TASK_SPECIFIC"
+ },
+ "identity": {
+  "id": "H14_shared_operator_identity",
+  "test": "same-seed generation pairs share an orbit under G2 more often than independent generator draws (z > 2.326); otherwise shared identity is not supported"
+ },
+ "decision_classes": [
+  "CONFIRMED",
+  "SIGNIFICANT_BELOW_SESOI",
+  "INFORMATIVE_NULL",
+  "UNDERPOWERED",
+  "NEGATIVE",
+  "IDENTICAL"
+ ],
+ "exclusions": "none: every lineage of every arm and seed is analysed; no task is dropped",
+ "pilot_disclosure": "Two unsealed pilots on salt 'pilot-alpha' (seed 0, 3-4 generations) were a design screen. They led to (1) penalising false identifications in the primary metric, (2) replacing a validation-length ratchet with an audited wrong-hypothesis survival model c/p, and (3) an explicit calibration decision after the pilot showed the improver starves its own evidence. In the pilot FULL did not beat HUMAN_SHARED_MODEL or TASK_SPECIFIC_FIT; no threshold was set to make it do so.",
+ "model_calls": 0,
+ "api_budget_usd": 0,
+ "engine_sha256": {
+  "engine.py": "aa8ffe8ccd5de3dfddbe847a9a919a7967f51f148f77766f49f70e6ec18d40c0",
+  "arms.py": "f1874e3515602d0164169d9b5eceb851628714235a9172fd4693e726659881f4",
+  "identity.py": "94ee1c1b229760516cc58c860f6548194b26e8bdd0eeb53406887bb98afaa944",
+  "stats.py": "6b74849e419115f918f2d214f9886288c4511a19d574cb85655122837652c250",
+  "run.py": "250b6b1d6fb343446a2a2511011c07260d5d68c29afa5b44373f291436aa9637"
+ }
+}

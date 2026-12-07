@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.evidence.signatures.v1",
+ "key_id": "cain42/evidence/2026-12",
+ "algorithm": "Ed25519",
+ "signed_at": "2026-12-07T11:18:35Z",
+ "signature_b64": "eiskwtC8akQjMY7Ol/PTf9m8gdjd17TcHYJd1f5tlCsl9VyfcGi/jIdGgVeTcSXE0UQvelu8ikpy3SXRcmUzBQ==",
+ "payload": {
+  "domain": "cain42.evidence.bundle.v1",
+  "experiment_id": "KSR92",
+  "merkle_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+  "index_sha256": "f8ec11b345f05f1c95db77d1641be4e5db51abf4b9f45aa250e459001a781151"
+ },
+ "attestation_scope": "review-time operator re-attestation; not independent review",
+ "warning": "Operator-held key. A valid signature proves publication integrity, not scientific truth or independence."
+}

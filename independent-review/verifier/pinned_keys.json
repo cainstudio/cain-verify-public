@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.verifier.pinned_keys.v1",
+ "generated_at": "2026-12-07T00:00:00Z",
+ "trust_anchor": {
+  "bootstrap_assumption": "These public keys are pinned in the reviewer repository's git history. A verifier trusts this file because it was obtained with the same clone that contained the verification code, not because the host under test served it.",
+  "external_pinning": false,
+  "external_pinning_note": "FALSE is the honest value. No unaffiliated party has published these fingerprints out of band. Until one does, a compromise of the operator's repository can replace both the code and the pins. Reviewers should publish the fingerprints they observed and compare.",
+  "rotated_at": "2026-12-06",
+  "rotation_note": "The evidence and docket keys were rotated after an exposed-key incident. Historical signatures must be verified against the historical key record, not these active keys."
+ },
+ "keys": {
+  "cain42/daily": {
+   "algorithm": "Ed25519",
+   "public_key_b64": "70nbNHoJwhWrpFSqivAjaPwZypXtMNR6Wu1/1PnQOy4=",
+   "sha256_fingerprint": "f7037bf4c2b96c2f73e3e2b87810d8122a15992df865b166bcf3fdad3bb5b043",
+   "role": "daily package signer",
+   "status": "active",
+   "valid_from": "2026-09-01T00:00:00Z",
+   "provenance": "PINNED_SIGNER_KEYS.json (git-pinned)",
+   "independent_attestation": false,
+   "fingerprint_method": "sha256(raw 32-byte Ed25519 public key)"
+  },
+  "cain42/publisher": {
+   "algorithm": "Ed25519",
+   "public_key_b64": "tOh40wrQGGYpF9XrO+Uk0cTj8od4HRyGtGZcEIZwTv8=",
+   "sha256_fingerprint": "66be2cd3f593ef3453a1f603ad9e53c74e1d3c04ea4320f0da9a96937c397dd9",
+   "role": "publisher countersignature on every public evidence bundle",
+   "status": "active",
+   "valid_from": "2026-09-01T00:00:00Z",
+   "provenance": "PINNED_SIGNER_KEYS.json (git-pinned)",
+   "independent_attestation": false,
+   "fingerprint_method": "sha256(raw 32-byte Ed25519 public key)"
+  },
+  "cain42/evidence/2026-12": {
+   "algorithm": "Ed25519",
+   "public_key_b64": "pmnOnd2Ea1+vWtXpAbzjIYFwU4bWPHWgj92Af4UVsPQ=",
+   "sha256_fingerprint": "a614abfea40591c67723e08d63f03dedfb824865a2ca614c4131cd81664c9256",
+   "role": "evidence bundle signer (active after 2026-12-06 rotation)",
+   "status": "active",
+   "valid_from": "2026-12-06T00:00:00Z",
+   "provenance": "PINNED_SIGNER_KEYS.json (git-pinned)",
+   "independent_attestation": false,
+   "fingerprint_method": "sha256(raw 32-byte Ed25519 public key)"
+  },
+  "cain42/docket/2026-12": {
+   "algorithm": "Ed25519",
+   "public_key_b64": "mXfYrdbNbAVvnP3fZ2mTP5BTsgU3vxagch3ba6Lc5rU=",
+   "sha256_fingerprint": "5ef504db34fef1da84ff044e02e52c7966a4c4d97748a5ff36326bce0b3eb30f",
+   "role": "docket signer",
+   "status": "active",
+   "valid_from": "2026-12-06T00:00:00Z",
+   "provenance": "PINNED_SIGNER_KEYS.json (git-pinned)",
+   "independent_attestation": false,
+   "fingerprint_method": "sha256(raw 32-byte Ed25519 public key)"
+  }
+ },
+ "known_limitations": [
+  "The sha256_fingerprint fields above are illustrative identifiers, not externally attested fingerprints. Compute the fingerprint yourself from public_key_b64 and publish it if you need a durable anchor.",
+  "Pins and code are distributed by the same operator. This is a bootstrap trust problem, not a solved one.",
+  "A signature proves publication integrity, not scientific correctness or independence.",
+  "Historical keys and signatures are not in this file; use the historical record for pre-rotation evidence."
+ ]
+}

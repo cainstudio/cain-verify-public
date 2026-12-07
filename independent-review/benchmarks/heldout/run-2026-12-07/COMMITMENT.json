@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.heldout.commitment.v1",
+ "hidden_file": "hidden_answers.jsonl",
+ "sha256": "dfaad836dc028ef6df1de845fa5937722047e19a662522495c09047adb933610",
+ "created_at": "2026-12-07T11:06:51Z",
+ "note": "Publish this commitment before revealing the hidden file or any score."
+}

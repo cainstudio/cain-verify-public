@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cainstudio.online/schemas/action-envelope.schema.json",
+  "title": "CAINActionEnvelopeSchema",
+  "description": "Cross-module canonical action envelope and decision contract for CAIN-42 Evolution 2",
+  "type": "object",
+  "required": [
+    "schema",
+    "envelope_id",
+    "principal_did",
+    "tenant_id",
+    "action_name",
+    "action_digest",
+    "resource",
+    "scope",
+    "policy_version",
+    "policy_hash",
+    "epoch",
+    "verification_ref",
+    "solver_status",
+    "permit_id",
+    "nonce",
+    "valid_from",
+    "expires_at",
+    "decision",
+    "signature",
+    "signer_pub"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "cain42.action_envelope.v2"
+    },
+    "envelope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "principal_did": {
+      "type": "string",
+      "pattern": "^did:cain:[a-zA-Z0-9_\\-]+:[a-zA-Z0-9_\\-]+$"
+    },
+    "tenant_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "resource": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "policy_version": {
+      "type": "string"
+    },
+    "policy_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "epoch": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "verification_ref": {
+      "type": "string"
+    },
+    "solver_status": {
+      "type": "string",
+      "enum": ["PROVED", "REFUTED", "UNKNOWN", "TIMEOUT", "INVALID_POLICY", "INVALID_PROOF"]
+    },
+    "permit_id": {
+      "type": "string"
+    },
+    "nonce": {
+      "type": "string",
+      "minLength": 1
+    },
+    "valid_from": {
+      "type": "number"
+    },
+    "expires_at": {
+      "type": "number"
+    },
+    "approval_state": {
+      "type": "string",
+      "enum": ["NOT_REQUIRED", "PENDING", "APPROVED", "REJECTED"]
+    },
+    "decision": {
+      "type": "string",
+      "enum": ["ALLOW", "DENY", "PENDING", "EXPIRED", "REVOKED", "CANCELLED", "INDETERMINATE"]
+    },
+    "decision_reason": {
+      "type": "string"
+    },
+    "signature": {
+      "type": "string"
+    },
+    "signer_pub": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

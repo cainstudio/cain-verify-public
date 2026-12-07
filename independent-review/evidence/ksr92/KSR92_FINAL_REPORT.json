@@ -1,0 +1,390 @@
+{
+ "schema": "cain42.ksr92.final_report.v1",
+ "experiment_id": "KSR-92",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "generated_at_utc": "2026-12-07T06:11:45Z",
+ "prereg_sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0",
+ "model_calls": 0,
+ "api_spend_usd": 0,
+ "verdicts": {
+  "01_two_argument_structural_recovery": {
+   "verdict": "PARTIAL",
+   "basis": "KSR-91 Part A re-run: 4/8 tasks decompose as h(U,V), byte-identical to the published record."
+  },
+  "02_latent_argument_map_discovery": {
+   "verdict": "FAIL",
+   "basis": "H5 (FULL vs NO_LATENT_MAPPING): INFORMATIVE_NULL."
+  },
+  "03_shared_operator_identity": {
+   "verdict": "FAIL",
+   "basis": "Same-lineage generation pairs share a G2 orbit at 0.13575 vs chance 0.140843 (z=-0.926); under AGL(2,5)+output 0.35475 vs 0.37382. The generator draws each generation independently."
+  },
+  "04_transformation_invariant_equivalence": {
+   "verdict": "PARTIAL",
+   "basis": "Orbits computed exactly under 4 explicit groups (15625 / 782 / 14 / 6 orbits). The relation is exhibited and resolves KSR-91: two of its four 'distinct' operators are one hidden operator in two coordinate systems. It does not create identity between different draws."
+  },
+  "05_identifiability_from_bounded_evidence": {
+   "verdict": "PASS",
+   "basis": "FULL needs 0.153459 of a table (penalised) vs 1.0 for memorisation; H1 CONFIRMED."
+  },
+  "06_reusable_mechanism_discovery": {
+   "verdict": "PARTIAL",
+   "basis": "H1 CONFIRMED; H2 (vs strong per-task search) INFORMATIVE_NULL."
+  },
+  "07_cross_task_transfer": {
+   "verdict": "PARTIAL",
+   "basis": "held-out families never trained on; H2 INFORMATIVE_NULL; invariance ablation H4 CONFIRMED."
+  },
+  "08_cross_domain_transfer": {
+   "verdict": "FAIL",
+   "basis": "H12 (Boolean GF(2) + lattice generator) UNDERPOWERED."
+  },
+  "09_causal_mechanism_inheritance": {
+   "verdict": "FAIL",
+   "basis": "H7a_shuffled_tasks UNDERPOWERED; H7b_shuffled_arguments INFORMATIVE_NULL; H7c_random_shared CONFIRMED; H9_vs_reset SIGNIFICANT_BELOW_SESOI"
+  },
+  "10_discovery_efficiency_improvement": {
+   "verdict": "FAIL",
+   "basis": "H3 (vs human-designed shared model) INFORMATIVE_NULL."
+  },
+  "11_second_order_recursive_improvement": {
+   "verdict": "FAIL",
+   "basis": "H8 (vs frozen predecessor) INFORMATIVE_NULL."
+  },
+  "12_multigenerational_compounding": {
+   "verdict": "FAIL",
+   "basis": "H10 (vs compute-matched non-recursive) INFORMATIVE_NULL; H11 (within lineage) UNDERPOWERED."
+  },
+  "13_independent_novelty_validation": {
+   "verdict": "NOT_OBTAINED",
+   "basis": "No blinded external novelty review has been performed."
+  },
+  "14_independent_reproduction": {
+   "verdict": "NOT_OBTAINED",
+   "basis": "No independent party has reproduced this result."
+  }
+ },
+ "tests": {
+  "H1_reuse_vs_no_sharing": {
+   "mean": 0.846541,
+   "ci95": [
+    0.831909,
+    0.861173
+   ],
+   "p_holm": 0.0,
+   "decision": "CONFIRMED",
+   "full_mean": 0.153459,
+   "control_mean": 1.0
+  },
+  "H2_reuse_vs_task_specific": {
+   "mean": 0.002461,
+   "ci95": [
+    -0.005246,
+    0.010169
+   ],
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL",
+   "full_mean": 0.153459,
+   "control_mean": 0.15592
+  },
+  "H3_vs_human_shared_model": {
+   "mean": -0.00181,
+   "ci95": [
+    -0.010793,
+    0.007173
+   ],
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL",
+   "full_mean": 0.153459,
+   "control_mean": 0.15165
+  },
+  "H4_invariance": {
+   "mean": 0.651607,
+   "ci95": [
+    0.640398,
+    0.662817
+   ],
+   "p_holm": 0.0,
+   "decision": "CONFIRMED",
+   "full_mean": 0.153459,
+   "control_mean": 0.805067
+  },
+  "H5_latent_mapping": {
+   "mean": -0.004505,
+   "ci95": [
+    -0.012258,
+    0.003248
+   ],
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL",
+   "full_mean": 0.153459,
+   "control_mean": 0.148954
+  },
+  "H6_symmetry": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_holm": 1.0,
+   "decision": "IDENTICAL",
+   "full_mean": 0.153459,
+   "control_mean": 0.153459
+  },
+  "H7a_shuffled_tasks": {
+   "mean": 0.00319,
+   "ci95": [
+    -0.013508,
+    0.019888
+   ],
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED",
+   "full_mean": 0.153459,
+   "control_mean": 0.156649
+  },
+  "H7b_shuffled_arguments": {
+   "mean": 0.003575,
+   "ci95": [
+    -0.011225,
+    0.018374
+   ],
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL",
+   "full_mean": 0.153459,
+   "control_mean": 0.157034
+  },
+  "H7c_random_shared": {
+   "mean": 0.046755,
+   "ci95": [
+    0.019765,
+    0.073744
+   ],
+   "p_holm": 0.01979692,
+   "decision": "CONFIRMED",
+   "full_mean": 0.153459,
+   "control_mean": 0.200214
+  },
+  "H8_second_order_vs_frozen": {
+   "mean": 0.009148,
+   "ci95": [
+    -0.000863,
+    0.019159
+   ],
+   "p_holm": 0.7100656,
+   "decision": "INFORMATIVE_NULL",
+   "full_mean": 0.153459,
+   "control_mean": 0.162607
+  },
+  "H9_vs_reset": {
+   "mean": 0.015673,
+   "ci95": [
+    0.007769,
+    0.023577
+   ],
+   "p_holm": 0.00652248,
+   "decision": "SIGNIFICANT_BELOW_SESOI",
+   "full_mean": 0.153459,
+   "control_mean": 0.169132
+  },
+  "H10_compounding_vs_compute_matched": {
+   "mean": -0.000352,
+   "ci95": [
+    -0.00776,
+    0.007055
+   ],
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL",
+   "full_mean": 0.153459,
+   "control_mean": 0.153107
+  },
+  "H12_cross_domain_vs_task_specific": {
+   "mean": 0.002055,
+   "ci95": [
+    -0.02364,
+    0.02775
+   ],
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED",
+   "full_mean": 0.310568,
+   "control_mean": 0.312623
+  },
+  "H11_within_lineage_improvement": {
+   "mean": 0.008175,
+   "ci95": [
+    -0.012284,
+    0.028633
+   ],
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED"
+  }
+ },
+ "reliability": {
+  "id": "H13_reliability",
+  "full_false_id_rate": 0.014286,
+  "task_specific_false_id_rate": 0.015714,
+  "n_heldout_tasks_per_arm": 1400,
+  "pass": false
+ },
+ "generation_curve": {
+  "NO_SHARING": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "TASK_SPECIFIC_FIT": [
+   0.166298,
+   0.149748,
+   0.161933,
+   0.158597,
+   0.150838,
+   0.150387,
+   0.161581,
+   0.152875,
+   0.16943,
+   0.145456
+  ],
+  "HUMAN_SHARED_MODEL": [
+   0.167535,
+   0.149148,
+   0.153415,
+   0.161188,
+   0.153412,
+   0.151712,
+   0.171196,
+   0.14664,
+   0.15864,
+   0.149669
+  ],
+  "RANDOM_SHARED_MODEL": [
+   0.222587,
+   0.168119,
+   0.216744,
+   0.230869,
+   0.200709,
+   0.191545,
+   0.21728,
+   0.184477,
+   0.227684,
+   0.18848
+  ],
+  "SHUFFLED_TASKS": [
+   0.173437,
+   0.146889,
+   0.165444,
+   0.167797,
+   0.162996,
+   0.145435,
+   0.164537,
+   0.149529,
+   0.177292,
+   0.143127
+  ],
+  "SHUFFLED_ARGUMENTS": [
+   0.177131,
+   0.147052,
+   0.16601,
+   0.16626,
+   0.162056,
+   0.142109,
+   0.164504,
+   0.157044,
+   0.177677,
+   0.13638
+  ],
+  "NO_LATENT_MAPPING": [
+   0.16793,
+   0.149281,
+   0.164935,
+   0.162116,
+   0.15188,
+   0.140318,
+   0.160707,
+   0.149471,
+   0.156765,
+   0.140626
+  ],
+  "NO_SYMMETRY_SEARCH": [
+   0.167482,
+   0.154694,
+   0.162726,
+   0.167484,
+   0.146179,
+   0.148322,
+   0.165127,
+   0.149091,
+   0.159622,
+   0.151664
+  ],
+  "NO_INVARIANCE_LEARNING": [
+   0.834971,
+   0.804457,
+   0.816057,
+   0.811657,
+   0.814971,
+   0.802286,
+   0.840343,
+   0.796171,
+   0.828,
+   0.791029
+  ],
+  "FROZEN_DISCOVERY": [
+   0.167482,
+   0.149732,
+   0.167777,
+   0.181738,
+   0.158917,
+   0.149411,
+   0.174238,
+   0.157112,
+   0.169857,
+   0.160852
+  ],
+  "RESET_DISCOVERY": [
+   0.167482,
+   0.153542,
+   0.155927,
+   0.17892,
+   0.154162,
+   0.152193,
+   0.17442,
+   0.162591,
+   0.174629,
+   0.170177
+  ],
+  "COMPUTE_MATCHED_NONRECURSIVE": [
+   0.160861,
+   0.14611,
+   0.153236,
+   0.167161,
+   0.146647,
+   0.141948,
+   0.16187,
+   0.151207,
+   0.158417,
+   0.149697
+  ],
+  "FULL_RECURSIVE_DISCOVERY": [
+   0.167482,
+   0.154694,
+   0.162726,
+   0.167484,
+   0.146179,
+   0.148322,
+   0.165127,
+   0.149091,
+   0.159622,
+   0.151664
+  ]
+ },
+ "phase0": "KSR-88 (poly recovery), KSR-90 (joint factorisation) and KSR-91 Part A re-run byte-identically. KSR-91's four 'distinct' operators are the generator's own hidden operators: two are the same hidden operator in different coordinates (G2 orbit), two are different draws. KSR-89 checked record-level only (15/17). No historical record was modified.",
+ "external_review": "NOT_OBTAINED",
+ "independent_reproduction": "NOT_OBTAINED"
+}

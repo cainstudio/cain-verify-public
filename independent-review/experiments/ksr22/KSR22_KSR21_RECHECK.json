@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.ksr22.ksr21_recheck.v1",
+ "source_rows": [
+  "artifacts/ksr21/KSR21_ROWS_C1.json",
+  "artifacts/ksr21/KSR21_ROWS_C2.json"
+ ],
+ "n_worlds": 48,
+ "H01_full_minus_frozen_train": {
+  "published": 0.103299,
+  "recomputed": 0.10329861111111112,
+  "sd": 0.11515278656354387,
+  "ci95_t": [
+   0.06986172736231484,
+   0.13673549485990738
+  ],
+  "p_two_sided": 1.271408576633263e-07,
+  "matches_published": true
+ },
+ "H10_selector_harm": {
+  "published": -0.0113,
+  "recomputed_full_minus_no_selection": -0.011284722222222219,
+  "p_two_sided": 0.032248074722899873,
+  "matches_published": true
+ },
+ "useful_rate": {
+  "full": 10.6875,
+  "strong_fixed": 7.291666666666667
+ },
+ "engine_source_available": false,
+ "limit": "Rows reproduce the headline arithmetic. The withheld engine cannot be re-run from this package."
+}

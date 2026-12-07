@@ -1,0 +1,801 @@
+{
+ "generated_at": "2026-12-06T12:35:42.126933+00:00",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "summary": "KSR-83 ran 160 preregistered lineages over 16 fresh seeds and 10 arms. Certified invention and failure-directed learning are causally supported; second-order meta-improvement is a measured null, not a missing experiment.",
+ "kpis": [
+  {
+   "label": "fresh seeds",
+   "value": 16
+  },
+  {
+   "label": "lineages",
+   "value": 160
+  },
+  {
+   "label": "certified inventions (FULL)",
+   "value": 284
+  },
+  {
+   "label": "seeds with invention",
+   "value": "16/16"
+  },
+  {
+   "label": "meta headroom",
+   "value": 0.0069444444444444475,
+   "text": "+0.0069"
+  },
+  {
+   "label": "API spend",
+   "value": 0,
+   "text": "$0.00"
+  }
+ ],
+ "verdicts": [
+  {
+   "n": 1,
+   "name": "1 autonomous primitive invention",
+   "verdict": "PASS",
+   "note": "certified out-of-closure primitives admitted in 16/16 seeds (threshold 90%); every admitted table checked exactly against enumerated Cl_2(B)",
+   "evidence": "artifacts/ksr83/1_autonomous_primitive_invention"
+  },
+  {
+   "n": 2,
+   "name": "2 new object level capability",
+   "verdict": "PASS",
+   "note": "late-generation held-out success FULL 0.441 vs NO_INHERITANCE 0.043, diff +0.398",
+   "evidence": "artifacts/ksr83/2_new_object_level_capability"
+  },
+  {
+   "n": 3,
+   "name": "3 failure directed invention",
+   "verdict": "PARTIAL",
+   "note": "vs NO_DIAGNOSIS +0.435 (p_holm 1.7719619266071713e-08); vs SHUFFLED_FAILURE_MEMORY +0.016 (p_holm 1.0)",
+   "evidence": "artifacts/ksr83/3_failure_directed_invention"
+  },
+  {
+   "n": 4,
+   "name": "4 research efficiency improvement",
+   "verdict": "FAIL",
+   "note": "cost per admitted primitive FULL 89,138,852 vs frozen 77,954,651; ratio 1.143 (rule <= 0.8)",
+   "evidence": "artifacts/ksr83/4_research_efficiency_improvement"
+  },
+  {
+   "n": 5,
+   "name": "5 second order meta improvement",
+   "verdict": "FAIL",
+   "note": "BLOCKED BY DESIGN: G0a headroom +0.0069 < 0.10 SESOI on the calibration seeds, over two independent procedure spaces (completion x pooling; completion x probe allocation). A confirmatory meta test with no headroom cannot distinguish improvement from noise, and was preregistered as BLOCKED rather than run. This is a failure to demonstrate, not evidence of absence.",
+   "evidence": "artifacts/ksr83/5_second_order_meta_improvement"
+  },
+  {
+   "n": 6,
+   "name": "6 knowledge inheritance",
+   "verdict": "PASS",
+   "note": "object-level inheritance is causal only insofar as FULL > NO_INHERITANCE; strategy inheritance (H4) is BLOCKED by the same no-headroom gate as demand 5",
+   "evidence": "artifacts/ksr83/6_knowledge_inheritance"
+  },
+  {
+   "n": 7,
+   "name": "7 cross domain transfer",
+   "verdict": "FAIL",
+   "note": "S3 far transfer (empty object library): FULL 0.544 vs META_FROZEN_BEST 0.591, diff -0.047",
+   "evidence": "artifacts/ksr83/7_cross_domain_transfer"
+  },
+  {
+   "n": 8,
+   "name": "8 generational compounding",
+   "verdict": "FAIL",
+   "note": "late-early FULL -0.225 (95% CI [-0.2841731849351054, -0.16634764839822797]); vs RESET_META +0.020",
+   "evidence": "artifacts/ksr83/8_generational_compounding"
+  },
+  {
+   "n": 9,
+   "name": "9 anti plateau effectiveness",
+   "verdict": "PARTIAL",
+   "note": "plateau detected (no meta headroom, KSR-81 and KSR-83 calibration); a new pre-declared axis (active probe allocation) was implemented and evaluated; it did not produce headroom either (G0a 0.0069). The mechanism works as a detector and falsifier, not as a plateau-breaker.",
+   "evidence": "artifacts/ksr83/9_anti_plateau_effectiveness"
+  },
+  {
+   "n": 10,
+   "name": "10 reliability",
+   "verdict": "PASS",
+   "note": "160 lineages completed; no seed dropped after freeze; every admitted primitive is exact-checked by construction (admission requires outside-Cl_2(B)); false admissions recorded: 0",
+   "evidence": "artifacts/ksr83/10_reliability"
+  },
+  {
+   "n": 11,
+   "name": "11 independent novelty validation",
+   "verdict": "PENDING",
+   "note": "no blinded external novelty judge has scored these primitives; internal exact novelty is not external validation",
+   "evidence": "artifacts/ksr83/11_independent_novelty_validation"
+  },
+  {
+   "n": 12,
+   "name": "12 independent reproduction",
+   "verdict": "PENDING",
+   "note": "record-level offline verifier runs here; no third party has reproduced the run. Engine source withheld from the public bundle under the standing owner directive.",
+   "evidence": "artifacts/ksr83/12_independent_reproduction"
+  }
+ ],
+ "contrasts": [
+  {
+   "name": "H1b_capability_vs_no_inheritance",
+   "diff": 0.3984375,
+   "p_holm": 1.938524589564009e-07,
+   "pass": true,
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 3.230874315940015e-08
+  },
+  {
+   "name": "H2a_failure_directed_vs_no_diagnosis",
+   "diff": 0.43489583333333337,
+   "p_holm": 1.7719619266071713e-08,
+   "pass": true,
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 2.5313741808673875e-09
+  },
+  {
+   "name": "H2b_failure_directed_vs_shuffled_memory",
+   "diff": 0.015624999999999997,
+   "p_holm": 1.0,
+   "pass": false,
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.7124819418059274
+  },
+  {
+   "name": "H3_meta_vs_frozen_best",
+   "diff": -0.020833333333333308,
+   "p_holm": null,
+   "pass": null,
+   "status": "OK",
+   "role": "secondary_ungated",
+   "p": 0.6289005701702904
+  },
+  {
+   "name": "H4_strategy_inheritance_vs_reset",
+   "diff": 0.050781250000000014,
+   "p_holm": null,
+   "pass": null,
+   "status": "OK",
+   "role": "secondary_ungated",
+   "p": 0.2885699162126548
+  },
+  {
+   "name": "H5_not_compute_vs_2x",
+   "diff": -0.08854166666666664,
+   "p_holm": 0.34547199537739315,
+   "pass": false,
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.08636799884434829
+  },
+  {
+   "name": "H6_far_transfer_vs_frozen",
+   "diff": -0.04687500000000001,
+   "p_holm": 0.9566166559280465,
+   "pass": false,
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.31887221864268217
+  },
+  {
+   "name": "H7a_compounding_late_minus_early",
+   "diff": -0.22526041666666669,
+   "p_holm": 3.4231463352369638e-06,
+   "pass": false,
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 6.846292670473927e-07
+  },
+  {
+   "name": "H7b_compounding_vs_reset",
+   "diff": 0.019531250000000007,
+   "p_holm": 1.0,
+   "pass": false,
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.6571907753204926
+  }
+ ],
+ "arms": {
+  "COMPUTE_2X_NONRECURSIVE": {
+   "train_curve": [
+    0.9166666666666667,
+    0.6067708333333334,
+    0.5416666666666667,
+    0.5703125,
+    0.5338541666666666,
+    0.5260416666666667
+   ],
+   "late_success": 0.5299479166666667,
+   "early_success": 0.76171875,
+   "late_ci": [
+    0.4645328879915794,
+    0.595362945341754
+   ],
+   "admitted": 22.9375,
+   "units": 3209932555.0625
+  },
+  "FULL_RECURSIVE_META": {
+   "train_curve": [
+    0.8203125,
+    0.5130208333333333,
+    0.46875,
+    0.48958333333333337,
+    0.45052083333333337,
+    0.43229166666666674
+   ],
+   "late_success": 0.44140625,
+   "early_success": 0.6666666666666667,
+   "late_ci": [
+    0.3737720290760592,
+    0.5090404709239408
+   ],
+   "admitted": 17.75,
+   "units": 1569739502.0
+  },
+  "HUMAN_DESIGNED_META": {
+   "train_curve": [
+    0.8697916666666666,
+    0.5833333333333334,
+    0.48697916666666663,
+    0.5,
+    0.4635416666666667,
+    0.43229166666666663
+   ],
+   "late_success": 0.4479166666666667,
+   "early_success": 0.7265625,
+   "late_ci": [
+    0.37098077163421483,
+    0.5248525616991185
+   ],
+   "admitted": 16.3125,
+   "units": 1293249150.75
+  },
+  "META_FROZEN_BEST": {
+   "train_curve": [
+    0.8697916666666666,
+    0.5625,
+    0.4921875,
+    0.5182291666666667,
+    0.48697916666666663,
+    0.4375
+   ],
+   "late_success": 0.4622395833333333,
+   "early_success": 0.7161458333333333,
+   "late_ci": [
+    0.3931822643660335,
+    0.5312969023006331
+   ],
+   "admitted": 16.875,
+   "units": 1305506758.6875
+  },
+  "META_FROZEN_DEFAULT": {
+   "train_curve": [
+    0.8697916666666666,
+    0.5625,
+    0.4921875,
+    0.5182291666666667,
+    0.48697916666666663,
+    0.4375
+   ],
+   "late_success": 0.4622395833333333,
+   "early_success": 0.7161458333333333,
+   "late_ci": [
+    0.3931822643660335,
+    0.5312969023006331
+   ],
+   "admitted": 16.875,
+   "units": 1305506758.6875
+  },
+  "NO_DIAGNOSIS": {
+   "train_curve": [
+    0.10677083333333333,
+    0.03906250000000001,
+    0.041666666666666664,
+    0.0,
+    0.0026041666666666665,
+    0.010416666666666666
+   ],
+   "late_success": 0.006510416666666666,
+   "early_success": 0.07291666666666667,
+   "late_ci": [
+    -0.0015868360788923452,
+    0.014607669412225677
+   ],
+   "admitted": 2.625,
+   "units": 331677939.875
+  },
+  "NO_INHERITANCE": {
+   "train_curve": [
+    0.8098958333333333,
+    0.1328125,
+    0.1484375,
+    0.07291666666666666,
+    0.04166666666666667,
+    0.04427083333333333
+   ],
+   "late_success": 0.04296875,
+   "early_success": 0.47135416666666663,
+   "late_ci": [
+    0.021084232394584086,
+    0.06485326760541592
+   ],
+   "admitted": 15.8125,
+   "units": 899565616.9375
+  },
+  "RANDOM_META_CHANGE": {
+   "train_curve": [
+    0.8255208333333333,
+    0.5026041666666667,
+    0.44791666666666663,
+    0.4453125,
+    0.43489583333333337,
+    0.4010416666666667
+   ],
+   "late_success": 0.41796875,
+   "early_success": 0.6640625,
+   "late_ci": [
+    0.3589756816714094,
+    0.4769618183285906
+   ],
+   "admitted": 17.375,
+   "units": 1322283033.625
+  },
+  "RESET_META": {
+   "train_curve": [
+    0.78125,
+    0.48958333333333337,
+    0.421875,
+    0.4557291666666667,
+    0.40625,
+    0.375
+   ],
+   "late_success": 0.390625,
+   "early_success": 0.6354166666666666,
+   "late_ci": [
+    0.31640075190930106,
+    0.46484924809069894
+   ],
+   "admitted": 16.4375,
+   "units": 1398612373.8125
+  },
+  "SHUFFLED_FAILURE_MEMORY": {
+   "train_curve": [
+    0.8151041666666667,
+    0.53125,
+    0.4921875,
+    0.5052083333333334,
+    0.4296875,
+    0.421875
+   ],
+   "late_success": 0.42578125,
+   "early_success": 0.6731770833333333,
+   "late_ci": [
+    0.3630775094543647,
+    0.4884849905456353
+   ],
+   "admitted": 18.8125,
+   "units": 1412780883.3125
+  }
+ },
+ "generation_labels": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "transfer_matrix": {
+  "rows": [
+   "COMPUTE_2X_NONRECURSIVE",
+   "FULL_RECURSIVE_META",
+   "HUMAN_DESIGNED_META",
+   "META_FROZEN_BEST",
+   "META_FROZEN_DEFAULT",
+   "NO_DIAGNOSIS",
+   "NO_INHERITANCE",
+   "RANDOM_META_CHANGE",
+   "RESET_META",
+   "SHUFFLED_FAILURE_MEMORY"
+  ],
+  "cols": [
+   "Z7",
+   "LAT7",
+   "S3"
+  ],
+  "values": [
+   [
+    0.3671875,
+    0.546875,
+    0.5546875
+   ],
+   [
+    0.1328125,
+    0.421875,
+    0.4140625
+   ],
+   [
+    0.1484375,
+    0.546875,
+    0.3984375
+   ],
+   [
+    0.1484375,
+    0.5390625,
+    0.421875
+   ],
+   [
+    0.1484375,
+    0.5390625,
+    0.421875
+   ],
+   [
+    0.1015625,
+    0.0078125,
+    0.0
+   ],
+   [
+    0.0859375,
+    0.4765625,
+    0.390625
+   ],
+   [
+    0.125,
+    0.5078125,
+    0.40625
+   ],
+   [
+    0.0859375,
+    0.5390625,
+    0.4140625
+   ],
+   [
+    0.203125,
+    0.578125,
+    0.28125
+   ]
+  ]
+ },
+ "headroom": [
+  {
+   "ksr": "KSR-80 portfolio",
+   "value": 0.0
+  },
+  {
+   "ksr": "KSR-81",
+   "value": 0.0
+  },
+  {
+   "ksr": "KSR-82 (8 procs)",
+   "value": -0.0031
+  },
+  {
+   "ksr": "KSR-83 (16 procs)",
+   "value": 0.0069444444444444475
+  }
+ ],
+ "invention": [
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "value": 22.9375
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "value": 17.75
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "value": 16.3125
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "value": 16.875
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "value": 16.875
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "value": 2.625
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "value": 15.8125
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "value": 17.375
+  },
+  {
+   "arm": "RESET_META",
+   "value": 16.4375
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "value": 18.8125
+  }
+ ],
+ "invention_note": "mean exactly-certified admissions per seed",
+ "cost": [
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "units": 3209932555.0625,
+   "per_discovery": 139942563.70844686
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "units": 1569739502.0,
+   "per_discovery": 88436028.28169014
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "units": 1293249150.75,
+   "per_discovery": 79279641.42528735
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "units": 1305506758.6875,
+   "per_discovery": 77363363.47777778
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "units": 1305506758.6875,
+   "per_discovery": 77363363.47777778
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "units": 331677939.875,
+   "per_discovery": 126353500.90476191
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "units": 899565616.9375,
+   "per_discovery": 56889525.18181818
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "units": 1322283033.625,
+   "per_discovery": 76102620.64028777
+  },
+  {
+   "arm": "RESET_META",
+   "units": 1398612373.8125,
+   "per_discovery": 85086684.33840305
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "units": 1412780883.3125,
+   "per_discovery": 75097987.15282393
+  }
+ ],
+ "cost_note": "compute units per admitted primitive; lower is better",
+ "evidence": [
+  {
+   "id": "KSR83_CLAIMS_AND_LIMITATIONS",
+   "kind": "report",
+   "title": "KSR83_CLAIMS_AND_LIMITATIONS.md",
+   "sha": "6e5fe74e4699a5b2383bb555a47a9772c684177bbe37d3c6fc3e01897976772e",
+   "size": 1250,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_CLAIMS_AND_LIMITATIONS.md"
+  },
+  {
+   "id": "KSR83_CONTROL_RESULTS",
+   "kind": "data",
+   "title": "KSR83_CONTROL_RESULTS.json",
+   "sha": "bd16467ea068a6b05ccf561963719ec7440980fa191a9b69ba61c67aaccabd3d",
+   "size": 3964,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_CONTROL_RESULTS.json"
+  },
+  {
+   "id": "KSR83_COST_LEDGER",
+   "kind": "data",
+   "title": "KSR83_COST_LEDGER.json",
+   "sha": "2eb4b8528fed08981002c9c2c5bf00650505c9ab5762edeb229c46113919cafa",
+   "size": 1664,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_COST_LEDGER.json"
+  },
+  {
+   "id": "KSR83_FAILURES_AND_NULLS",
+   "kind": "report",
+   "title": "KSR83_FAILURES_AND_NULLS.md",
+   "sha": "ddcabbb733b60d95a32e3ad6cf2a0c9fec04fe2170acc7373c04c8b0efce5673",
+   "size": 1047,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_FAILURES_AND_NULLS.md"
+  },
+  {
+   "id": "KSR83_FAILURE_DIAGNOSIS",
+   "kind": "data",
+   "title": "KSR83_FAILURE_DIAGNOSIS.json",
+   "sha": "f7281ccfddc8934c6ca176b450c8a2750af6bac438205305591a97dbfc5cfb05",
+   "size": 615,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_FAILURE_DIAGNOSIS.json"
+  },
+  {
+   "id": "KSR83_FINAL_REPORT",
+   "kind": "data",
+   "title": "KSR83_FINAL_REPORT.json",
+   "sha": "6ab507bf382c3fa1599850152267f6bebc1c07147c2d01fa75ed1854574eb723",
+   "size": 59783,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_FINAL_REPORT.json"
+  },
+  {
+   "id": "KSR83_FINAL_REPORT",
+   "kind": "report",
+   "title": "KSR83_FINAL_REPORT.md",
+   "sha": "e756ddc464699efbdc1ef73e2e55360c1942b48ae91127e5cd9889b2182d9e04",
+   "size": 4708,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_FINAL_REPORT.md"
+  },
+  {
+   "id": "KSR83_GENERATIONAL_RESULTS",
+   "kind": "data",
+   "title": "KSR83_GENERATIONAL_RESULTS.json",
+   "sha": "8ca1340a044d66288c460d397f6e2749927232fa6ba8cabb5d52425733e6d408",
+   "size": 25381,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_GENERATIONAL_RESULTS.json"
+  },
+  {
+   "id": "KSR83_HYPOTHESES",
+   "kind": "data",
+   "title": "KSR83_HYPOTHESES.json",
+   "sha": "585140e38e66117667a9d6695dc38cf28b2bde03f7d0b72304404a9cbdb75c4d",
+   "size": 6093,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_HYPOTHESES.json"
+  },
+  {
+   "id": "KSR83_LINEAGE_AUDIT",
+   "kind": "data",
+   "title": "KSR83_LINEAGE_AUDIT.json",
+   "sha": "92aa0b426845ba7fe8af8117d355eb729c9468df1045d1b0ff9a3dd68a5da166",
+   "size": 4104,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_LINEAGE_AUDIT.json"
+  },
+  {
+   "id": "KSR83_META_IMPROVEMENT",
+   "kind": "data",
+   "title": "KSR83_META_IMPROVEMENT.json",
+   "sha": "dffa078efb1a20842b90d15a41474e4f74a9c2c38656735670078e379972abe7",
+   "size": 2318,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_META_IMPROVEMENT.json"
+  },
+  {
+   "id": "KSR83_OMEGA_SEAL",
+   "kind": "data",
+   "title": "KSR83_OMEGA_SEAL.json",
+   "sha": "7a3d5a370c4c4047c4155550eed89906020b5d4f88417f7241370a027868c49a",
+   "size": 570,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_OMEGA_SEAL.json"
+  },
+  {
+   "id": "KSR83_PREREGISTRATION",
+   "kind": "data",
+   "title": "KSR83_PREREGISTRATION.json",
+   "sha": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
+   "size": 5267,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_PREREGISTRATION.json"
+  },
+  {
+   "id": "KSR83_PRIMITIVE_REGISTRY",
+   "kind": "data",
+   "title": "KSR83_PRIMITIVE_REGISTRY.json",
+   "sha": "61753f0f8e41a03625c04f0bb9f32827433bfdecf7066797455ec4c2ea622372",
+   "size": 15880,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_PRIMITIVE_REGISTRY.json"
+  },
+  {
+   "id": "KSR83_PRIMITIVE_TABLES",
+   "kind": "data",
+   "title": "KSR83_PRIMITIVE_TABLES.json",
+   "sha": "dc85e99168cb4f7618167805f3571453accda0f4dab6160ff425135803184745",
+   "size": 78948,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_PRIMITIVE_TABLES.json"
+  },
+  {
+   "id": "KSR83_REPRODUCTION_GUIDE",
+   "kind": "report",
+   "title": "KSR83_REPRODUCTION_GUIDE.md",
+   "sha": "a4e9f509b48f1c814ae815567c66378884eb4fc999c6ad08bf3ba74a8e82394f",
+   "size": 1041,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_REPRODUCTION_GUIDE.md"
+  },
+  {
+   "id": "KSR83_STATISTICS",
+   "kind": "data",
+   "title": "KSR83_STATISTICS.json",
+   "sha": "8305582411ee3b51130e2db1e7e0331ca81668ab64b78d8558152185b6c19275",
+   "size": 50772,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_STATISTICS.json"
+  },
+  {
+   "id": "KSR83_TRANSFER_RESULTS",
+   "kind": "data",
+   "title": "KSR83_TRANSFER_RESULTS.json",
+   "sha": "03d6eda1d6dd07714103e34ce8e3041b764385fafa879f79f936011b4b431a8f",
+   "size": 2047,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/KSR83_TRANSFER_RESULTS.json"
+  },
+  {
+   "id": "VERIFICATION_RESULTS",
+   "kind": "data",
+   "title": "VERIFICATION_RESULTS.json",
+   "sha": "0996f1d9a964ca80401836c159344423bd516202722ebe2d0615e792af61139a",
+   "size": 2130,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/VERIFICATION_RESULTS.json"
+  },
+  {
+   "id": "KSR83_GATES",
+   "kind": "data",
+   "title": "calibration/KSR83_GATES.json",
+   "sha": "941ccd5dbd668b961e07438b439eb0dd8d807c281298e121aa74bcf080b2db75",
+   "size": 4168,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/calibration/KSR83_GATES.json"
+  },
+  {
+   "id": "calibration",
+   "kind": "data",
+   "title": "calibration/calibration.json",
+   "sha": "daac2c82a91b4acb516f61d509e785cc89a140670a1fa2c9bd5dc22f93bc59da",
+   "size": 121201,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/calibration/calibration.json"
+  },
+  {
+   "id": "contrasts",
+   "kind": "report",
+   "title": "charts/contrasts.svg",
+   "sha": "3d458545d1a9658c9b5730cb97a4c5d2aa6dfeaa54e7ea8657be8b9272d8f2e4",
+   "size": 2426,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/charts/contrasts.svg"
+  },
+  {
+   "id": "generational-success",
+   "kind": "report",
+   "title": "charts/generational-success.svg",
+   "sha": "5a4996dba205b3dc26a27c1a4afa9ccbe81d3fad4d0e15a2df122b9433cab89a",
+   "size": 3251,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/charts/generational-success.svg"
+  },
+  {
+   "id": "confirm",
+   "kind": "data",
+   "title": "confirm/confirm.jsonl",
+   "sha": "e54f611a5d415f7576c03c939693b0c43b1785655abe144b658dc7847d214330",
+   "size": 268187,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/confirm/confirm.jsonl"
+  },
+  {
+   "id": "prereg_sha256",
+   "kind": "report",
+   "title": "prereg_sha256.txt",
+   "sha": "ce9d81532883e4dafcb61b8d92dbadfd2b049dc4c05a1af667e440d3d4ca8c89",
+   "size": 65,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/prereg_sha256.txt"
+  },
+  {
+   "id": "verify_ksr83_offline",
+   "kind": "code",
+   "title": "verify_ksr83_offline.py",
+   "sha": "ca6ba7591e9880453b932cbe9d4986dc7aa3d569869493eac6f14d42ef99ee19",
+   "size": 11250,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/verify_ksr83_offline.py"
+  },
+  {
+   "id": "ksr83-bundle",
+   "kind": "integrity",
+   "title": "MANIFEST.sha256",
+   "sha": "68a153f6dae6d6755a848162526758b07088fee85c2649111c9f5385e9a6a0c4",
+   "size": null,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr83/MANIFEST.sha256"
+  }
+ ],
+ "integrity": {
+  "verifier": "verify_ksr83_offline.py \u2014 22/22 checks",
+  "manifest": "24 files, SHA-256",
+  "merkle": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+  "seal": "none \u2014 OMEGA-000002051 DENIED (packaging: unlisted portal files); earlier label OMEGA-000002016 was never issued for KSR-83"
+ }
+}

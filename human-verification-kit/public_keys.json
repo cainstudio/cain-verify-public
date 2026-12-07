@@ -1,0 +1,11 @@
+{
+ "cluster_id": "cain-mr-02",
+ "keys": {
+  "cain-mr2-node-1": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+  "cain-mr2-node-2": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+  "cain-mr2-node-3": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+  "cain-mr2-node-4": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o="
+ },
+ "schema": "cain42.review.replica_keys.v1",
+ "trust_root_note": "These keys are SELF-PUBLISHED by the operator. A self-published key proves only that a signature verifies under it; it does NOT establish that the key belongs to an independent operator. No independent key authentication is claimed."
+}

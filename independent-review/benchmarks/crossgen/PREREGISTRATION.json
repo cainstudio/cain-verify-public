@@ -1,0 +1,66 @@
+{
+  "schema": "cain42.crossgen.preregistration.v1",
+  "created_utc": "2026-12-07T10:55:00Z",
+  "status": "FROZEN BEFORE EXECUTION",
+  "purpose": "A reviewer-owned instrument for distinguishing ordinary task learning, within-generation adaptation, inheritance, transfer and second-order meta-improvement on a synthetic substrate. It is NOT a CAIN experiment and its results are NOT evidence about CAIN's engine.",
+  "substrate": {
+    "family": "modular affine rule induction",
+    "modulus": 17,
+    "rule": "y = (a*x + b) mod p",
+    "train_points": 6,
+    "test_points": 5,
+    "candidate_space": 272,
+    "candidate_budget_per_task": 64,
+    "generations": 8,
+    "tasks_per_generation": 12,
+    "family_shift": "a-support rotates every 2 generations: A0={1..5}, A1={6..10}, A2={11..15}, then A0 again",
+    "note": "The substrate is fully specified here. A reviewer can reimplement it from this file alone; the reference implementation is one such reimplementation."
+  },
+  "hypotheses": {
+    "H1_inheritance": {
+      "null": "mean held-out success of INHERITANCE equals RESET across seeds.",
+      "alternative": "INHERITANCE > RESET.",
+      "sesoi": 0.05,
+      "test": "paired t over seeds, two-sided, alpha 0.05",
+      "role": "first-order inheritance (positive control for the instrument)"
+    },
+    "H2_within_generation": {
+      "null": "ADAPTIVE equals RANDOM.",
+      "alternative": "ADAPTIVE > RANDOM.",
+      "sesoi": 0.05,
+      "test": "paired t over seeds"
+    },
+    "H3_cross_generation_transfer": {
+      "null": "INHERITANCE late-generation success equals its early-generation success.",
+      "alternative": "late > early when the family support returns.",
+      "sesoi": 0.05,
+      "test": "paired t over seeds on (gen 6-7 minus gen 0-1)"
+    },
+    "H4_second_order": {
+      "null": "RECURSIVE_META equals INHERITANCE on late-generation held-out success.",
+      "alternative": "RECURSIVE_META > INHERITANCE by at least the SESOI.",
+      "sesoi": 0.05,
+      "test": "paired t over seeds, Holm-corrected across H1-H4",
+      "role": "the central RSI question: does the improvement mechanism itself improve?"
+    },
+    "H5_compounding": {
+      "null": "the generation-by-generation success slope is zero or negative.",
+      "alternative": "the slope is positive and the late-minus-early change exceeds the SESOI.",
+      "sesoi": 0.05
+    }
+  },
+  "arms": [
+    "RESET", "RANDOM", "FROZEN", "ADAPTIVE", "INHERITANCE",
+    "NO_META", "NO_TRANSFER", "SINGLE_GENERATION", "MULTIGENERATIONAL", "RECURSIVE_META"
+  ],
+  "controls": {
+    "matched_budget": "every arm receives the same total candidate-evaluation budget; meta-validation cost is charged to the arm that uses it",
+    "seeds": 16,
+    "seed_list": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116],
+    "hidden_heldout": "test x-values are fixed in this preregistration and never used for candidate selection",
+    "negative_control": "RANDOM ordering must not show a positive generational slope",
+    "analysis": "independent implementation in benchmarks/crossgen/crossgen_harness.py; statistics from tools/stats.py"
+  },
+  "stopping_rule": "exactly one run of the frozen design; no optional stopping, no arm added after seeing results",
+  "reporting_rule": "all arms are reported, including null and negative ones; a flat or negative curve is reported as such"
+}

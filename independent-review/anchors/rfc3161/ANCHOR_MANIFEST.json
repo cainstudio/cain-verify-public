@@ -1,0 +1,28 @@
+{
+ "anchored_files": {
+  "benchmarks/crossgen/PREREGISTRATION.json": "f5f2e08f4e31221dd36f2b6f91216b0c848f32be55a78a9677802395409e2e97",
+  "benchmarks/heldout/run-2026-12-07/COMMITMENT.json": "cf87586771a9bc4829ff9049510811c82e34a9a6bc601281df1fb024fbf48b03",
+  "evidence/ksr83-attested/INDEX.json": "4aba5f04c0fce9fca1bd72d288e03e02e133ef21d77fae59480356a206034fbb",
+  "evidence/ksr83-attested/KSR83_OMEGA_SEAL.json": "1e193ec08db4793dd168fbd898aa9fc87fe2a5429971a41d1f331fb0378a04eb",
+  "evidence/ksr83-attested/MANIFEST.sha256": "7e775aadbe4b38befb0e1533bc8f19770a004a75a1db292a23a41377b2b4609e",
+  "evidence/ksr83-attested/MERKLE_ROOT.txt": "ceb20dd088f4847f65b765e857004a79e35124dab4dd2134c930a18bd5f20c83",
+  "evidence/ksr83-attested/SIGNATURES.json": "e3b055bc120910cb80d45016e68a595f9f208e4ca70f35e6a2b2248dd2e56dd8",
+  "evidence/ksr83/KSR83_PREREGISTRATION.json": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
+  "evidence/ksr92-attested/INDEX.json": "f8ec11b345f05f1c95db77d1641be4e5db51abf4b9f45aa250e459001a781151",
+  "evidence/ksr92-attested/KSR92_OMEGA_SEAL.json": "8dc818a825778bfe88c5e0ed76eb16c3440f07f02fb5fa2133829b2a057e7fa5",
+  "evidence/ksr92-attested/MANIFEST.sha256": "aa7e2af1d7a473529fd9b215e4c6204fdc2bde89903f169671693dc5ae02c8d4",
+  "evidence/ksr92-attested/MERKLE_ROOT.txt": "1cdb2bb1e5675ad892c1e30541929544dc3225dee0f6364d0ba1504a2a7f033b",
+  "evidence/ksr92-attested/SIGNATURES.json": "c169e36e2e9307159004c948684b070986ecc6c818529521dd13f676b0e45c59",
+  "evidence/ksr92/KSR92_PREREGISTRATION.json": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0",
+  "verifier/pinned_keys.json": "f1223fbca8093e5f77b28ed3548747aca84693d15d4cd34c505a649de454f968"
+ },
+ "created_at_utc": "2026-12-07T11:53:57Z",
+ "organization": "FIRME AI CORPORATION",
+ "schema": "cain42.rfc3161.anchor_manifest.v1",
+ "scope": "review-time dual-TSA external RFC 3161 timestamp over pinned Ed25519 keys, attested evidence envelopes, seals, and preregistrations; NOT retroactive pre-run timing",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "tsas": [
+  "http://timestamp.digicert.com",
+  "http://timestamp.sectigo.com"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "cain42.ksr40.bd.substrate.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "families": {
+    "A_breadth": "depth-3 over primitives; needs a materialised primitive-pair intermediate",
+    "B_depth": "depth-4 over motifs; needs a materialised motif-pair intermediate"
+  },
+  "shared_budget": {
+    "total": 96,
+    "cap_added": 24,
+    "mine_cost": 1,
+    "synth_cost": 4
+  },
+  "hidden_signal": "family never exposed; dev is 75/25 family-weighted",
+  "complementarity_definition": "mean per-mission oracle minus best fixed policy mean"
+}

@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.evidence.signatures.v1",
+ "algorithm": "Ed25519",
+ "key_id": "cain42/evidence/2026-12",
+ "signer": "FIRME AI CORPORATION (key holder)",
+ "created_at": "2026-12-07T12:19:17Z",
+ "payload": {
+  "domain": "cain42.evidence.bundle.v1",
+  "experiment_id": "KSR-22",
+  "merkle_root": "c806a3bcc88eb413c4f01a48fd3bebb7da9cda6ead9ecf6fe2659b6f664d80e8",
+  "index_sha256": "28ff04c3189b7618d2fbe20645d84b8e1afaa6c34791ffee35d28f831a745fbe"
+ },
+ "signature_b64": "9wY7kDMwOjr5vEosiLKwx4W0yUEWGDO9XibQsfUYsKzWCwe0gCiLvfvmabF5+UxiUUgX9UJ/9uQpN63D1HsbCg==",
+ "means": "Vendor-signed publication integrity, not independent review, not scientific truth."
+}

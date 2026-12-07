@@ -1,0 +1,41 @@
+{
+  "schema": "cain42.ksr47.meta_hyper_audit.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "design": {
+    "world": "KSR-47 drifting HMM, sigma=0.9, K=4, p~U(0.50,0.99) per epoch",
+    "epochs": 16,
+    "salts": 12,
+    "gammas": [0.90, 0.95, 0.97, 0.99, 0.999],
+    "best_fixed_gamma": 0.99,
+    "meta_rules": {
+      "ENSEMBLE": "fixed cumulative-accuracy selection over gammas",
+      "CHAIN": "recency-weighted selection over gammas, inherited"
+    }
+  },
+  "means": {
+    "ORACLE": 1.0,
+    "RESET": 0.963151,
+    "ENSEMBLE": 0.962630,
+    "CHAIN": 0.962500,
+    "FIXED": 0.961979
+  },
+  "contrasts": {
+    "CHAIN_vs_FIXED": {"mean_diff": 0.000521, "ci95": [-0.001213, 0.002255], "mde80": 0.002477, "status": "INFORMATIVE_NULL"},
+    "CHAIN_vs_ENSEMBLE": {"mean_diff": -0.000130, "ci95": [-0.000702, 0.000442], "mde80": 0.000817, "status": "INFORMATIVE_NULL"},
+    "ENSEMBLE_vs_FIXED": {"mean_diff": 0.000651, "ci95": [-0.001138, 0.002440], "mde80": 0.002555, "status": "INFORMATIVE_NULL"}
+  },
+  "verdict": "PATH_2_CLOSED__FIXED_STATEFUL_MATCHES_META_LEARNERS",
+  "findings": [
+    "All non-oracle arms land at 0.962-0.963; the fixed estimator is already near-optimal.",
+    "Meta-learning the forgetting rate does not separate from the best fixed gamma (+0.0005, MDE 0.0025).",
+    "The recency meta-rule does not beat the fixed cumulative ensemble (-0.0001).",
+    "RESET (no inherited counts) is statistically indistinguishable from the inherited arms.",
+    "Therefore non-stationary adaptation, as constructed here, closes: inheritance and meta-learning add nothing over the strongest fixed stateful mechanism."
+  ],
+  "structural_implication": "In a closed mechanism class, a fixed control can instantiate any member, including stateful, temporal, and meta-learned members. Compounding beyond that requires the class to grow (open-ended generation) or a measured learning-speed advantage at matched compute.",
+  "remaining_paths": [
+    "Path 1: open-ended generative operator/program space, compared with the best fixed program at equal synthesis depth.",
+    "Path 3: sample-efficiency gain at matched compute; the chain must identify the active mechanism from fewer observations than any fixed learner with the same budget."
+  ],
+  "external_reproduction": 0
+}

@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.ksr83.omega_seal_record.v2",
+ "seal_label": "OMEGA-000002051",
+ "seal_number": 2051,
+ "verdict": "DENIED",
+ "official_seal_file": "https://clawx.click/evidence/omega-publication-seals/seals/ksr83-recursive-intelligence-breakthrough-2026-12-06.json",
+ "bundle": "https://clawx.click/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/",
+ "bundle_merkle_root": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+ "corrected_at": "2026-12-06T23:03:44.104099+00:00",
+ "means": "Integrity of the record at sealing time. Not external review, not scientific truth.",
+ "superseded_false_label": "OMEGA-000002016",
+ "correction": "An earlier version of this record claimed OMEGA-000002016, a label hard-coded by the publish script and never issued for this bundle. It is superseded by the official seal above."
+}

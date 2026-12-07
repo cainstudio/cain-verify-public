@@ -1,0 +1,37 @@
+{
+  "schema": "cain42.ksr40.bd.policy_matrix.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "per_family": {
+    "A": {
+      "n": 12,
+      "best_fixed_index": 0,
+      "best_fixed": 0.6875,
+      "oracle": 0.6875,
+      "headroom": 0.0,
+      "best_fixed_policy": "m1.00-s0.00-mine_first"
+    },
+    "B": {
+      "n": 12,
+      "best_fixed_index": 6,
+      "best_fixed": 0.677083,
+      "oracle": 0.677083,
+      "headroom": 0.0,
+      "best_fixed_policy": "m0.00-s0.75-synth_first"
+    }
+  },
+  "fixed": {
+    "0": 0.34375,
+    "1": 0.34375,
+    "2": 0.3125,
+    "3": 0.292969,
+    "4": 0.290365,
+    "5": 0.313802,
+    "6": 0.338542,
+    "7": 0.338542,
+    "8": 0.34375,
+    "9": 0.338542,
+    "10": 0.290365,
+    "11": 0.302083
+  },
+  "best_fixed": "m1.00-s0.00-mine_first"
+}

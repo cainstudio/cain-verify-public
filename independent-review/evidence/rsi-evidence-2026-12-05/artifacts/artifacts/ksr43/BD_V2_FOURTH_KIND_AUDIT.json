@@ -1,0 +1,43 @@
+{
+  "schema": "cain42.ksr43.v2.fourth_kind_audit.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "audited_artifact": "artifacts/ksr43/KSR43_V2_FOURTH_KIND.json",
+  "question": "Does adding a fourth mission kind and an ensemble operator produce recursive compounding beyond the strongest fixed composition?",
+  "level_mapping_observed": [
+    {"gen": 0, "level": 1, "admitted": true},
+    {"gen": 1, "level": 2, "admitted": true},
+    {"gen": 2, "level": 3, "admitted": true},
+    {"gen": 3, "level": 4, "admitted": true},
+    {"gen": 4, "level": 4, "admitted": false, "note": "no-op generation; G4_vs_G3 is not an ensemble test"}
+  ],
+  "fixed_level_means": {"L0": 0.305, "L1": 0.4429, "L2": 0.5219, "L3": 0.6404, "L4": 0.736},
+  "fixed_level_steps_on_same_final_suite": {
+    "L1_vs_L0": {"mean_diff": 0.1379, "ci95": [0.1049, 0.1708], "mde80": 0.0471, "status": "CONFIRMED"},
+    "L2_vs_L1": {"mean_diff": 0.0790, "ci95": [0.0650, 0.0931], "mde80": 0.0201, "status": "CONFIRMED"},
+    "L3_vs_L2": {"mean_diff": 0.1185, "ci95": [0.0933, 0.1437], "mde80": 0.0360, "status": "CONFIRMED"},
+    "L4_vs_L3": {"mean_diff": 0.0956, "ci95": [0.0746, 0.1166], "mde80": 0.0300, "status": "CONFIRMED"}
+  },
+  "compounding_test": {
+    "contrast": "CHAIN(final) vs FIXED_L4 deployed at generation 0",
+    "n": 384,
+    "mean_diff": 0.0014,
+    "ci95": [-0.0129, 0.0157],
+    "mde80": 0.0204,
+    "p": 0.847,
+    "status": "INFORMATIVE_NULL"
+  },
+  "verdict": "ENSEMBLE_IS_A_REAL_FIXED_CAPABILITY__NO_COMPOUNDING_BEYOND_FIXED_COMPOSITION",
+  "findings": [
+    "The ensemble operator adds a real decision-grade capability: a fixed L4 beats a fixed L3 by +0.0956 (CI 0.0746..0.1166, MDE 0.0300).",
+    "The chain reaches L4 and then ties a fixed L4 deployed at generation 0 (+0.0014, CI -0.0129..0.0157, MDE 0.0204).",
+    "The relayed 'G4 vs G3 = +0.009 / diluted' is a no-op generation: the ensemble was acquired at the L3->L4 step (the contrast labelled G3 vs G2).",
+    "In a finite stationary declared mechanism space the best fixed composition is the ceiling; an adaptive chain can reach it but cannot exceed it without exploration cost."
+  ],
+  "what_would_change_the_verdict": [
+    "An open-ended generative operator space (program synthesis) where the fixed control is the best fixed program at the same depth and the chain finds deeper/better programs.",
+    "A non-stationary world where no single fixed composition stays optimal, and the chain's measured adaptation speed improves across shifts.",
+    "A measured sample-efficiency gain: the chain identifies the right mechanism from fewer observations than any fixed policy requires, at matched compute."
+  ],
+  "limitations": ["constructed payoff-table world", "declared operator ladder", "external reproduction 0"],
+  "preserved_not_deleted": true
+}

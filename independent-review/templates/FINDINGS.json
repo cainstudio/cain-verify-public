@@ -1,0 +1,29 @@
+{
+  "schema": "cain42.external_review.findings.v1",
+  "instructions": "One record per finding. A finding is not resolved until a retest is recorded.",
+  "findings": [
+    {
+      "id": "",
+      "title": "",
+      "severity": "INFORMATIONAL",
+      "component": "",
+      "package_commit": "",
+      "preconditions": "",
+      "reproduction_steps": [],
+      "expected": "",
+      "observed": "",
+      "impact": "",
+      "remediation": "",
+      "status": "OPEN",
+      "allowed_status": ["OPEN", "PARTIALLY_FIXED", "FIXED_PENDING_RETEST", "RESOLVED_AFTER_RETEST", "WONT_FIX", "INFORMATIONAL"],
+      "retest": {
+        "required": true,
+        "date": "",
+        "by": "",
+        "result": ""
+      },
+      "evidence_url": "",
+      "public": true
+    }
+  ]
+}

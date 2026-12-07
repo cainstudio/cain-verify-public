@@ -1,0 +1,22 @@
+# Pinned third-party packages the PBFT engine imports when the campaign runs.
+# Resolved 2026-10-11 on CPython 3.14.4, Linux x86_64 (manylinux_2_34). Hashes are for those wheels only;
+# another platform or Python needs its own lock. The harness itself (run_campaign.py, recompute_summary.py)
+# uses the standard library only.
+#
+#   python3 -m pip install --require-hashes --no-deps -r requirements.lock
+#
+cryptography==46.0.5 --hash=sha256:4c3341037c136030cb46e4b1e17b7418ea4cbd9dd207e4a6f3b2b24e0d4ac731
+httpx==0.28.1 --hash=sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad
+httpcore==1.0.9 --hash=sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55
+anyio==4.11.0 --hash=sha256:0287e96f4d26d4149305414d4e3bc32f0dcd0862365a4bddea19d7a1ec38c4fc
+h11==0.16.0 --hash=sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86
+certifi==2026.1.4 --hash=sha256:9943707519e4add1115f44c2bc244f782c0249876bf51b6599fee1ffbedd685c
+idna==3.11 --hash=sha256:771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea
+sniffio==1.3.1 --hash=sha256:2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2
+bcrypt==5.0.0 --hash=sha256:611f0a17aa4a25a69362dcc299fda5c8a3d4f160e2abb3831041feb77393a14a
+# Added 2026-10-28: cryptography 46 loads its Ed25519 backend through cffi. Without these two, installing this lock
+# with --no-deps into a clean environment leaves the engine with HAS_ED25519 = False; every pinned-key signature
+# then fails closed and even SCEN-01 times out (all DENY, no safety violation, campaign NOT_AS_EXPECTED).
+# The 2026-10-11 run passed because the host Python already had cffi installed.
+cffi==2.1.1 --hash=sha256:b0431303acaea1089ad4b3e9ce4e6518193def1118d4073ca848635ee4ea2e96
+pycparser==3.11 --hash=sha256:51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80

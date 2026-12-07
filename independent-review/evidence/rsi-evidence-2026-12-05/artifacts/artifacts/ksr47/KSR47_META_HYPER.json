@@ -1,0 +1,2953 @@
+{
+  "schema": "cain42.ksr47.meta_hyper.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "design": {
+    "gammas": [
+      0.9,
+      0.95,
+      0.97,
+      0.99,
+      0.999
+    ],
+    "best_fixed_gamma": 0.99,
+    "train_scores": {
+      "0.9": 0.96875,
+      "0.95": 0.967969,
+      "0.97": 0.96875,
+      "0.99": 0.969531,
+      "0.999": 0.967187
+    },
+    "recency": 0.8,
+    "salts": 12,
+    "epochs": 16,
+    "sigma": 0.35
+  },
+  "means": {
+    "ORACLE": 1.0,
+    "FIXED": 0.961979,
+    "RESET": 0.963151,
+    "ENSEMBLE": 0.96263,
+    "CHAIN": 0.9625
+  },
+  "contrasts": {
+    "CHAIN_vs_FIXED": {
+      "n": 192,
+      "mean_diff": 0.000521,
+      "ci95": [
+        -0.001213,
+        0.002255
+      ],
+      "mde80": 0.002477,
+      "status": "INFORMATIVE_NULL"
+    },
+    "CHAIN_vs_ENSEMBLE": {
+      "n": 192,
+      "mean_diff": -0.00013,
+      "ci95": [
+        -0.000702,
+        0.000442
+      ],
+      "mde80": 0.000817,
+      "status": "INFORMATIVE_NULL"
+    },
+    "ENSEMBLE_vs_FIXED": {
+      "n": 192,
+      "mean_diff": 0.000651,
+      "ci95": [
+        -0.001138,
+        0.00244
+      ],
+      "mde80": 0.002555,
+      "status": "INFORMATIVE_NULL"
+    }
+  },
+  "rows": [
+    {
+      "salt": "ksr47m-0",
+      "epoch": 0,
+      "p": 0.985506,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 1,
+      "p": 0.710258,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 2,
+      "p": 0.745765,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 3,
+      "p": 0.776707,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 4,
+      "p": 0.506461,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 5,
+      "p": 0.887991,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 6,
+      "p": 0.898014,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 7,
+      "p": 0.729739,
+      "ORACLE": 1.0,
+      "FIXED": 0.875,
+      "RESET": 0.85,
+      "ENSEMBLE": 0.875,
+      "CHAIN": 0.875,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 8,
+      "p": 0.979167,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 9,
+      "p": 0.720627,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 10,
+      "p": 0.8622,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 11,
+      "p": 0.61316,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 12,
+      "p": 0.843645,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 13,
+      "p": 0.560151,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 14,
+      "p": 0.962843,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-0",
+      "epoch": 15,
+      "p": 0.54009,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 0,
+      "p": 0.886654,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 1,
+      "p": 0.568535,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 2,
+      "p": 0.675742,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 3,
+      "p": 0.723115,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 4,
+      "p": 0.875204,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 5,
+      "p": 0.904493,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 6,
+      "p": 0.771615,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 7,
+      "p": 0.751114,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 8,
+      "p": 0.632255,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 9,
+      "p": 0.861385,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 10,
+      "p": 0.980965,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 11,
+      "p": 0.659417,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 12,
+      "p": 0.979224,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 13,
+      "p": 0.564414,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 14,
+      "p": 0.531309,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-1",
+      "epoch": 15,
+      "p": 0.723643,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 0,
+      "p": 0.881408,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 1,
+      "p": 0.957982,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 2,
+      "p": 0.741353,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 3,
+      "p": 0.583469,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 4,
+      "p": 0.596272,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 5,
+      "p": 0.655125,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 6,
+      "p": 0.751932,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 7,
+      "p": 0.722725,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 8,
+      "p": 0.866581,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 9,
+      "p": 0.673767,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 10,
+      "p": 0.85896,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 11,
+      "p": 0.694396,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 12,
+      "p": 0.619215,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 13,
+      "p": 0.812379,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 14,
+      "p": 0.766539,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-2",
+      "epoch": 15,
+      "p": 0.834813,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 0,
+      "p": 0.828756,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 1,
+      "p": 0.691629,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 2,
+      "p": 0.77414,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 3,
+      "p": 0.527989,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 4,
+      "p": 0.979243,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 5,
+      "p": 0.96896,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 6,
+      "p": 0.818692,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 7,
+      "p": 0.554418,
+      "ORACLE": 1.0,
+      "FIXED": 0.85,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 8,
+      "p": 0.983156,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 9,
+      "p": 0.750346,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 10,
+      "p": 0.6047,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 11,
+      "p": 0.539813,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 12,
+      "p": 0.66811,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 13,
+      "p": 0.880386,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 14,
+      "p": 0.630703,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-3",
+      "epoch": 15,
+      "p": 0.755452,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 0,
+      "p": 0.898465,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 1,
+      "p": 0.808733,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 2,
+      "p": 0.697292,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.9,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 3,
+      "p": 0.623994,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 4,
+      "p": 0.77277,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.9,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 5,
+      "p": 0.844911,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 6,
+      "p": 0.97265,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 7,
+      "p": 0.635582,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 8,
+      "p": 0.899579,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 9,
+      "p": 0.523484,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 10,
+      "p": 0.742174,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 11,
+      "p": 0.659723,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 12,
+      "p": 0.898815,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 13,
+      "p": 0.760513,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 14,
+      "p": 0.584642,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-4",
+      "epoch": 15,
+      "p": 0.934301,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.999,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 0,
+      "p": 0.777411,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.9,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 1,
+      "p": 0.941703,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 2,
+      "p": 0.538266,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 3,
+      "p": 0.813951,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 4,
+      "p": 0.613127,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 5,
+      "p": 0.896919,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 6,
+      "p": 0.646131,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 7,
+      "p": 0.854968,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 8,
+      "p": 0.765448,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 9,
+      "p": 0.63889,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 10,
+      "p": 0.831121,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 11,
+      "p": 0.804195,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 12,
+      "p": 0.987327,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 13,
+      "p": 0.895388,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 14,
+      "p": 0.536248,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-5",
+      "epoch": 15,
+      "p": 0.792113,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 0,
+      "p": 0.798494,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 1,
+      "p": 0.546181,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 2,
+      "p": 0.987956,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 3,
+      "p": 0.758799,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 4,
+      "p": 0.86294,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 5,
+      "p": 0.761529,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 6,
+      "p": 0.810883,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 7,
+      "p": 0.646386,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 8,
+      "p": 0.679647,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 9,
+      "p": 0.870813,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 10,
+      "p": 0.766755,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 11,
+      "p": 0.881257,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 12,
+      "p": 0.521673,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 13,
+      "p": 0.709214,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.825,
+      "ENSEMBLE": 0.875,
+      "CHAIN": 0.875,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 14,
+      "p": 0.603146,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-6",
+      "epoch": 15,
+      "p": 0.823626,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.9,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.999
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 0,
+      "p": 0.695333,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 1,
+      "p": 0.609943,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 2,
+      "p": 0.664846,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 3,
+      "p": 0.846771,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 4,
+      "p": 0.827097,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 5,
+      "p": 0.808154,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 6,
+      "p": 0.984567,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 7,
+      "p": 0.9265,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 8,
+      "p": 0.861016,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 9,
+      "p": 0.886942,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 10,
+      "p": 0.663152,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 11,
+      "p": 0.866286,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 12,
+      "p": 0.501735,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 13,
+      "p": 0.670213,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 14,
+      "p": 0.621274,
+      "ORACLE": 1.0,
+      "FIXED": 0.875,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.875,
+      "CHAIN": 0.875,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-7",
+      "epoch": 15,
+      "p": 0.675231,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 0,
+      "p": 0.712707,
+      "ORACLE": 1.0,
+      "FIXED": 0.875,
+      "RESET": 0.875,
+      "ENSEMBLE": 0.875,
+      "CHAIN": 0.875,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 1,
+      "p": 0.950504,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 2,
+      "p": 0.631754,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 3,
+      "p": 0.972923,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 4,
+      "p": 0.931439,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 5,
+      "p": 0.658619,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 6,
+      "p": 0.68384,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 7,
+      "p": 0.573522,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 8,
+      "p": 0.722953,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 9,
+      "p": 0.949425,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 10,
+      "p": 0.689006,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 11,
+      "p": 0.752662,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 12,
+      "p": 0.949861,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 13,
+      "p": 0.963686,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 14,
+      "p": 0.632571,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-8",
+      "epoch": 15,
+      "p": 0.876873,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 0,
+      "p": 0.685831,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 1,
+      "p": 0.526464,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 2,
+      "p": 0.894569,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 3,
+      "p": 0.657192,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 4,
+      "p": 0.789211,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 5,
+      "p": 0.983287,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 6,
+      "p": 0.655828,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 7,
+      "p": 0.585262,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.9,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 8,
+      "p": 0.940612,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 9,
+      "p": 0.827953,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 10,
+      "p": 0.961611,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 11,
+      "p": 0.83135,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 12,
+      "p": 0.779719,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 13,
+      "p": 0.665933,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 14,
+      "p": 0.699724,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-9",
+      "epoch": 15,
+      "p": 0.787454,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 0,
+      "p": 0.727419,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 1,
+      "p": 0.933391,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 2,
+      "p": 0.878386,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 3,
+      "p": 0.543932,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 4,
+      "p": 0.505259,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 5,
+      "p": 0.691393,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 6,
+      "p": 0.800548,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 7,
+      "p": 0.513344,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 8,
+      "p": 0.631009,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 9,
+      "p": 0.571965,
+      "ORACLE": 1.0,
+      "FIXED": 0.9,
+      "RESET": 0.9,
+      "ENSEMBLE": 0.9,
+      "CHAIN": 0.9,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 10,
+      "p": 0.631082,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 0.975,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 11,
+      "p": 0.601603,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.9,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 12,
+      "p": 0.930922,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.97,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 13,
+      "p": 0.96063,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.97,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 14,
+      "p": 0.584415,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.97,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-10",
+      "epoch": 15,
+      "p": 0.948933,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.97,
+        "CHAIN": 0.97
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 0,
+      "p": 0.615538,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.99,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 1,
+      "p": 0.872353,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 2,
+      "p": 0.918812,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 3,
+      "p": 0.960349,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 0.975,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 4,
+      "p": 0.796651,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 5,
+      "p": 0.550577,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 1.0,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.95,
+        "CHAIN": 0.95
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 6,
+      "p": 0.513206,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 7,
+      "p": 0.76207,
+      "ORACLE": 1.0,
+      "FIXED": 0.975,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.975,
+      "CHAIN": 0.975,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 8,
+      "p": 0.955211,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 9,
+      "p": 0.767274,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 10,
+      "p": 0.609011,
+      "ORACLE": 1.0,
+      "FIXED": 1.0,
+      "RESET": 1.0,
+      "ENSEMBLE": 1.0,
+      "CHAIN": 1.0,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 11,
+      "p": 0.779815,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 12,
+      "p": 0.92779,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.975,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 13,
+      "p": 0.615916,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.99
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 14,
+      "p": 0.573153,
+      "ORACLE": 1.0,
+      "FIXED": 0.95,
+      "RESET": 0.95,
+      "ENSEMBLE": 0.95,
+      "CHAIN": 0.95,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    },
+    {
+      "salt": "ksr47m-11",
+      "epoch": 15,
+      "p": 0.832045,
+      "ORACLE": 1.0,
+      "FIXED": 0.925,
+      "RESET": 0.925,
+      "ENSEMBLE": 0.925,
+      "CHAIN": 0.925,
+      "picked": {
+        "FIXED": 0.99,
+        "ENSEMBLE": 0.9,
+        "CHAIN": 0.9
+      }
+    }
+  ],
+  "reading": "CHAIN must beat both the best fixed gamma and the fixed cumulative ensemble on fresh epochs. A tie closes path 2.",
+  "limitations": [
+    "constructed Gaussian-signal HMM",
+    "one persistence parameter",
+    "no external reproduction"
+  ],
+  "model_calls": 0
+}

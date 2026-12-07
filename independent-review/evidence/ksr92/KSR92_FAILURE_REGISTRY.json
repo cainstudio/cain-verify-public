@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.ksr92.failure_registry.v1",
+ "items": [
+  {
+   "id": "F1",
+   "what": "No shared operator identity across generations (generator draws independently).",
+   "where": "KSR92_IDENTITY.json"
+  },
+  {
+   "id": "F2",
+   "what": "Pilot: validation-length ratchet bought cost with false identifications; replaced before freeze.",
+   "where": "KSR92_PREREGISTRATION.json pilot_disclosure"
+  },
+  {
+   "id": "F3",
+   "what": "Pilot: the improver starved its own calibration once its prior was right (no wrong hypotheses left to observe).",
+   "where": "pilot_disclosure"
+  },
+  {
+   "id": "F4",
+   "what": "NO_SYMMETRY_SEARCH is vacuous in this design: total-degree bound dominates per-variable bounds.",
+   "where": "H6 decision"
+  },
+  {
+   "id": "F5",
+   "what": "KSR-91 Part B (joint search) source is not in scripts/evolution_ksr91_structure.py; only its JSON output exists.",
+   "where": "KSR92_PHASE0.json"
+  },
+  {
+   "id": "F6",
+   "what": "KSR-89 publishes two incompatible headlines: INTERNAL_BREAKTHROUGH (10/10 Holm) and a gauge identity of 0/3; FULL held_late (0.434) < held_early (0.657).",
+   "where": "KSR92_PHASE0.json"
+  },
+  {
+   "id": "T-H2_reuse_vs_task_specific",
+   "what": "H2_reuse_vs_task_specific: INFORMATIVE_NULL",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H3_vs_human_shared_model",
+   "what": "H3_vs_human_shared_model: INFORMATIVE_NULL",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H5_latent_mapping",
+   "what": "H5_latent_mapping: INFORMATIVE_NULL",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H6_symmetry",
+   "what": "H6_symmetry: IDENTICAL",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H7a_shuffled_tasks",
+   "what": "H7a_shuffled_tasks: UNDERPOWERED",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H7b_shuffled_arguments",
+   "what": "H7b_shuffled_arguments: INFORMATIVE_NULL",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H8_second_order_vs_frozen",
+   "what": "H8_second_order_vs_frozen: INFORMATIVE_NULL",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H9_vs_reset",
+   "what": "H9_vs_reset: SIGNIFICANT_BELOW_SESOI",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H10_compounding_vs_compute_matched",
+   "what": "H10_compounding_vs_compute_matched: INFORMATIVE_NULL",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H12_cross_domain_vs_task_specific",
+   "what": "H12_cross_domain_vs_task_specific: UNDERPOWERED",
+   "where": "KSR92_STATISTICS.json"
+  },
+  {
+   "id": "T-H11_within_lineage_improvement",
+   "what": "H11_within_lineage_improvement: UNDERPOWERED",
+   "where": "KSR92_STATISTICS.json"
+  }
+ ]
+}

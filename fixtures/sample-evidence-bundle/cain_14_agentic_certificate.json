@@ -1,0 +1,18 @@
+{
+  "certificate_id": "CERT-CAIN-14-AGENTIC-ffcddbb9",
+  "standard": "CAIN TRUST FABRIC 14.0 SPECIFICATION",
+  "issued_to": "CAIN Distributed Autonomous Agent Runtime",
+  "issued_by": "CAIN Sovereign Trust Root",
+  "issued_at": "2026-09-14T17:15:38.614652+00:00",
+  "canonical_invariant_hash": "75a1c0a79e5e3dfd6f07ca86410b0cdbad1d22c68ec8d9700b3a5337c91ab623",
+  "invariants_evaluated": 200,
+  "invariants_satisfied": 200,
+  "redteam_evaluated": 120,
+  "redteam_blocked": 120,
+  "frontier_knowledge_hash": "28264f3f5916f5e3db907cc89f7577537f4dc21503f431b24b569fc0b1308fee",
+  "claims_digest": "07ba8250d7ed6534e1682db6c133b1d1757f3d03dfc250e765235747a9d27817",
+  "proof_digest": "603f17a274110781f5c78a3b4a23e2c24dab81b318edec57852813f2e9f27523",
+  "status": "VALID_ACTIVE_UNCONDITIONAL",
+  "attestation_public_key": "KS1ch/ZuwEPG1xr6hE9UfHji68aayhElXnWqIxyJ6+E=",
+  "signature": "Dz9QJOvutEFDX4v8qFlOKsl3EIkhY6MLWjkiBC7T6Bi6Xk/VFnoJWgjD87JCxRs1UiP3C4qXaebUI5Q+4lRvBw=="
+}

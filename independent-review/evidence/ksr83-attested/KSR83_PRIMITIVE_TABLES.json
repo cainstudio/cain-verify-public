@@ -1,0 +1,6827 @@
+{
+ "schema": "cain42.ksr83.primitive_tables.v1",
+ "salt": "ksr83-confirmatory",
+ "note": "deterministic replay; engine modules unchanged. train-domain admission counts must equal the sealed record.",
+ "seeds": [
+  {
+   "seed": 8100,
+   "admitted": 30,
+   "wall_seconds": 37.755375623703,
+   "records": [
+    {
+     "domain": "Z5",
+     "task": "Z5:0:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "429ad9876fa7d560",
+     "table": [
+      [
+       1,
+       1,
+       4,
+       0,
+       4
+      ],
+      [
+       0,
+       2,
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       2,
+       2,
+       0
+      ],
+      [
+       4,
+       0,
+       4,
+       1,
+       1
+      ],
+      [
+       4,
+       2,
+       3,
+       2,
+       4
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:0:train:3",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "0b0af21b58e92f1f",
+     "table": [
+      [
+       2,
+       2,
+       0,
+       1,
+       0
+      ],
+      [
+       3,
+       2,
+       4,
+       4,
+       2
+      ],
+      [
+       2,
+       0,
+       1,
+       0,
+       2
+      ],
+      [
+       4,
+       1,
+       1,
+       4,
+       0
+      ],
+      [
+       4,
+       0,
+       4,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:0:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "0a2409aea9331001",
+     "table": [
+      [
+       4,
+       4,
+       4,
+       4,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       3,
+       1
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:0:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "bf5e8ffa51a9e748",
+     "table": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:1:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "7e66ed72adef3109",
+     "table": [
+      [
+       2,
+       1,
+       1,
+       3,
+       3
+      ],
+      [
+       0,
+       4,
+       4,
+       1,
+       1
+      ],
+      [
+       2,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       4
+      ],
+      [
+       3,
+       2,
+       1,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:1:train:2",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "4bc1c2c76bedf484",
+     "table": [
+      [
+       1,
+       0,
+       4,
+       3,
+       2
+      ],
+      [
+       3,
+       1,
+       4,
+       2,
+       0
+      ],
+      [
+       2,
+       4,
+       1,
+       3,
+       0
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:1:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "d0ad78af76862d0f",
+     "table": [
+      [
+       0,
+       3,
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       4,
+       2,
+       0,
+       3
+      ],
+      [
+       2,
+       0,
+       3,
+       1,
+       4
+      ],
+      [
+       3,
+       1,
+       4,
+       2,
+       0
+      ],
+      [
+       4,
+       2,
+       0,
+       3,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:2:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "5491a46c110f1ac4",
+     "table": [
+      [
+       3,
+       4,
+       1,
+       4,
+       3
+      ],
+      [
+       2,
+       3,
+       0,
+       3,
+       2
+      ],
+      [
+       1,
+       2,
+       4,
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       3,
+       1,
+       0
+      ],
+      [
+       4,
+       0,
+       2,
+       0,
+       4
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:2:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "c790c13410f5b630",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       2,
+       3,
+       4,
+       0,
+       1
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:2:train:3",
+     "proc": [
+      "const",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "b40711a88c703975",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:3:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "ef7cd9fb5245e08c",
+     "table": [
+      [
+       1,
+       4,
+       0,
+       3,
+       3
+      ],
+      [
+       0,
+       1,
+       4,
+       3,
+       3
+      ],
+      [
+       4,
+       3,
+       3,
+       3,
+       3
+      ],
+      [
+       3,
+       0,
+       2,
+       3,
+       3
+      ],
+      [
+       2,
+       2,
+       1,
+       3,
+       3
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:3:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "f6190e38540dffe3",
+     "table": [
+      [
+       4,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       3,
+       3,
+       3,
+       3
+      ],
+      [
+       0,
+       4,
+       4,
+       4,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:3:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "cbd95ae5ef881069",
+     "table": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:4:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "d2e8168ee152499f",
+     "table": [
+      [
+       1,
+       1,
+       1,
+       3,
+       4
+      ],
+      [
+       2,
+       3,
+       4,
+       1,
+       4
+      ],
+      [
+       4,
+       1,
+       1,
+       2,
+       2
+      ],
+      [
+       4,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:4:train:2",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "8074d14eb566af94",
+     "table": [
+      [
+       4,
+       4,
+       2,
+       1,
+       2
+      ],
+      [
+       4,
+       4,
+       2,
+       1,
+       2
+      ],
+      [
+       1,
+       4,
+       3,
+       4,
+       1
+      ],
+      [
+       1,
+       4,
+       3,
+       4,
+       1
+      ],
+      [
+       2,
+       3,
+       0,
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9473684210526315
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:4:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "4296cb301e4ce4e8",
+     "table": [
+      [
+       4,
+       4,
+       4,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1,
+       3,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       4,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:4:train:1",
+     "proc": [
+      "poly",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "252c0b6b080fa045",
+     "table": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:5:train:1",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "0b23c69830d3ca33",
+     "table": [
+      [
+       2,
+       3,
+       4,
+       4,
+       1
+      ],
+      [
+       0,
+       2,
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3,
+       4,
+       4,
+       2
+      ],
+      [
+       3,
+       0,
+       3,
+       3,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "819cc898baee1e98",
+     "table": [
+      [
+       3,
+       5,
+       5,
+       3,
+       6,
+       0,
+       6
+      ],
+      [
+       5,
+       1,
+       2,
+       1,
+       5,
+       0,
+       0
+      ],
+      [
+       1,
+       5,
+       0,
+       0,
+       5,
+       1,
+       2
+      ],
+      [
+       5,
+       3,
+       6,
+       0,
+       6,
+       3,
+       5
+      ],
+      [
+       3,
+       2,
+       6,
+       1,
+       1,
+       6,
+       2
+      ],
+      [
+       2,
+       2,
+       0,
+       3,
+       4,
+       3,
+       0
+      ],
+      [
+       2,
+       3,
+       2,
+       6,
+       1,
+       1,
+       6
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:2",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "5972ed7f56b8057f",
+     "table": [
+      [
+       1,
+       6,
+       1,
+       0,
+       3,
+       3,
+       0
+      ],
+      [
+       6,
+       2,
+       2,
+       6,
+       0,
+       5,
+       0
+      ],
+      [
+       2,
+       3,
+       1,
+       3,
+       2,
+       5,
+       5
+      ],
+      [
+       3,
+       2,
+       5,
+       5,
+       2,
+       3,
+       1
+      ],
+      [
+       2,
+       6,
+       0,
+       5,
+       0,
+       6,
+       2
+      ],
+      [
+       6,
+       1,
+       0,
+       3,
+       3,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       5,
+       6,
+       4,
+       6,
+       5
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:1:train:1",
+     "proc": [
+      "poly",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "b034046f408e3c94",
+     "table": [
+      [
+       6,
+       3,
+       3,
+       6,
+       5,
+       0,
+       5
+      ],
+      [
+       1,
+       0,
+       2,
+       0,
+       1,
+       5,
+       5
+      ],
+      [
+       0,
+       1,
+       5,
+       5,
+       1,
+       0,
+       2
+      ],
+      [
+       3,
+       6,
+       5,
+       0,
+       5,
+       6,
+       3
+      ],
+      [
+       3,
+       1,
+       2,
+       6,
+       6,
+       2,
+       1
+      ],
+      [
+       0,
+       0,
+       3,
+       2,
+       4,
+       2,
+       3
+      ],
+      [
+       1,
+       3,
+       1,
+       2,
+       6,
+       6,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:2:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "a5ba0acbc318f86e",
+     "table": [
+      [
+       3,
+       2,
+       1,
+       0,
+       6,
+       5,
+       4
+      ],
+      [
+       3,
+       0,
+       1,
+       0,
+       6,
+       5,
+       4
+      ],
+      [
+       1,
+       0,
+       6,
+       5,
+       4,
+       3,
+       0
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0,
+       6,
+       5
+      ],
+      [
+       0,
+       0,
+       3,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0,
+       6,
+       5
+      ],
+      [
+       1,
+       0,
+       6,
+       5,
+       4,
+       3,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9310344827586207
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:2:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "c2138dff96cc43d2",
+     "table": [
+      [
+       2,
+       1,
+       0,
+       6,
+       5,
+       4,
+       3
+      ],
+      [
+       2,
+       1,
+       0,
+       6,
+       5,
+       4,
+       3
+      ],
+      [
+       0,
+       6,
+       5,
+       4,
+       3,
+       2,
+       1
+      ],
+      [
+       3,
+       2,
+       1,
+       0,
+       6,
+       5,
+       4
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0,
+       6,
+       5
+      ],
+      [
+       3,
+       2,
+       1,
+       0,
+       6,
+       5,
+       4
+      ],
+      [
+       0,
+       6,
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:0:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "827526b04529b0f8",
+     "table": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       0,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       4,
+       5,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:0:train:5",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "5d2feca4bc3e3058",
+     "table": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       0,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       0,
+       5,
+       6
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.98
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:2:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "c44983c9dbbead02",
+     "table": [
+      [
+       6,
+       0,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       3,
+       4,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       0,
+       1,
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       4,
+       5,
+       6,
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       2,
+       5,
+       6,
+       0,
+       1,
+       2
+      ],
+      [
+       5,
+       6,
+       4,
+       5,
+       6,
+       0,
+       1
+      ],
+      [
+       2,
+       3,
+       3,
+       4,
+       5,
+       6,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:2:train:2",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "4fc7e30c74b8c78f",
+     "table": [
+      [
+       5,
+       1,
+       0,
+       0,
+       0,
+       0,
+       6
+      ],
+      [
+       3,
+       6,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       4,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       6,
+       1,
+       2,
+       3,
+       3,
+       3,
+       3
+      ],
+      [
+       4,
+       0,
+       4,
+       3,
+       4,
+       4,
+       4
+      ],
+      [
+       2,
+       5,
+       5,
+       5,
+       4,
+       5,
+       5
+      ],
+      [
+       0,
+       3,
+       6,
+       6,
+       6,
+       5,
+       6
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:0:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "ecc76962dcbd6187",
+     "table": [
+      [
+       4,
+       5,
+       1,
+       0,
+       3,
+       2
+      ],
+      [
+       4,
+       5,
+       2,
+       3,
+       0,
+       1
+      ],
+      [
+       4,
+       2,
+       1,
+       3,
+       0,
+       5
+      ],
+      [
+       4,
+       2,
+       5,
+       0,
+       3,
+       1
+      ],
+      [
+       4,
+       1,
+       2,
+       0,
+       3,
+       5
+      ],
+      [
+       4,
+       1,
+       5,
+       3,
+       0,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:0:train:4",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "5595a14bc95c06cc",
+     "table": [
+      [
+       4,
+       5,
+       1,
+       3,
+       0,
+       2
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       5,
+       4,
+       3,
+       1
+      ],
+      [
+       3,
+       1,
+       2,
+       0,
+       4,
+       5
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:2:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "825c590fa8f93026",
+     "table": [
+      [
+       0,
+       1,
+       5,
+       4,
+       3,
+       2
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       0,
+       5,
+       1,
+       3,
+       4,
+       2
+      ],
+      [
+       0,
+       5,
+       2,
+       4,
+       3,
+       1
+      ],
+      [
+       0,
+       2,
+       1,
+       4,
+       3,
+       5
+      ],
+      [
+       0,
+       2,
+       5,
+       3,
+       4,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    }
+   ],
+   "train_admitted": 18,
+   "sealed_train_admitted": 18,
+   "match": true
+  },
+  {
+   "seed": 8101,
+   "admitted": 25,
+   "wall_seconds": 17.374732494354248,
+   "records": [
+    {
+     "domain": "Z5",
+     "task": "Z5:0:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "3d1704a7fae6b1c6",
+     "table": [
+      [
+       3,
+       3,
+       4,
+       1,
+       4
+      ],
+      [
+       2,
+       4,
+       2,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       1,
+       3,
+       1,
+       0
+      ],
+      [
+       4,
+       2,
+       1,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:0:train:2",
+     "proc": [
+      "poly",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "1a43fe1d2850209c",
+     "table": [
+      [
+       2,
+       1,
+       1,
+       2,
+       4
+      ],
+      [
+       4,
+       3,
+       3,
+       4,
+       1
+      ],
+      [
+       2,
+       1,
+       1,
+       2,
+       4
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       3
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       3
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:0:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "c790c13410f5b630",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       2,
+       3,
+       4,
+       0,
+       1
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:0:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "cbd95ae5ef881069",
+     "table": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:1:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "3083263c26a8e586",
+     "table": [
+      [
+       2,
+       3,
+       4,
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       4,
+       1,
+       3
+      ],
+      [
+       3,
+       1,
+       4,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       4,
+       3,
+       2
+      ],
+      [
+       4,
+       4,
+       4,
+       4,
+       4
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:1:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "0a2409aea9331001",
+     "table": [
+      [
+       4,
+       4,
+       4,
+       4,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       3,
+       1
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:1:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "67abdd721024f0ff",
+     "table": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:2:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "fc38840d0f14e262",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       3,
+       4,
+       0,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:3:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "5b5b22474998cc3a",
+     "table": [
+      [
+       3,
+       3,
+       3,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       2,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:3:train:2",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "319c806a535e2208",
+     "table": [
+      [
+       0,
+       2,
+       3,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       2,
+       0,
+       3,
+       0
+      ],
+      [
+       0,
+       3,
+       0,
+       3,
+       0
+      ],
+      [
+       0,
+       3,
+       2,
+       2,
+       3
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:3:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "91c2d598e99588f1",
+     "table": [
+      [
+       0,
+       0,
+       4,
+       4,
+       0
+      ],
+      [
+       0,
+       1,
+       3,
+       3,
+       1
+      ],
+      [
+       0,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:3:train:1",
+     "proc": [
+      "poly",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "4296cb301e4ce4e8",
+     "table": [
+      [
+       4,
+       4,
+       4,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1,
+       3,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       4,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:3:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "6b1e73a0094b7b81",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:4:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "5496272f0d5736f5",
+     "table": [
+      [
+       0,
+       4,
+       3,
+       2,
+       4
+      ],
+      [
+       4,
+       4,
+       2,
+       4,
+       4
+      ],
+      [
+       3,
+       2,
+       0,
+       1,
+       3
+      ],
+      [
+       4,
+       4,
+       1,
+       0,
+       0
+      ],
+      [
+       4,
+       2,
+       3,
+       0,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:4:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "62cb6c6da532c9d8",
+     "table": [
+      [
+       0,
+       4,
+       3,
+       2,
+       1
+      ],
+      [
+       1,
+       0,
+       4,
+       3,
+       2
+      ],
+      [
+       2,
+       1,
+       0,
+       4,
+       3
+      ],
+      [
+       3,
+       2,
+       1,
+       0,
+       4
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:4:train:3",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "52a5c4a10657220c",
+     "table": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:5:train:1",
+     "proc": [
+      "poly",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "96febf578e12e6cf",
+     "table": [
+      [
+       2,
+       0,
+       1,
+       0,
+       2
+      ],
+      [
+       3,
+       1,
+       2,
+       1,
+       3
+      ],
+      [
+       0,
+       3,
+       4,
+       3,
+       0
+      ],
+      [
+       3,
+       1,
+       2,
+       1,
+       3
+      ],
+      [
+       2,
+       0,
+       1,
+       0,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "ba6b6ce8183ec33c",
+     "table": [
+      [
+       6,
+       3,
+       2,
+       3,
+       6,
+       4,
+       4
+      ],
+      [
+       6,
+       0,
+       3,
+       1,
+       1,
+       3,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       2,
+       6,
+       5,
+       6
+      ],
+      [
+       1,
+       3,
+       0,
+       6,
+       0,
+       3,
+       1
+      ],
+      [
+       3,
+       2,
+       2,
+       6,
+       4,
+       4,
+       6
+      ],
+      [
+       1,
+       1,
+       2,
+       2,
+       4,
+       1,
+       0
+      ],
+      [
+       2,
+       2,
+       4,
+       1,
+       0,
+       1,
+       4
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 0.96
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "f1c928c2a988d3f8",
+     "table": [
+      [
+       1,
+       0,
+       1,
+       4,
+       2,
+       2,
+       4
+      ],
+      [
+       3,
+       6,
+       4,
+       4,
+       6,
+       3,
+       2
+      ],
+      [
+       1,
+       1,
+       3,
+       0,
+       6,
+       0,
+       3
+      ],
+      [
+       2,
+       6,
+       5,
+       6,
+       2,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       3,
+       1,
+       1,
+       3,
+       0
+      ],
+      [
+       6,
+       4,
+       4,
+       6,
+       3,
+       2,
+       3
+      ],
+      [
+       2,
+       4,
+       1,
+       0,
+       1,
+       4,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:1:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "3fcfa493f713ee9a",
+     "table": [
+      [
+       5,
+       1,
+       0,
+       2,
+       0,
+       1,
+       5
+      ],
+      [
+       2,
+       1,
+       3,
+       1,
+       2,
+       6,
+       6
+      ],
+      [
+       1,
+       3,
+       1,
+       2,
+       6,
+       6,
+       2
+      ],
+      [
+       2,
+       0,
+       1,
+       5,
+       5,
+       1,
+       0
+      ],
+      [
+       5,
+       6,
+       3,
+       3,
+       6,
+       5,
+       0
+      ],
+      [
+       3,
+       0,
+       0,
+       3,
+       2,
+       4,
+       2
+      ],
+      [
+       3,
+       3,
+       6,
+       5,
+       0,
+       5,
+       6
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:2:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "92aaddcf418b6567",
+     "table": [
+      [
+       0,
+       3,
+       4,
+       3,
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       4,
+       3,
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       4,
+       3,
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       4,
+       3,
+       0,
+       2,
+       2
+      ],
+      [
+       5,
+       1,
+       2,
+       1,
+       5,
+       0,
+       0
+      ],
+      [
+       2,
+       5,
+       6,
+       5,
+       2,
+       4,
+       4
+      ],
+      [
+       6,
+       2,
+       3,
+       2,
+       6,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:0:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "0d5aaa787dde830d",
+     "table": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:0:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "b91bd39dd3314f7b",
+     "table": [
+      [
+       4,
+       3,
+       3,
+       0,
+       3,
+       3
+      ],
+      [
+       2,
+       5,
+       5,
+       1,
+       5,
+       5
+      ],
+      [
+       5,
+       1,
+       1,
+       2,
+       1,
+       1
+      ],
+      [
+       0,
+       4,
+       4,
+       3,
+       4,
+       4
+      ],
+      [
+       3,
+       0,
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       2,
+       5,
+       2,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:0:train:2",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "d10c7efcfdccf4c6",
+     "table": [
+      [
+       4,
+       3,
+       3,
+       3,
+       0,
+       3
+      ],
+      [
+       2,
+       5,
+       0,
+       2,
+       2,
+       2
+      ],
+      [
+       5,
+       5,
+       1,
+       5,
+       5,
+       2
+      ],
+      [
+       3,
+       4,
+       4,
+       0,
+       4,
+       4
+      ],
+      [
+       0,
+       0,
+       0,
+       4,
+       3,
+       0
+      ],
+      [
+       1,
+       5,
+       1,
+       1,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9117647058823529
+    },
+    {
+     "domain": "S3",
+     "task": "S3:2:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "9ecc8c38bcff5db5",
+     "table": [
+      [
+       5,
+       4,
+       3,
+       1,
+       2,
+       0
+      ],
+      [
+       4,
+       5,
+       1,
+       3,
+       0,
+       2
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       3,
+       5
+      ],
+      [
+       1,
+       0,
+       4,
+       2,
+       5,
+       3
+      ],
+      [
+       2,
+       3,
+       0,
+       5,
+       1,
+       4
+      ],
+      [
+       3,
+       2,
+       5,
+       0,
+       4,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    }
+   ],
+   "train_admitted": 17,
+   "sealed_train_admitted": 17,
+   "match": true
+  },
+  {
+   "seed": 8102,
+   "admitted": 32,
+   "wall_seconds": 29.085923194885254,
+   "records": [
+    {
+     "domain": "Z5",
+     "task": "Z5:0:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "b6a09987d01a4431",
+     "table": [
+      [
+       2,
+       0,
+       2,
+       3,
+       3
+      ],
+      [
+       0,
+       1,
+       1,
+       0,
+       3
+      ],
+      [
+       0,
+       4,
+       2,
+       4,
+       0
+      ],
+      [
+       2,
+       4,
+       0,
+       0,
+       4
+      ],
+      [
+       1,
+       1,
+       0,
+       3,
+       0
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:0:train:2",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "04717348877c5d5a",
+     "table": [
+      [
+       1,
+       0,
+       4,
+       2,
+       0
+      ],
+      [
+       0,
+       4,
+       3,
+       1,
+       4
+      ],
+      [
+       2,
+       1,
+       0,
+       0,
+       3
+      ],
+      [
+       2,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       3,
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:0:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "5e82d4eea9d84779",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       2,
+       3,
+       4,
+       0,
+       1
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:0:train:2",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "fb37aa71bda98287",
+     "table": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:0:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "b40711a88c703975",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:0:train:5",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "bf5e8ffa51a9e748",
+     "table": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:1:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "8f5366a4bca94120",
+     "table": [
+      [
+       0,
+       3,
+       2,
+       2,
+       3
+      ],
+      [
+       2,
+       1,
+       1,
+       2,
+       4
+      ],
+      [
+       3,
+       3,
+       4,
+       1,
+       4
+      ],
+      [
+       3,
+       4,
+       1,
+       4,
+       3
+      ],
+      [
+       2,
+       4,
+       2,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:1:train:2",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "d91e095bea9d527f",
+     "table": [
+      [
+       1,
+       1,
+       4,
+       2,
+       1
+      ],
+      [
+       4,
+       3,
+       4,
+       2,
+       1
+      ],
+      [
+       4,
+       2,
+       4,
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       2,
+       2
+      ],
+      [
+       1,
+       3,
+       2,
+       2,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:1:train:1",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "13aee398c55445d1",
+     "table": [
+      [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       3,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       1
+      ],
+      [
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      [
+       2,
+       3,
+       2,
+       2,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:1:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "67abdd721024f0ff",
+     "table": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:3:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "f57b5690107c9cd9",
+     "table": [
+      [
+       0,
+       3,
+       2,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       4,
+       2,
+       2,
+       4
+      ],
+      [
+       0,
+       0,
+       1,
+       1,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:3:train:2",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "b2b63e49ed002d34",
+     "table": [
+      [
+       2,
+       4,
+       4,
+       2,
+       3
+      ],
+      [
+       3,
+       1,
+       2,
+       1,
+       3
+      ],
+      [
+       1,
+       0,
+       2,
+       2,
+       0
+      ],
+      [
+       1,
+       1,
+       4,
+       0,
+       4
+      ],
+      [
+       3,
+       4,
+       3,
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:3:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "6bcc0996eb60be47",
+     "table": [
+      [
+       0,
+       2,
+       4,
+       1,
+       3
+      ],
+      [
+       1,
+       3,
+       0,
+       2,
+       4
+      ],
+      [
+       3,
+       4,
+       1,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       2,
+       4,
+       1
+      ],
+      [
+       4,
+       1,
+       3,
+       0,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:4:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "9765d26cda46c6cb",
+     "table": [
+      [
+       1,
+       2,
+       4,
+       4,
+       4
+      ],
+      [
+       2,
+       3,
+       0,
+       3,
+       2
+      ],
+      [
+       2,
+       1,
+       3,
+       1,
+       3
+      ],
+      [
+       4,
+       4,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:4:train:2",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "162ec6007773159d",
+     "table": [
+      [
+       4,
+       0,
+       4,
+       4,
+       1
+      ],
+      [
+       4,
+       0,
+       3,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       3,
+       3,
+       1
+      ],
+      [
+       0,
+       3,
+       4,
+       0,
+       1
+      ],
+      [
+       1,
+       3,
+       1,
+       4,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9444444444444444
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:4:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "15f5ca20de10bd9c",
+     "table": [
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       3,
+       2,
+       1,
+       0,
+       4
+      ],
+      [
+       2,
+       1,
+       0,
+       4,
+       3
+      ],
+      [
+       1,
+       0,
+       4,
+       3,
+       2
+      ],
+      [
+       0,
+       4,
+       3,
+       2,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      true
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:4:train:4",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "3bc10a6f4577e13c",
+     "table": [
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9090909090909091
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:5:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "f129300c027aa552",
+     "table": [
+      [
+       2,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       2,
+       2
+      ],
+      [
+       1,
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:5:train:1",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "c17df2e3bc70f97d",
+     "table": [
+      [
+       0,
+       2,
+       1,
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       2,
+       0,
+       2
+      ],
+      [
+       0,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       2,
+       0,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:5:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "7bf4160f7215cdc9",
+     "table": [
+      [
+       0,
+       0,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       0,
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:5:train:2",
+     "proc": [
+      "poly",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "ab9dfa8a32e21622",
+     "table": [
+      [
+       0,
+       0,
+       0,
+       0,
+       4
+      ],
+      [
+       0,
+       1,
+       1,
+       1,
+       3
+      ],
+      [
+       0,
+       0,
+       2,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       0,
+       3,
+       1
+      ],
+      [
+       4,
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "796aa2231d4d29ad",
+     "table": [
+      [
+       6,
+       1,
+       2,
+       2,
+       1,
+       6,
+       3
+      ],
+      [
+       2,
+       2,
+       1,
+       6,
+       3,
+       6,
+       1
+      ],
+      [
+       1,
+       6,
+       3,
+       6,
+       1,
+       2,
+       2
+      ],
+      [
+       3,
+       6,
+       1,
+       2,
+       2,
+       1,
+       6
+      ],
+      [
+       1,
+       2,
+       2,
+       1,
+       6,
+       3,
+       6
+      ],
+      [
+       2,
+       1,
+       6,
+       3,
+       6,
+       1,
+       2
+      ],
+      [
+       6,
+       3,
+       6,
+       1,
+       2,
+       2,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:2",
+     "proc": [
+      "poly",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "c06f5e6fb150bdbe",
+     "table": [
+      [
+       1,
+       2,
+       2,
+       1,
+       6,
+       3,
+       6
+      ],
+      [
+       1,
+       6,
+       3,
+       6,
+       1,
+       2,
+       2
+      ],
+      [
+       6,
+       1,
+       2,
+       2,
+       1,
+       6,
+       3
+      ],
+      [
+       2,
+       1,
+       6,
+       3,
+       6,
+       1,
+       2
+      ],
+      [
+       3,
+       6,
+       1,
+       2,
+       2,
+       1,
+       6
+      ],
+      [
+       2,
+       2,
+       1,
+       6,
+       3,
+       6,
+       1
+      ],
+      [
+       6,
+       3,
+       6,
+       1,
+       2,
+       2,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:1:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "8a214610d9263c3a",
+     "table": [
+      [
+       3,
+       2,
+       5,
+       5,
+       2,
+       3,
+       1
+      ],
+      [
+       5,
+       0,
+       6,
+       2,
+       2,
+       6,
+       0
+      ],
+      [
+       1,
+       6,
+       1,
+       0,
+       3,
+       3,
+       0
+      ],
+      [
+       5,
+       6,
+       4,
+       6,
+       5,
+       1,
+       1
+      ],
+      [
+       3,
+       0,
+       1,
+       6,
+       1,
+       0,
+       3
+      ],
+      [
+       2,
+       2,
+       6,
+       0,
+       5,
+       0,
+       6
+      ],
+      [
+       2,
+       5,
+       5,
+       2,
+       3,
+       1,
+       3
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:1:train:4",
+     "proc": [
+      "const",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "dc70c3f0cbf85b30",
+     "table": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       6,
+       2,
+       3,
+       2,
+       6,
+       1
+      ],
+      [
+       5,
+       3,
+       6,
+       0,
+       6,
+       3,
+       5
+      ],
+      [
+       2,
+       0,
+       3,
+       4,
+       3,
+       0,
+       2
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       5,
+       1,
+       2,
+       1,
+       5,
+       0
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:2:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "accd6e40e529aabf",
+     "table": [
+      [
+       0,
+       0,
+       5,
+       3,
+       0,
+       0,
+       4
+      ],
+      [
+       0,
+       4,
+       6,
+       6,
+       4,
+       0,
+       1
+      ],
+      [
+       5,
+       2,
+       4,
+       4,
+       2,
+       5,
+       6
+      ],
+      [
+       3,
+       0,
+       2,
+       2,
+       0,
+       3,
+       4
+      ],
+      [
+       0,
+       4,
+       2,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       5,
+       3,
+       0,
+       0,
+       4
+      ],
+      [
+       4,
+       1,
+       3,
+       3,
+       1,
+       4,
+       5
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:0:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "c0c9957a98e4a69d",
+     "table": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       5,
+       5,
+       4,
+       3,
+       1,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:0:train:4",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "6d7872ed4b02399c",
+     "table": [
+      [
+       0,
+       5,
+       4,
+       6,
+       2,
+       0,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       4,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9130434782608695
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:1:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "a714fb9e6a952fad",
+     "table": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       5
+      ],
+      [
+       4,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       4,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       5,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       5,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:0:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "4d32dfc525a6a502",
+     "table": [
+      [
+       4,
+       2,
+       5,
+       0,
+       3,
+       1
+      ],
+      [
+       2,
+       4,
+       3,
+       1,
+       5,
+       0
+      ],
+      [
+       5,
+       0,
+       4,
+       2,
+       1,
+       3
+      ],
+      [
+       0,
+       5,
+       1,
+       3,
+       4,
+       2
+      ],
+      [
+       3,
+       1,
+       2,
+       4,
+       0,
+       5
+      ],
+      [
+       1,
+       3,
+       0,
+       5,
+       2,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:2:train:2",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "d48e1120adeede53",
+     "table": [
+      [
+       4,
+       3,
+       3,
+       3,
+       0,
+       3
+      ],
+      [
+       1,
+       1,
+       5,
+       1,
+       1,
+       2
+      ],
+      [
+       2,
+       5,
+       2,
+       2,
+       2,
+       1
+      ],
+      [
+       3,
+       4,
+       4,
+       0,
+       4,
+       4
+      ],
+      [
+       0,
+       0,
+       0,
+       4,
+       3,
+       0
+      ],
+      [
+       3,
+       2,
+       1,
+       5,
+       5,
+       5
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9736842105263158
+    },
+    {
+     "domain": "S3",
+     "task": "S3:2:train:3",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "7ee2af324e6adb68",
+     "table": [
+      [
+       0,
+       5,
+       1,
+       4,
+       3,
+       2
+      ],
+      [
+       1,
+       4,
+       0,
+       5,
+       2,
+       3
+      ],
+      [
+       2,
+       3,
+       4,
+       1,
+       1,
+       0
+      ],
+      [
+       3,
+       2,
+       5,
+       0,
+       4,
+       1
+      ],
+      [
+       4,
+       1,
+       2,
+       3,
+       0,
+       5
+      ],
+      [
+       5,
+       0,
+       3,
+       2,
+       1,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.967741935483871
+    }
+   ],
+   "train_admitted": 21,
+   "sealed_train_admitted": 21,
+   "match": true
+  },
+  {
+   "seed": 8103,
+   "admitted": 28,
+   "wall_seconds": 19.187756061553955,
+   "records": [
+    {
+     "domain": "Z5",
+     "task": "Z5:0:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "665cf3c505687e40",
+     "table": [
+      [
+       2,
+       1,
+       4,
+       1,
+       2
+      ],
+      [
+       4,
+       4,
+       3,
+       1,
+       3
+      ],
+      [
+       0,
+       1,
+       1,
+       0,
+       3
+      ],
+      [
+       0,
+       2,
+       3,
+       3,
+       2
+      ],
+      [
+       4,
+       2,
+       4,
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:0:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "c790c13410f5b630",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       2,
+       3,
+       4,
+       0,
+       1
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:0:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "bf5e8ffa51a9e748",
+     "table": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:1:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "5f22af10857879d1",
+     "table": [
+      [
+       0,
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       4,
+       0,
+       0,
+       3
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       4,
+       0
+      ],
+      [
+       3,
+       0,
+       2,
+       0,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:1:train:2",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "0e356b568c7d814f",
+     "table": [
+      [
+       2,
+       2,
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       4,
+       0,
+       4,
+       1
+      ],
+      [
+       2,
+       1,
+       3,
+       3,
+       1
+      ],
+      [
+       3,
+       3,
+       1,
+       2,
+       1
+      ],
+      [
+       4,
+       0,
+       4,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9444444444444444
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:1:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "1dac24e4519dcd7b",
+     "table": [
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "GF2",
+     "task": "GF2:1:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "52a5c4a10657220c",
+     "table": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:2:train:1",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "eabead4be0f52fe6",
+     "table": [
+      [
+       1,
+       0,
+       4,
+       4,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       2,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       4
+      ],
+      [
+       2,
+       2,
+       2,
+       4,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9166666666666666
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:3:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "f0bcc6984a58429a",
+     "table": [
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:4:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "f0810179902bb21d",
+     "table": [
+      [
+       0,
+       0,
+       1,
+       0,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       0,
+       3,
+       0,
+       1
+      ],
+      [
+       2,
+       1,
+       0,
+       4,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:4:train:2",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "0a7e870a4d0dc102",
+     "table": [
+      [
+       1,
+       2,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       1,
+       1,
+       3,
+       2
+      ],
+      [
+       1,
+       1,
+       3,
+       2,
+       3
+      ],
+      [
+       0,
+       2,
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       3,
+       3
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:4:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "cd31d9e4a3d44dea",
+     "table": [
+      [
+       4,
+       4,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       1,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       3,
+       3,
+       3
+      ],
+      [
+       0,
+       0,
+       4,
+       4,
+       4
+      ]
+     ],
+     "signature": [
+      false,
+      true,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z5",
+     "task": "Z5:5:train:1",
+     "proc": [
+      "const",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "9222b6153ae73cbc",
+     "table": [
+      [
+       2,
+       3,
+       2,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2,
+       3,
+       0
+      ],
+      [
+       3,
+       3,
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       2,
+       0,
+       0,
+       2
+      ],
+      [
+       4,
+       1,
+       3,
+       1,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT5",
+     "task": "LAT5:5:train:0",
+     "proc": [
+      "poly",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "6613b9e06fc8a57b",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       2,
+       3,
+       4,
+       0,
+       1
+      ],
+      [
+       3,
+       4,
+       0,
+       1,
+       2
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      true
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "25713df0c311d291",
+     "table": [
+      [
+       6,
+       0,
+       3,
+       1,
+       1,
+       3,
+       0
+      ],
+      [
+       6,
+       0,
+       3,
+       1,
+       1,
+       3,
+       0
+      ],
+      [
+       4,
+       5,
+       1,
+       6,
+       6,
+       1,
+       5
+      ],
+      [
+       0,
+       1,
+       4,
+       2,
+       2,
+       4,
+       1
+      ],
+      [
+       1,
+       2,
+       5,
+       3,
+       3,
+       5,
+       2
+      ],
+      [
+       0,
+       1,
+       4,
+       2,
+       2,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1,
+       6,
+       6,
+       1,
+       5
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:0:train:2",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "e576ccec4e6b07f2",
+     "table": [
+      [
+       1,
+       2,
+       1,
+       5,
+       0,
+       0,
+       5
+      ],
+      [
+       5,
+       4,
+       1,
+       3,
+       3,
+       1,
+       4
+      ],
+      [
+       2,
+       6,
+       1,
+       1,
+       6,
+       2,
+       3
+      ],
+      [
+       6,
+       1,
+       1,
+       6,
+       2,
+       3,
+       2
+      ],
+      [
+       3,
+       3,
+       1,
+       4,
+       5,
+       4,
+       1
+      ],
+      [
+       0,
+       5,
+       1,
+       2,
+       1,
+       5,
+       0
+      ],
+      [
+       4,
+       0,
+       1,
+       0,
+       4,
+       6,
+       6
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:1:train:1",
+     "proc": [
+      "poly",
+      "pooled",
+      "random"
+     ],
+     "table_sha16": "939d3314fa935302",
+     "table": [
+      [
+       6,
+       1,
+       4,
+       1,
+       6,
+       5,
+       5
+      ],
+      [
+       3,
+       3,
+       4,
+       6,
+       2,
+       6,
+       4
+      ],
+      [
+       3,
+       1,
+       0,
+       0,
+       1,
+       3,
+       6
+      ],
+      [
+       6,
+       2,
+       6,
+       4,
+       3,
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       1,
+       4,
+       1,
+       6,
+       5
+      ],
+      [
+       0,
+       6,
+       6,
+       0,
+       2,
+       5,
+       2
+      ],
+      [
+       5,
+       2,
+       0,
+       6,
+       6,
+       0,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "Z7",
+     "task": "Z7:2:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "91844b89d647ec6a",
+     "table": [
+      [
+       0,
+       0,
+       2,
+       6,
+       5,
+       6,
+       2
+      ],
+      [
+       4,
+       6,
+       3,
+       2,
+       3,
+       6,
+       4
+      ],
+      [
+       3,
+       0,
+       6,
+       0,
+       3,
+       1,
+       1
+      ],
+      [
+       4,
+       3,
+       4,
+       0,
+       5,
+       5,
+       0
+      ],
+      [
+       0,
+       1,
+       4,
+       2,
+       2,
+       4,
+       1
+      ],
+      [
+       5,
+       1,
+       6,
+       6,
+       1,
+       5,
+       4
+      ],
+      [
+       5,
+       3,
+       3,
+       5,
+       2,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:0:train:0",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "7d645c284aa11426",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       0,
+       1,
+       2
+      ],
+      [
+       6,
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       2,
+       3,
+       4,
+       5,
+       6,
+       0,
+       1
+      ],
+      [
+       5,
+       6,
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       0
+      ],
+      [
+       4,
+       5,
+       6,
+       0,
+       1,
+       2,
+       3
+      ]
+     ],
+     "signature": [
+      true,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:1:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "2357b33920292835",
+     "table": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:2:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "c20f0e8c679789c5",
+     "table": [
+      [
+       6,
+       6,
+       6,
+       6,
+       2,
+       4,
+       6
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       0,
+       2,
+       4
+      ],
+      [
+       3,
+       3,
+       3,
+       3,
+       5,
+       0,
+       2
+      ],
+      [
+       5,
+       5,
+       5,
+       5,
+       3,
+       5,
+       5
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       1,
+       3,
+       5
+      ],
+      [
+       2,
+       2,
+       2,
+       2,
+       6,
+       1,
+       3
+      ],
+      [
+       4,
+       4,
+       4,
+       4,
+       4,
+       6,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 0.9555555555555556
+    },
+    {
+     "domain": "LAT7",
+     "task": "LAT7:2:train:1",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "345efd4692de671f",
+     "table": [
+      [
+       0,
+       0,
+       0,
+       5,
+       1,
+       3,
+       4
+      ],
+      [
+       0,
+       0,
+       0,
+       3,
+       3,
+       5,
+       6
+      ],
+      [
+       0,
+       0,
+       0,
+       1,
+       5,
+       0,
+       1
+      ],
+      [
+       5,
+       3,
+       1,
+       6,
+       0,
+       2,
+       3
+      ],
+      [
+       1,
+       3,
+       5,
+       4,
+       2,
+       4,
+       5
+      ],
+      [
+       3,
+       5,
+       0,
+       2,
+       4,
+       6,
+       0
+      ],
+      [
+       4,
+       6,
+       1,
+       0,
+       6,
+       1,
+       2
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:0:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "none"
+     ],
+     "table_sha16": "c6724b255dc0fc0f",
+     "table": [
+      [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      [
+       2,
+       2,
+       5,
+       5,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       5,
+       5,
+       1,
+       1
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       4,
+       4
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       4,
+       4
+      ],
+      [
+       2,
+       2,
+       5,
+       5,
+       1,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:0:train:2",
+     "proc": [
+      "poly",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "f0b0221e00263a84",
+     "table": [
+      [
+       3,
+       3,
+       3,
+       0,
+       4,
+       3
+      ],
+      [
+       2,
+       2,
+       2,
+       5,
+       1,
+       2
+      ],
+      [
+       5,
+       5,
+       5,
+       1,
+       2,
+       5
+      ],
+      [
+       0,
+       0,
+       0,
+       4,
+       3,
+       0
+      ],
+      [
+       4,
+       4,
+       4,
+       3,
+       0,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       5,
+       1
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:1:train:0",
+     "proc": [
+      "const",
+      "pooled",
+      "coverage"
+     ],
+     "table_sha16": "4750deb051267411",
+     "table": [
+      [
+       4,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       2,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       3,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       5
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:1:train:2",
+     "proc": [
+      "symmetric",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "eba665d52ab259f7",
+     "table": [
+      [
+       0,
+       2,
+       5,
+       4,
+       3,
+       1
+      ],
+      [
+       5,
+       3,
+       0,
+       1,
+       2,
+       4
+      ],
+      [
+       1,
+       4,
+       3,
+       2,
+       5,
+       0
+      ],
+      [
+       3,
+       5,
+       1,
+       0,
+       4,
+       2
+      ],
+      [
+       4,
+       1,
+       2,
+       3,
+       0,
+       5
+      ],
+      [
+       2,
+       0,
+       4,
+       5,
+       1,
+       3
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:2:train:0",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "33433738d30cb5df",
+     "table": [
+      [
+       4,
+       1,
+       2,
+       0,
+       3,
+       5
+      ],
+      [
+       2,
+       0,
+       4,
+       1,
+       5,
+       3
+      ],
+      [
+       5,
+       3,
+       0,
+       2,
+       1,
+       4
+      ],
+      [
+       0,
+       2,
+       5,
+       3,
+       4,
+       1
+      ],
+      [
+       3,
+       5,
+       1,
+       4,
+       0,
+       2
+      ],
+      [
+       1,
+       4,
+       3,
+       5,
+       2,
+       0
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    },
+    {
+     "domain": "S3",
+     "task": "S3:2:train:5",
+     "proc": [
+      "rowcopy",
+      "pooled",
+      "maxdiff"
+     ],
+     "table_sha16": "f86e0488248e9ea3",
+     "table": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       5,
+       3,
+       4,
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       3,
+       2,
+       5,
+       4
+      ],
+      [
+       3,
+       5,
+       1,
+       4,
+       0,
+       2
+      ],
+      [
+       4,
+       2,
+       5,
+       0,
+       3,
+       1
+      ],
+      [
+       2,
+       4,
+       0,
+       5,
+       1,
+       3
+      ]
+     ],
+     "signature": [
+      false,
+      false,
+      false
+     ],
+     "holdback_acc": 1.0
+    }
+   ],
+   "train_admitted": 14,
+   "sealed_train_admitted": 14,
+   "match": true
+  }
+ ],
+ "replay_reproduces_sealed": true
+}

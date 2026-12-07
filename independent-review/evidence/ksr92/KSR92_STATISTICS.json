@@ -1,0 +1,1431 @@
+{
+ "schema": "cain42.ksr92.statistics.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "sesoi": 0.02,
+ "seeds": 20,
+ "tests": [
+  {
+   "n": 20,
+   "mean": 0.846541,
+   "sd": 0.031264,
+   "ci95": [
+    0.831909,
+    0.861173
+   ],
+   "p": 0.0,
+   "mde80": 0.019585,
+   "sesoi": 0.02,
+   "n_required_80": 20,
+   "id": "H1_reuse_vs_no_sharing",
+   "control": "NO_SHARING",
+   "families": null,
+   "meaning": "inherited mechanism beats memorising each task",
+   "control_mean": 1.0,
+   "full_mean": 0.153459,
+   "p_holm": 0.0,
+   "decision": "CONFIRMED"
+  },
+  {
+   "n": 20,
+   "mean": 0.002461,
+   "sd": 0.016469,
+   "ci95": [
+    -0.005246,
+    0.010169
+   ],
+   "p": 0.5119529,
+   "mde80": 0.010317,
+   "sesoi": 0.02,
+   "n_required_80": 6,
+   "id": "H2_reuse_vs_task_specific",
+   "control": "TASK_SPECIFIC_FIT",
+   "families": null,
+   "meaning": "inherited mechanism beats strong per-task search",
+   "control_mean": 0.15592,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": -0.00181,
+   "sd": 0.019194,
+   "ci95": [
+    -0.010793,
+    0.007173
+   ],
+   "p": 0.67801923,
+   "mde80": 0.012024,
+   "sesoi": 0.02,
+   "n_required_80": 8,
+   "id": "H3_vs_human_shared_model",
+   "control": "HUMAN_SHARED_MODEL",
+   "families": null,
+   "meaning": "beats a human-designed shared mechanism",
+   "control_mean": 0.15165,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.651607,
+   "sd": 0.023951,
+   "ci95": [
+    0.640398,
+    0.662817
+   ],
+   "p": 0.0,
+   "mde80": 0.015004,
+   "sesoi": 0.02,
+   "n_required_80": 12,
+   "id": "H4_invariance",
+   "control": "NO_INVARIANCE_LEARNING",
+   "families": null,
+   "meaning": "carrier/arity-invariant profile is causal",
+   "control_mean": 0.805067,
+   "full_mean": 0.153459,
+   "p_holm": 0.0,
+   "decision": "CONFIRMED"
+  },
+  {
+   "n": 20,
+   "mean": -0.004505,
+   "sd": 0.016566,
+   "ci95": [
+    -0.012258,
+    0.003248
+   ],
+   "p": 0.23877811,
+   "mde80": 0.010378,
+   "sesoi": 0.02,
+   "n_required_80": 6,
+   "id": "H5_latent_mapping",
+   "control": "NO_LATENT_MAPPING",
+   "families": null,
+   "meaning": "latent-argument probing decision is causal",
+   "control_mean": 0.148954,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "mde80": 0.0,
+   "sesoi": 0.02,
+   "n_required_80": 20,
+   "id": "H6_symmetry",
+   "control": "NO_SYMMETRY_SEARCH",
+   "families": null,
+   "meaning": "variable-symmetric mechanism is causal",
+   "control_mean": 0.153459,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "IDENTICAL"
+  },
+  {
+   "n": 20,
+   "mean": 0.00319,
+   "sd": 0.035678,
+   "ci95": [
+    -0.013508,
+    0.019888
+   ],
+   "p": 0.6937062,
+   "mde80": 0.02235,
+   "sesoi": 0.02,
+   "n_required_80": 25,
+   "id": "H7a_shuffled_tasks",
+   "control": "SHUFFLED_TASKS",
+   "families": null,
+   "meaning": "real task structure is causal",
+   "control_mean": 0.156649,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED"
+  },
+  {
+   "n": 20,
+   "mean": 0.003575,
+   "sd": 0.031622,
+   "ci95": [
+    -0.011225,
+    0.018374
+   ],
+   "p": 0.61900399,
+   "mde80": 0.01981,
+   "sesoi": 0.02,
+   "n_required_80": 20,
+   "id": "H7b_shuffled_arguments",
+   "control": "SHUFFLED_ARGUMENTS",
+   "families": null,
+   "meaning": "argument identity is causal",
+   "control_mean": 0.157034,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.046755,
+   "sd": 0.057668,
+   "ci95": [
+    0.019765,
+    0.073744
+   ],
+   "p": 0.00179972,
+   "mde80": 0.036127,
+   "sesoi": 0.02,
+   "n_required_80": 66,
+   "id": "H7c_random_shared",
+   "control": "RANDOM_SHARED_MODEL",
+   "families": null,
+   "meaning": "learned (not random) shared model is causal",
+   "control_mean": 0.200214,
+   "full_mean": 0.153459,
+   "p_holm": 0.01979692,
+   "decision": "CONFIRMED"
+  },
+  {
+   "n": 20,
+   "mean": 0.009148,
+   "sd": 0.021391,
+   "ci95": [
+    -0.000863,
+    0.019159
+   ],
+   "p": 0.07100656,
+   "mde80": 0.0134,
+   "sesoi": 0.02,
+   "n_required_80": 9,
+   "id": "H8_second_order_vs_frozen",
+   "control": "FROZEN_DISCOVERY",
+   "families": null,
+   "meaning": "evolving process beats its frozen predecessor",
+   "control_mean": 0.162607,
+   "full_mean": 0.153459,
+   "p_holm": 0.7100656,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.015673,
+   "sd": 0.016888,
+   "ci95": [
+    0.007769,
+    0.023577
+   ],
+   "p": 0.00054354,
+   "mde80": 0.01058,
+   "sesoi": 0.02,
+   "n_required_80": 6,
+   "id": "H9_vs_reset",
+   "control": "RESET_DISCOVERY",
+   "families": null,
+   "meaning": "inheritance across generations beats per-generation reset",
+   "control_mean": 0.169132,
+   "full_mean": 0.153459,
+   "p_holm": 0.00652248,
+   "decision": "SIGNIFICANT_BELOW_SESOI"
+  },
+  {
+   "n": 20,
+   "mean": -0.000352,
+   "sd": 0.015828,
+   "ci95": [
+    -0.00776,
+    0.007055
+   ],
+   "p": 0.92174919,
+   "mde80": 0.009915,
+   "sesoi": 0.02,
+   "n_required_80": 5,
+   "id": "H10_compounding_vs_compute_matched",
+   "control": "COMPUTE_MATCHED_NONRECURSIVE",
+   "families": null,
+   "meaning": "recursion beats the same training data used once, non-recursively",
+   "control_mean": 0.153107,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.002055,
+   "sd": 0.054902,
+   "ci95": [
+    -0.02364,
+    0.02775
+   ],
+   "p": 0.86881604,
+   "mde80": 0.034393,
+   "sesoi": 0.02,
+   "n_required_80": 60,
+   "id": "H12_cross_domain_vs_task_specific",
+   "control": "TASK_SPECIFIC_FIT",
+   "families": [
+    "BOOL2",
+    "LAT5"
+   ],
+   "meaning": "mechanism learned on Z5 transfers to Boolean GF(2) and the lattice generator",
+   "control_mean": 0.312623,
+   "full_mean": 0.310568,
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED"
+  },
+  {
+   "n": 20,
+   "mean": 0.008175,
+   "sd": 0.043713,
+   "ci95": [
+    -0.012284,
+    0.028633
+   ],
+   "p": 0.41335776,
+   "mde80": 0.027384,
+   "sesoi": 0.02,
+   "n_required_80": 38,
+   "id": "H11_within_lineage_improvement",
+   "control": "FULL gens 0-2",
+   "families": null,
+   "meaning": "later generations of the same lineage discover more efficiently",
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED"
+  }
+ ],
+ "reliability": {
+  "id": "H13_reliability",
+  "full_false_id_rate": 0.014286,
+  "task_specific_false_id_rate": 0.015714,
+  "n_heldout_tasks_per_arm": 1400,
+  "pass": false
+ },
+ "generation_curve_penalised_cost": {
+  "NO_SHARING": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "TASK_SPECIFIC_FIT": [
+   0.166298,
+   0.149748,
+   0.161933,
+   0.158597,
+   0.150838,
+   0.150387,
+   0.161581,
+   0.152875,
+   0.16943,
+   0.145456
+  ],
+  "HUMAN_SHARED_MODEL": [
+   0.167535,
+   0.149148,
+   0.153415,
+   0.161188,
+   0.153412,
+   0.151712,
+   0.171196,
+   0.14664,
+   0.15864,
+   0.149669
+  ],
+  "RANDOM_SHARED_MODEL": [
+   0.222587,
+   0.168119,
+   0.216744,
+   0.230869,
+   0.200709,
+   0.191545,
+   0.21728,
+   0.184477,
+   0.227684,
+   0.18848
+  ],
+  "SHUFFLED_TASKS": [
+   0.173437,
+   0.146889,
+   0.165444,
+   0.167797,
+   0.162996,
+   0.145435,
+   0.164537,
+   0.149529,
+   0.177292,
+   0.143127
+  ],
+  "SHUFFLED_ARGUMENTS": [
+   0.177131,
+   0.147052,
+   0.16601,
+   0.16626,
+   0.162056,
+   0.142109,
+   0.164504,
+   0.157044,
+   0.177677,
+   0.13638
+  ],
+  "NO_LATENT_MAPPING": [
+   0.16793,
+   0.149281,
+   0.164935,
+   0.162116,
+   0.15188,
+   0.140318,
+   0.160707,
+   0.149471,
+   0.156765,
+   0.140626
+  ],
+  "NO_SYMMETRY_SEARCH": [
+   0.167482,
+   0.154694,
+   0.162726,
+   0.167484,
+   0.146179,
+   0.148322,
+   0.165127,
+   0.149091,
+   0.159622,
+   0.151664
+  ],
+  "NO_INVARIANCE_LEARNING": [
+   0.834971,
+   0.804457,
+   0.816057,
+   0.811657,
+   0.814971,
+   0.802286,
+   0.840343,
+   0.796171,
+   0.828,
+   0.791029
+  ],
+  "FROZEN_DISCOVERY": [
+   0.167482,
+   0.149732,
+   0.167777,
+   0.181738,
+   0.158917,
+   0.149411,
+   0.174238,
+   0.157112,
+   0.169857,
+   0.160852
+  ],
+  "RESET_DISCOVERY": [
+   0.167482,
+   0.153542,
+   0.155927,
+   0.17892,
+   0.154162,
+   0.152193,
+   0.17442,
+   0.162591,
+   0.174629,
+   0.170177
+  ],
+  "COMPUTE_MATCHED_NONRECURSIVE": [
+   0.160861,
+   0.14611,
+   0.153236,
+   0.167161,
+   0.146647,
+   0.141948,
+   0.16187,
+   0.151207,
+   0.158417,
+   0.149697
+  ],
+  "FULL_RECURSIVE_DISCOVERY": [
+   0.167482,
+   0.154694,
+   0.162726,
+   0.167484,
+   0.146179,
+   0.148322,
+   0.165127,
+   0.149091,
+   0.159622,
+   0.151664
+  ]
+ },
+ "family_table_last3": {
+  "NO_SHARING": {
+   "Q7L": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "Q11P": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "Q5ARG3": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "Q5LAT4": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "BOOL2": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "CUB5": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "LAT5": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   }
+  },
+  "TASK_SPECIFIC_FIT": {
+   "Q7L": {
+    "penalised_cost": 0.041739,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.083471,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.1152,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.030987,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.320312,
+    "false_ids": 3,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.1948,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.304933,
+    "false_ids": 5,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "HUMAN_SHARED_MODEL": {
+   "Q7L": {
+    "penalised_cost": 0.041302,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.083885,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.116267,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.026987,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.281641,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.1956,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.315867,
+    "false_ids": 4,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "RANDOM_SHARED_MODEL": {
+   "Q7L": {
+    "penalised_cost": 0.061953,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.105234,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.172933,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.045307,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.497135,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 13
+   },
+   "CUB5": {
+    "penalised_cost": 0.219733,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.2992,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "SHUFFLED_TASKS": {
+   "Q7L": {
+    "penalised_cost": 0.053839,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.083471,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.121333,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.02944,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.297396,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.201733,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.309333,
+    "false_ids": 6,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "SHUFFLED_ARGUMENTS": {
+   "Q7L": {
+    "penalised_cost": 0.054179,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.083334,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.122667,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.029333,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.300391,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.201867,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.307467,
+    "false_ids": 6,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "NO_LATENT_MAPPING": {
+   "Q7L": {
+    "penalised_cost": 0.037318,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.066942,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.106133,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.029173,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.298177,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.2008,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.304133,
+    "false_ids": 3,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "NO_SYMMETRY_SEARCH": {
+   "Q7L": {
+    "penalised_cost": 0.037075,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.066805,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.1064,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.027067,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.297135,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.215733,
+    "false_ids": 2,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.324,
+    "false_ids": 5,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "NO_INVARIANCE_LEARNING": {
+   "Q7L": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "Q11P": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.105733,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "BOOL2": {
+    "penalised_cost": 1.0,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 60
+   },
+   "CUB5": {
+    "penalised_cost": 1.001733,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 59
+   },
+   "LAT5": {
+    "penalised_cost": 0.528,
+    "false_ids": 3,
+    "n": 60,
+    "table_fallbacks": 25
+   }
+  },
+  "FROZEN_DISCOVERY": {
+   "Q7L": {
+    "penalised_cost": 0.037706,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.068044,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.1108,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.02776,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.347005,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.234533,
+    "false_ids": 3,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.3124,
+    "false_ids": 4,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "RESET_DISCOVERY": {
+   "Q7L": {
+    "penalised_cost": 0.038047,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.069559,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.1284,
+    "false_ids": 1,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.028453,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.4,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.1904,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.329067,
+    "false_ids": 5,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "COMPUTE_MATCHED_NONRECURSIVE": {
+   "Q7L": {
+    "penalised_cost": 0.037804,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.067218,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.107867,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.028133,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.308594,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.218667,
+    "false_ids": 2,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.303467,
+    "false_ids": 3,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  },
+  "FULL_RECURSIVE_DISCOVERY": {
+   "Q7L": {
+    "penalised_cost": 0.037075,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q11P": {
+    "penalised_cost": 0.066805,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5ARG3": {
+    "penalised_cost": 0.1064,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "Q5LAT4": {
+    "penalised_cost": 0.027067,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "BOOL2": {
+    "penalised_cost": 0.297135,
+    "false_ids": 0,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "CUB5": {
+    "penalised_cost": 0.215733,
+    "false_ids": 2,
+    "n": 60,
+    "table_fallbacks": 0
+   },
+   "LAT5": {
+    "penalised_cost": 0.324,
+    "false_ids": 5,
+    "n": 60,
+    "table_fallbacks": 0
+   }
+  }
+ },
+ "false_id_rate_by_arm": {
+  "NO_SHARING": 0.0,
+  "TASK_SPECIFIC_FIT": 0.015714285714285715,
+  "HUMAN_SHARED_MODEL": 0.010714285714285714,
+  "RANDOM_SHARED_MODEL": 0.007857142857142858,
+  "SHUFFLED_TASKS": 0.023571428571428573,
+  "SHUFFLED_ARGUMENTS": 0.023571428571428573,
+  "NO_LATENT_MAPPING": 0.01,
+  "NO_SYMMETRY_SEARCH": 0.014285714285714285,
+  "NO_INVARIANCE_LEARNING": 0.007142857142857143,
+  "FROZEN_DISCOVERY": 0.014285714285714285,
+  "RESET_DISCOVERY": 0.010714285714285714,
+  "COMPUTE_MATCHED_NONRECURSIVE": 0.009285714285714286,
+  "FULL_RECURSIVE_DISCOVERY": 0.014285714285714285
+ },
+ "second_order_state_vc_by_seed": [
+  [
+   1.0714285714285714,
+   1.1111111111111112,
+   0.8695652173913043,
+   0.967741935483871,
+   0.8571428571428572,
+   0.7317073170731707,
+   0.6521739130434783,
+   0.660377358490566,
+   0.5932203389830508,
+   0.6818181818181818
+  ],
+  [
+   1.4705882352941178,
+   1.5384615384615385,
+   1.25,
+   1.5853658536585367,
+   1.5625,
+   1.4705882352941178,
+   1.4035087719298245,
+   1.3846153846153846,
+   1.3888888888888888,
+   1.3636363636363635
+  ],
+  [
+   1.25,
+   1.25,
+   1.1666666666666667,
+   1.1764705882352942,
+   1.1904761904761905,
+   1.1458333333333333,
+   1.0185185185185184,
+   1.0,
+   0.9848484848484849,
+   0.9285714285714286
+  ],
+  [
+   1.1764705882352942,
+   1.0416666666666667,
+   0.8620689655172414,
+   0.8571428571428572,
+   0.75,
+   0.7608695652173914,
+   0.6862745098039216,
+   0.6140350877192982,
+   0.703125,
+   0.8333333333333333
+  ],
+  [
+   1.0714285714285714,
+   1.4583333333333335,
+   1.8181818181818183,
+   1.5384615384615385,
+   1.3636363636363635,
+   1.2,
+   1.0714285714285714,
+   1.1111111111111112,
+   1.1805555555555556,
+   1.2179487179487178
+  ],
+  [
+   1.25,
+   1.153846153846154,
+   1.09375,
+   1.4102564102564101,
+   1.3333333333333333,
+   1.3888888888888888,
+   1.3333333333333333,
+   1.2121212121212122,
+   1.1267605633802817,
+   1.103896103896104
+  ],
+  [
+   1.6666666666666665,
+   1.4285714285714284,
+   1.1111111111111112,
+   0.9090909090909092,
+   0.7692307692307693,
+   0.7954545454545454,
+   0.8823529411764707,
+   0.8333333333333333,
+   0.9166666666666666,
+   0.9701492537313433
+  ],
+  [
+   1.0,
+   0.9523809523809523,
+   1.0714285714285714,
+   1.2857142857142856,
+   1.3095238095238095,
+   1.3,
+   1.3559322033898304,
+   1.3846153846153846,
+   1.3194444444444444,
+   1.3580246913580245
+  ],
+  [
+   1.4705882352941178,
+   1.3636363636363635,
+   1.3793103448275863,
+   1.5789473684210527,
+   1.4772727272727273,
+   1.3541666666666665,
+   1.2962962962962963,
+   1.1666666666666667,
+   1.1940298507462686,
+   1.1643835616438356
+  ],
+  [
+   0.6666666666666666,
+   0.6818181818181818,
+   0.576923076923077,
+   1.0,
+   0.975609756097561,
+   1.0416666666666667,
+   0.9615384615384616,
+   1.0833333333333335,
+   1.044776119402985,
+   1.1688311688311688
+  ],
+  [
+   0.7692307692307693,
+   0.75,
+   0.576923076923077,
+   0.5357142857142857,
+   0.5882352941176471,
+   0.5405405405405406,
+   0.5813953488372093,
+   0.7000000000000001,
+   0.625,
+   0.7142857142857142
+  ],
+  [
+   0.9090909090909092,
+   0.5882352941176471,
+   1.0,
+   0.8620689655172414,
+   0.7575757575757576,
+   0.6756756756756757,
+   0.5813953488372093,
+   0.5102040816326531,
+   0.5357142857142857,
+   0.564516129032258
+  ],
+  [
+   1.4705882352941178,
+   1.6666666666666665,
+   1.6071428571428572,
+   1.4705882352941178,
+   1.3513513513513513,
+   1.4130434782608694,
+   1.25,
+   1.206896551724138,
+   1.129032258064516,
+   1.1428571428571428
+  ],
+  [
+   1.875,
+   1.5909090909090908,
+   1.3793103448275863,
+   1.3888888888888888,
+   1.1904761904761905,
+   1.1458333333333333,
+   1.0909090909090908,
+   0.9836065573770492,
+   1.044776119402985,
+   1.0135135135135136
+  ],
+  [
+   0.7692307692307693,
+   1.0,
+   0.9259259259259258,
+   0.8333333333333333,
+   0.6944444444444444,
+   0.6097560975609756,
+   0.625,
+   0.7894736842105263,
+   0.7377049180327868,
+   0.6818181818181818
+  ],
+  [
+   1.0,
+   1.0,
+   1.25,
+   1.25,
+   1.1842105263157894,
+   1.0227272727272727,
+   1.1320754716981132,
+   1.0344827586206897,
+   1.153846153846154,
+   1.0869565217391304
+  ],
+  [
+   0.7692307692307693,
+   0.5555555555555556,
+   0.4545454545454546,
+   0.37037037037037035,
+   0.3125,
+   0.38461538461538464,
+   0.4444444444444445,
+   0.576923076923077,
+   0.5932203389830508,
+   0.546875
+  ],
+  [
+   1.7647058823529413,
+   1.3636363636363635,
+   1.25,
+   1.1764705882352942,
+   1.2195121951219512,
+   1.25,
+   1.3793103448275863,
+   1.3076923076923077,
+   1.2857142857142856,
+   1.4102564102564101
+  ],
+  [
+   1.4705882352941178,
+   1.1363636363636362,
+   0.9259259259259258,
+   1.0294117647058822,
+   0.8974358974358975,
+   0.8695652173913043,
+   0.7843137254901961,
+   0.7758620689655172,
+   0.78125,
+   0.7352941176470589
+  ],
+  [
+   0.7692307692307693,
+   1.0,
+   0.8333333333333333,
+   0.9375,
+   0.8108108108108109,
+   0.9302325581395349,
+   0.9090909090909092,
+   0.8163265306122448,
+   0.7407407407407407,
+   0.7758620689655172
+  ]
+ ],
+ "cost_ledger": {
+  "NO_SHARING": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 318400,
+   "eval_solves": 0,
+   "eval_candidates": 0,
+   "cpu_seconds": 4.18,
+   "model_calls": 0
+  },
+  "TASK_SPECIFIC_FIT": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 29679,
+   "eval_solves": 22289,
+   "eval_candidates": 2819,
+   "cpu_seconds": 124.44,
+   "model_calls": 0
+  },
+  "HUMAN_SHARED_MODEL": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 30069,
+   "eval_solves": 11839,
+   "eval_candidates": 1839,
+   "cpu_seconds": 98.45,
+   "model_calls": 0
+  },
+  "RANDOM_SHARED_MODEL": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 41641,
+   "eval_solves": 24631,
+   "eval_candidates": 1809,
+   "cpu_seconds": 165.22,
+   "model_calls": 0
+  },
+  "SHUFFLED_TASKS": {
+   "train_obs": 500789,
+   "train_solves": 262940,
+   "train_candidates": 17521,
+   "eval_obs": 28489,
+   "eval_solves": 20600,
+   "eval_candidates": 2643,
+   "cpu_seconds": 1763.95,
+   "model_calls": 0
+  },
+  "SHUFFLED_ARGUMENTS": {
+   "train_obs": 498301,
+   "train_solves": 261775,
+   "train_candidates": 17472,
+   "eval_obs": 28500,
+   "eval_solves": 20701,
+   "eval_candidates": 2654,
+   "cpu_seconds": 1763.39,
+   "model_calls": 0
+  },
+  "NO_LATENT_MAPPING": {
+   "train_obs": 33532,
+   "train_solves": 23656,
+   "train_candidates": 3505,
+   "eval_obs": 29965,
+   "eval_solves": 24604,
+   "eval_candidates": 1781,
+   "cpu_seconds": 280.36,
+   "model_calls": 0
+  },
+  "NO_SYMMETRY_SEARCH": {
+   "train_obs": 65922,
+   "train_solves": 36653,
+   "train_candidates": 6020,
+   "eval_obs": 29515,
+   "eval_solves": 18225,
+   "eval_candidates": 1806,
+   "cpu_seconds": 333.55,
+   "model_calls": 0
+  },
+  "NO_INVARIANCE_LEARNING": {
+   "train_obs": 66037,
+   "train_solves": 37369,
+   "train_candidates": 6006,
+   "eval_obs": 284599,
+   "eval_solves": 4367,
+   "eval_candidates": 532,
+   "cpu_seconds": 233.99,
+   "model_calls": 0
+  },
+  "FROZEN_DISCOVERY": {
+   "train_obs": 6896,
+   "train_solves": 3780,
+   "train_candidates": 787,
+   "eval_obs": 30716,
+   "eval_solves": 17480,
+   "eval_candidates": 1812,
+   "cpu_seconds": 144.31,
+   "model_calls": 0
+  },
+  "RESET_DISCOVERY": {
+   "train_obs": 69198,
+   "train_solves": 37918,
+   "train_candidates": 7871,
+   "eval_obs": 31529,
+   "eval_solves": 19274,
+   "eval_candidates": 1809,
+   "cpu_seconds": 361.51,
+   "model_calls": 0
+  },
+  "COMPUTE_MATCHED_NONRECURSIVE": {
+   "train_obs": 69272,
+   "train_solves": 37972,
+   "train_candidates": 7851,
+   "eval_obs": 29871,
+   "eval_solves": 20254,
+   "eval_candidates": 1806,
+   "cpu_seconds": 345.99,
+   "model_calls": 0
+  },
+  "FULL_RECURSIVE_DISCOVERY": {
+   "train_obs": 65922,
+   "train_solves": 36653,
+   "train_candidates": 6020,
+   "eval_obs": 29515,
+   "eval_solves": 18225,
+   "eval_candidates": 1806,
+   "cpu_seconds": 332.02,
+   "model_calls": 0
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "cain42.ksr40.bd.heldout.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "salt": "ksr40-complementarity-2026-12-05",
+  "missions": 24,
+  "oracle": 0.682292,
+  "best_fixed": 0.34375,
+  "selector_capture": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "cluster_id": "cain-mr-02",
+ "epoch": 1,
+ "f": 1,
+ "members": [
+  {
+   "node_id": "cain-mr2-node-1",
+   "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4="
+  },
+  {
+   "node_id": "cain-mr2-node-2",
+   "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs="
+  },
+  {
+   "node_id": "cain-mr2-node-3",
+   "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8="
+  },
+  {
+   "node_id": "cain-mr2-node-4",
+   "public_key_b64": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o="
+  }
+ ],
+ "note": "membership as embedded in the published bundle",
+ "schema": "CAIN42/PBFT/MEMBERSHIP/v1"
+}

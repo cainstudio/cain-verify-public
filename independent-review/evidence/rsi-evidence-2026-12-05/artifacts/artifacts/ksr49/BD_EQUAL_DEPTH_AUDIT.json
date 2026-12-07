@@ -1,0 +1,38 @@
+{
+  "schema": "cain42.ksr49.equal_depth_audit.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "audited_artifact": "artifacts/ksr49/KSR49_GP_SYNTHESIS.json",
+  "question": "Does the population+crossover program-synthesis chain beat uniform random search at the SAME depth and the SAME evaluation budget?",
+  "design": {
+    "dsl": "routing trees over 4 probe features; leaves are operators",
+    "max_depth": 4,
+    "chain": "population 16, 40 offspring/gen, 12 gens, crossover + mutation + feature prior",
+    "fixed_control": "uniform random trees at the chain's final depth, evaluated the same total number of times",
+    "heldout": "fixed final suite, never used for selection",
+    "seeds": 8
+  },
+  "means": {"CHAIN": 0.511723, "FIXED_uniform": 0.510938},
+  "contrast": {
+    "n": 8,
+    "mean_diff": 0.000785,
+    "ci95": [-0.023504, 0.025073],
+    "mde80": 0.033493,
+    "p": 0.941249,
+    "status": "INCONCLUSIVE"
+  },
+  "verdict": "PATH_1_AND_3_NOT_ESTABLISHED_AT_EQUAL_DEPTH_AND_BUDGET",
+  "findings": [
+    "The GP chain and uniform random search are statistically identical (0.5117 vs 0.5109; MDE 3.35 points).",
+    "The learned feature prior, crossover, and population add nothing over uniform search at matched depth and evaluations.",
+    "The generative-lineage result (CHAIN 1.0 vs FIXED_DEPTH_2 0.125) is a DEPTH MISMATCH: the chain reaches depth 6, the fixed control is depth 2. An equal-depth fixed synthesizer is the correct control.",
+    "The random-target falsifier is well designed and valid: the advantage disappears on shuffled targets. It does not fix the depth mismatch in the lineage comparison.",
+    "G8 (open-ended primitive invention) is already PARTIAL: new operators are compositions of five declared primitives, not new primitives."
+  ],
+  "what_would_change_it": [
+    "A DSL where uniform search at equal depth and equal budget provably cannot find the target, while a learned prior does.",
+    "A synthesized primitive outside the declared set, with an equal-depth fixed control that cannot express it.",
+    "A measured sample-efficiency gain: fewer evaluations to a target quality than uniform search at the same depth, with MDE <= SESOI.",
+    "External reproduction (still 0)."
+  ],
+  "external_reproduction": 0
+}

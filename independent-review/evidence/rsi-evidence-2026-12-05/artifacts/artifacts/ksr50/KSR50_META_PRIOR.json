@@ -1,0 +1,193 @@
+{
+  "schema": "cain42.ksr50.meta_prior.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "design": {
+    "n_features": 40,
+    "k_range": [
+      2,
+      6
+    ],
+    "dev": 50,
+    "test": 400,
+    "evals_per_fit": 120,
+    "fixed_k": 3,
+    "mi_threshold": 0.02
+  },
+  "means": {
+    "FIXED_K": 0.693688,
+    "CONTEXTUAL": 0.641151,
+    "META": 0.69701,
+    "ORACLE": 0.742495
+  },
+  "contrasts": {
+    "META_vs_FIXED_K": {
+      "n": 10,
+      "mean_diff": 0.003322,
+      "ci95": [
+        -0.064879,
+        0.071522
+      ],
+      "mde80": 0.097429,
+      "status": "UNDERPOWERED"
+    },
+    "META_vs_CONTEXTUAL": {
+      "n": 10,
+      "mean_diff": 0.055858,
+      "ci95": [
+        -0.059107,
+        0.170824
+      ],
+      "mde80": 0.164236,
+      "status": "UNDERPOWERED"
+    }
+  },
+  "rows": [
+    {
+      "seed": "test-0",
+      "k_true": 6,
+      "context": 2,
+      "k_meta": 1,
+      "FIXED_K": 0.755696,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.755696,
+      "CONTEXTUAL_k": 2,
+      "META": 0.63038,
+      "META_k": 1,
+      "ORACLE": 0.563291,
+      "ORACLE_k": 6
+    },
+    {
+      "seed": "test-1",
+      "k_true": 5,
+      "context": 1,
+      "k_meta": 4,
+      "FIXED_K": 0.493464,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.377096,
+      "CONTEXTUAL_k": 1,
+      "META": 0.493464,
+      "META_k": 4,
+      "ORACLE": 0.466752,
+      "ORACLE_k": 5
+    },
+    {
+      "seed": "test-2",
+      "k_true": 3,
+      "context": 8,
+      "k_meta": 3,
+      "FIXED_K": 0.713355,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.653267,
+      "CONTEXTUAL_k": 8,
+      "META": 0.713355,
+      "META_k": 3,
+      "ORACLE": 0.713355,
+      "ORACLE_k": 3
+    },
+    {
+      "seed": "test-3",
+      "k_true": 3,
+      "context": 8,
+      "k_meta": 3,
+      "FIXED_K": 0.923077,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.491162,
+      "CONTEXTUAL_k": 8,
+      "META": 0.923077,
+      "META_k": 3,
+      "ORACLE": 1.0,
+      "ORACLE_k": 3
+    },
+    {
+      "seed": "test-4",
+      "k_true": 2,
+      "context": 7,
+      "k_meta": 1,
+      "FIXED_K": 0.663077,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.561538,
+      "CONTEXTUAL_k": 7,
+      "META": 0.832308,
+      "META_k": 1,
+      "ORACLE": 1.0,
+      "ORACLE_k": 2
+    },
+    {
+      "seed": "test-5",
+      "k_true": 5,
+      "context": 8,
+      "k_meta": 3,
+      "FIXED_K": 0.616418,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.594916,
+      "CONTEXTUAL_k": 8,
+      "META": 0.592305,
+      "META_k": 3,
+      "ORACLE": 0.5321,
+      "ORACLE_k": 5
+    },
+    {
+      "seed": "test-6",
+      "k_true": 5,
+      "context": 8,
+      "k_meta": 3,
+      "FIXED_K": 0.526954,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.458916,
+      "CONTEXTUAL_k": 8,
+      "META": 0.526954,
+      "META_k": 3,
+      "ORACLE": 0.55245,
+      "ORACLE_k": 5
+    },
+    {
+      "seed": "test-7",
+      "k_true": 3,
+      "context": 6,
+      "k_meta": 1,
+      "FIXED_K": 1.0,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.941176,
+      "CONTEXTUAL_k": 6,
+      "META": 0.801471,
+      "META_k": 1,
+      "ORACLE": 0.932353,
+      "ORACLE_k": 3
+    },
+    {
+      "seed": "test-8",
+      "k_true": 6,
+      "context": 8,
+      "k_meta": 3,
+      "FIXED_K": 0.541026,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.65,
+      "CONTEXTUAL_k": 8,
+      "META": 0.680769,
+      "META_k": 3,
+      "ORACLE": 0.910256,
+      "ORACLE_k": 6
+    },
+    {
+      "seed": "test-9",
+      "k_true": 3,
+      "context": 6,
+      "k_meta": 1,
+      "FIXED_K": 0.703811,
+      "FIXED_K_k": 3,
+      "CONTEXTUAL": 0.927746,
+      "CONTEXTUAL_k": 6,
+      "META": 0.776012,
+      "META_k": 1,
+      "ORACLE": 0.754389,
+      "ORACLE_k": 3
+    }
+  ],
+  "reading": "META beats FIXED_K if per-task width matters. META vs CONTEXTUAL is the decisive control: a fixed contextual rule ties if the learned table adds nothing.",
+  "limitations": [
+    "synthetic Boolean needle",
+    "small dev sets",
+    "no external reproduction"
+  ],
+  "model_calls": 0
+}

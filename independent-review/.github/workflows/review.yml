@@ -1,0 +1,77 @@
+name: independent-review
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install pinned audit dependency
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "cryptography>=42,<51"
+      - name: Run the one-command review
+        run: |
+          chmod +x setup.sh
+          ./setup.sh
+      - name: Verify attested KSR-92 bundle (expected PASS, exit 0)
+        run: |
+          python -I verifier/cain_verify.py evidence/ksr92-attested --keys verifier/pinned_keys.json --require-signature --require-seal --json > ksr92-verify.json
+          cat ksr92-verify.json
+      - name: Verify attested KSR-83 bundle (expected PARTIAL, exit 3 — DENIED seal preserved)
+        run: |
+          set +e
+          python -I verifier/cain_verify.py evidence/ksr83-attested --keys verifier/pinned_keys.json --require-signature --require-seal --json > ksr83-verify.json
+          rc=$?
+          cat ksr83-verify.json
+          echo "exit=$rc (3 = PARTIAL: Ed25519 signature valid; official seal OMEGA-000002051 is DENIED)"
+          test "$rc" = "3" || exit 1
+      - name: Verify dual-TSA external RFC 3161 timestamp anchor offline
+        run: |
+          python -I anchors/verify_rfc3161.py > rfc3161-verify.json
+          cat rfc3161-verify.json
+      - name: Fail if the claim gate claims external review
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("verifier/AUDIT_RESULTS.json"))
+          m = d["review_milestones"]
+          assert m["independently_reviewed"] is False
+          assert m["independently_replicated"] is False
+          assert m["external_reviewers"] == 0
+          print("claim gate OK: no external review/replication claimed")
+          PY
+      - name: Upload machine-readable results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-results-py${{ matrix.python-version }}
+          path: |
+            verification/VERIFICATION_REPORT.json
+            analysis/REANALYSIS_RESULTS.json
+            analysis/PHASE3_FACTORIAL_GAP.json
+            adversarial/TAMPER_TEST_RESULTS.json
+            adversarial/CONTAMINATION_SCAN.json
+            benchmarks/evaluator_calibration/RESULTS.json
+            benchmarks/crossgen/RESULTS.json
+            benchmarks/heldout/run-2026-12-07/SCORE.json
+            verifier/AUDIT_RESULTS.json
+            verifier/TAMPER_TEST_RESULTS.json
+            ksr92-verify.json
+            SCIENTIFIC_EVIDENCE_INDEX.json
+          if-no-files-found: warn

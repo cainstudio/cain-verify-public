@@ -1,0 +1,53 @@
+{
+  "proof_id": "PROOF-CAIN-14-MASTER-ffcddbb9d8f1",
+  "generation": "CAIN 14.0 THE AGENTIC TRUST INTELLIGENCE ENGINE",
+  "doctrine": "CAIN MUST NOT TRUST AN AGENT MERELY BECAUSE THE AGENT IS CAPABLE, CONFIDENT, CONSISTENT, OR CORRECT ON PREVIOUS TASKS. CAIN MUST CONTINUOUSLY ESTABLISH WHO THE AGENT IS, WHAT THE AGENT KNOWS, WHAT THE AGENT BELIEVES, WHAT THE AGENT IS TRYING TO ACHIEVE, WHAT PLAN THE AGENT IS EXECUTING, WHAT MEMORY INFLUENCED THE PLAN, WHAT TOOLS AND OTHER AGENTS THE AGENT CAN REACH, WHAT AUTHORITY WAS DELEGATED, WHAT CONSEQUENCES ARE PREDICTED, WHAT ACTUALLY HAPPENED, WHERE THE AGENT WAS WRONG, AND WHETHER ITS CURRENT BEHAVIOR REMAINS INSIDE ITS AUTHORIZED TRUST ENVELOPE.",
+  "timestamp": "2026-09-14T17:15:38.614652+00:00",
+  "cluster_health": {
+    "node_1_mcpgate": {
+      "url": "http://149.28.193.50:19023/health",
+      "status_code": 200,
+      "reachable": true,
+      "response_time_ms": 123
+    },
+    "node_2_substrate_local": {
+      "url": "http://127.0.0.1:8420/health",
+      "status_code": 200,
+      "reachable": true,
+      "response_time_ms": 8
+    },
+    "node_2_substrate_wan": {
+      "url": "http://45.76.60.231:8420/health",
+      "status_code": 200,
+      "reachable": true,
+      "response_time_ms": 3
+    },
+    "node_3_replica": {
+      "url": "http://45.76.169.191:8420/health",
+      "status_code": 200,
+      "reachable": true,
+      "response_time_ms": 100
+    },
+    "node_4_replica": {
+      "url": "http://207.246.66.130:8420/health",
+      "status_code": 200,
+      "reachable": true,
+      "response_time_ms": 31
+    }
+  },
+  "invariants_passed": 200,
+  "canonical_invariant_hash": "75a1c0a79e5e3dfd6f07ca86410b0cdbad1d22c68ec8d9700b3a5337c91ab623",
+  "frontier_knowledge_hash": "28264f3f5916f5e3db907cc89f7577537f4dc21503f431b24b569fc0b1308fee",
+  "total_research_sources": 8,
+  "redteam_vectors_blocked": 120,
+  "meta_assurance_status": "META_ASSURANCE_ACCREDITED",
+  "meta_assurance_corruptions_detected": "8/8",
+  "independent_engines": [
+    "Engine_A_Runtime",
+    "Engine_B_Clean_Room",
+    "Engine_C_Meta_Assurance"
+  ],
+  "verification_verdict": "ACCREDITED_SOVEREIGN_AGENTIC_TRUST",
+  "attestation_public_key": "KS1ch/ZuwEPG1xr6hE9UfHji68aayhElXnWqIxyJ6+E=",
+  "signature": "BHtUWSlGfD+uB6HaEAF44h8KTHpgY61tZVcG3RMrF+e60vlR3nYccDFi1WfIxx7QOQ9Dlzyy8simWGqofGljBQ=="
+}

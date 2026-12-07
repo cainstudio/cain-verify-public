@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.ksr83.cost_ledger.v1",
+ "api_calls": 0,
+ "api_usd": 0.0,
+ "authorized_usd": 5.0,
+ "wall_seconds_total": 5261.278578042984,
+ "wall_seconds_mean_lineage": 32.88299111276865,
+ "compute_units_total": 224781673164.0,
+ "probe_points_total": 36464,
+ "per_arm": {
+  "COMPUTE_2X_NONRECURSIVE": {
+   "units_mean": 3209932555.0625,
+   "admitted_mean": 22.9375,
+   "units_per_admitted": 139942563.70844686
+  },
+  "FULL_RECURSIVE_META": {
+   "units_mean": 1569739502.0,
+   "admitted_mean": 17.75,
+   "units_per_admitted": 88436028.28169014
+  },
+  "HUMAN_DESIGNED_META": {
+   "units_mean": 1293249150.75,
+   "admitted_mean": 16.3125,
+   "units_per_admitted": 79279641.42528735
+  },
+  "META_FROZEN_BEST": {
+   "units_mean": 1305506758.6875,
+   "admitted_mean": 16.875,
+   "units_per_admitted": 77363363.47777778
+  },
+  "META_FROZEN_DEFAULT": {
+   "units_mean": 1305506758.6875,
+   "admitted_mean": 16.875,
+   "units_per_admitted": 77363363.47777778
+  },
+  "NO_DIAGNOSIS": {
+   "units_mean": 331677939.875,
+   "admitted_mean": 2.625,
+   "units_per_admitted": 126353500.90476191
+  },
+  "NO_INHERITANCE": {
+   "units_mean": 899565616.9375,
+   "admitted_mean": 15.8125,
+   "units_per_admitted": 56889525.18181818
+  },
+  "RANDOM_META_CHANGE": {
+   "units_mean": 1322283033.625,
+   "admitted_mean": 17.375,
+   "units_per_admitted": 76102620.64028777
+  },
+  "RESET_META": {
+   "units_mean": 1398612373.8125,
+   "admitted_mean": 16.4375,
+   "units_per_admitted": 85086684.33840305
+  },
+  "SHUFFLED_FAILURE_MEMORY": {
+   "units_mean": 1412780883.3125,
+   "admitted_mean": 18.8125,
+   "units_per_admitted": 75097987.15282393
+  }
+ },
+ "failed_attempts_included": true
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "cain42.ksr40.bd.mission.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "verdict": "SUBSTRATE_UNLOCKED_COMPOUNDING_NOT_ESTABLISHED",
+  "gates": {
+    "G0_substrate_validity": "PASS",
+    "G1_complementarity": "PASS",
+    "G2_shared_budget": "PASS",
+    "G3_inheritance": "UNDERPOWERED",
+    "G4_recursive_improvement": "FAIL",
+    "G5_compounding_vs_best_fixed_portfolio": "FAIL",
+    "G6_generalization": "BLOCKED",
+    "G7_independent_reproduction": "BLOCKED"
+  },
+  "complementarity": {
+    "missions": 24,
+    "panel_size": 12,
+    "fixed": {
+      "0": 0.34375,
+      "1": 0.34375,
+      "2": 0.3125,
+      "3": 0.292969,
+      "4": 0.290365,
+      "5": 0.313802,
+      "6": 0.338542,
+      "7": 0.338542,
+      "8": 0.34375,
+      "9": 0.338542,
+      "10": 0.290365,
+      "11": 0.302083
+    },
+    "best_fixed_index": 0,
+    "best_fixed_policy": "m1.00-s0.00-mine_first",
+    "best_fixed": 0.34375,
+    "oracle": 0.682292,
+    "complementarity": 0.338542,
+    "complementarity_ci95": [
+      0.171875,
+      0.34375
+    ],
+    "selector_mean": 0.682292,
+    "selector_capture": 1.0,
+    "dev_argmax_agrees_with_sealed": 1.0,
+    "per_family": {
+      "A": {
+        "n": 12,
+        "best_fixed_index": 0,
+        "best_fixed": 0.6875,
+        "oracle": 0.6875,
+        "headroom": 0.0,
+        "best_fixed_policy": "m1.00-s0.00-mine_first"
+      },
+      "B": {
+        "n": 12,
+        "best_fixed_index": 6,
+        "best_fixed": 0.677083,
+        "oracle": 0.677083,
+        "headroom": 0.0,
+        "best_fixed_policy": "m0.00-s0.75-synth_first"
+      }
+    },
+    "max_spent": 96,
+    "budget": 96,
+    "cap": 24,
+    "gate": 0.15,
+    "G1_complementarity": "PASS"
+  },
+  "chain_vs_best_fixed": {
+    "n": 16,
+    "mean_diff": -0.013671875,
+    "sd_diff": 0.0546875,
+    "se": 0.013671875,
+    "t": -1.0,
+    "df": 15,
+    "p": 0.3331701359154775,
+    "ci95": [
+      -0.04281278675569749,
+      0.01546903675569749
+    ],
+    "mde80": 0.040984104748597136,
+    "n_required_sesoi": 10,
+    "treatment": "CHAIN",
+    "control": "FIXED",
+    "sesoi": 0.05,
+    "status": "INFORMATIVE_NULL"
+  }
+}

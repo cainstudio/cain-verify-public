@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cainstudio.online/schemas/compressed-evidence.schema.json",
+  "title": "CAINCompressedEvidenceStreamSchema",
+  "description": "Schema for reduced evidence streams preserving authorization facts in CAIN-42 Evolution 2",
+  "type": "object",
+  "required": [
+    "policy_hash",
+    "original_item_count",
+    "retained_item_count",
+    "compressed_items",
+    "compression_manifest",
+    "compressed_at"
+  ],
+  "properties": {
+    "policy_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "original_item_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "retained_item_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "compressed_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item_id", "original_index", "fact_type", "content", "content_hash"],
+        "properties": {
+          "item_id": { "type": "string" },
+          "original_index": { "type": "integer", "minimum": 0 },
+          "fact_type": { "type": "string" },
+          "content": { "type": "object" },
+          "content_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    },
+    "compression_manifest": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "compressed_at": {
+      "type": "number"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,132 @@
+{
+  "schema": "cain42.ksr40.bd.complementarity.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "salt": "ksr40-complementarity-2026-12-05",
+  "panel": [
+    {
+      "genome": "m1.00-s0.00-mine_first",
+      "mine_share": 1.0,
+      "synth_share": 0.0,
+      "order": "mine_first"
+    },
+    {
+      "genome": "m0.75-s0.00-mine_first",
+      "mine_share": 0.75,
+      "synth_share": 0.0,
+      "order": "mine_first"
+    },
+    {
+      "genome": "m0.75-s0.25-mine_first",
+      "mine_share": 0.75,
+      "synth_share": 0.25,
+      "order": "mine_first"
+    },
+    {
+      "genome": "m0.50-s0.50-mine_first",
+      "mine_share": 0.5,
+      "synth_share": 0.5,
+      "order": "mine_first"
+    },
+    {
+      "genome": "m0.50-s0.50-synth_first",
+      "mine_share": 0.5,
+      "synth_share": 0.5,
+      "order": "synth_first"
+    },
+    {
+      "genome": "m0.25-s0.75-synth_first",
+      "mine_share": 0.25,
+      "synth_share": 0.75,
+      "order": "synth_first"
+    },
+    {
+      "genome": "m0.00-s0.75-synth_first",
+      "mine_share": 0.0,
+      "synth_share": 0.75,
+      "order": "synth_first"
+    },
+    {
+      "genome": "m0.00-s1.00-synth_first",
+      "mine_share": 0.0,
+      "synth_share": 1.0,
+      "order": "synth_first"
+    },
+    {
+      "genome": "m1.00-s0.00-synth_first",
+      "mine_share": 1.0,
+      "synth_share": 0.0,
+      "order": "synth_first"
+    },
+    {
+      "genome": "m0.00-s1.00-mine_first",
+      "mine_share": 0.0,
+      "synth_share": 1.0,
+      "order": "mine_first"
+    },
+    {
+      "genome": "m0.25-s0.25-synth_first",
+      "mine_share": 0.25,
+      "synth_share": 0.25,
+      "order": "synth_first"
+    },
+    {
+      "genome": "m0.60-s0.40-synth_first",
+      "mine_share": 0.6,
+      "synth_share": 0.4,
+      "order": "synth_first"
+    }
+  ],
+  "summary": {
+    "missions": 24,
+    "panel_size": 12,
+    "fixed": {
+      "0": 0.34375,
+      "1": 0.34375,
+      "2": 0.3125,
+      "3": 0.292969,
+      "4": 0.290365,
+      "5": 0.313802,
+      "6": 0.338542,
+      "7": 0.338542,
+      "8": 0.34375,
+      "9": 0.338542,
+      "10": 0.290365,
+      "11": 0.302083
+    },
+    "best_fixed_index": 0,
+    "best_fixed_policy": "m1.00-s0.00-mine_first",
+    "best_fixed": 0.34375,
+    "oracle": 0.682292,
+    "complementarity": 0.338542,
+    "complementarity_ci95": [
+      0.171875,
+      0.34375
+    ],
+    "selector_mean": 0.682292,
+    "selector_capture": 1.0,
+    "dev_argmax_agrees_with_sealed": 1.0,
+    "per_family": {
+      "A": {
+        "n": 12,
+        "best_fixed_index": 0,
+        "best_fixed": 0.6875,
+        "oracle": 0.6875,
+        "headroom": 0.0,
+        "best_fixed_policy": "m1.00-s0.00-mine_first"
+      },
+      "B": {
+        "n": 12,
+        "best_fixed_index": 6,
+        "best_fixed": 0.677083,
+        "oracle": 0.677083,
+        "headroom": 0.0,
+        "best_fixed_policy": "m0.00-s0.75-synth_first"
+      }
+    },
+    "max_spent": 96,
+    "budget": 96,
+    "cap": 24,
+    "gate": 0.15,
+    "G1_complementarity": "PASS"
+  }
+}

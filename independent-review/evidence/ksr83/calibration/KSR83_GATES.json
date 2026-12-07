@@ -1,0 +1,132 @@
+{
+ "schema": "cain42.ksr83.calibration_gates.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "procedure_space": "completion(4) x probe-policy(4), pooling pooled, PROBE_BUDGET=8",
+ "seeds": [
+  7000,
+  7001,
+  7002,
+  7003,
+  7004,
+  7005
+ ],
+ "train": {
+  "n_events": 72,
+  "proc_means": {
+   "('const', 'pooled', 'none')": 0.19791666666666666,
+   "('const', 'pooled', 'random')": 0.19791666666666666,
+   "('const', 'pooled', 'coverage')": 0.22916666666666666,
+   "('const', 'pooled', 'maxdiff')": 0.22916666666666666,
+   "('symmetric', 'pooled', 'none')": 0.19791666666666666,
+   "('symmetric', 'pooled', 'random')": 0.2013888888888889,
+   "('symmetric', 'pooled', 'coverage')": 0.2361111111111111,
+   "('symmetric', 'pooled', 'maxdiff')": 0.23958333333333334,
+   "('poly', 'pooled', 'none')": 0.1701388888888889,
+   "('poly', 'pooled', 'random')": 0.2361111111111111,
+   "('poly', 'pooled', 'coverage')": 0.25,
+   "('poly', 'pooled', 'maxdiff')": 0.23958333333333334,
+   "('rowcopy', 'pooled', 'none')": 0.22916666666666666,
+   "('rowcopy', 'pooled', 'random')": 0.2222222222222222,
+   "('rowcopy', 'pooled', 'coverage')": 0.24305555555555555,
+   "('rowcopy', 'pooled', 'maxdiff')": 0.2326388888888889
+  },
+  "best_single": "('poly', 'pooled', 'coverage')",
+  "best_single_mean": 0.25,
+  "hindsight_ceiling": 0.2673611111111111,
+  "loso_policy_mean": 0.2326388888888889,
+  "loso_best_single_mean": 0.22569444444444445,
+  "loso_fixed_calib_mean": 0.25,
+  "loso_headroom": 0.0069444444444444475,
+  "hindsight_headroom": 0.017361111111111105,
+  "signatures": [
+   "[False, False, False]",
+   "[False, True, False]",
+   "[True, False, False]",
+   "[True, False, True]"
+  ],
+  "probe_effect": {
+   "o": 0.2673611111111111,
+   "y": 0.2465277777777778
+  }
+ },
+ "transfer": {
+  "n_events": 36,
+  "proc_means": {
+   "('const', 'pooled', 'none')": 0.2777777777777778,
+   "('const', 'pooled', 'random')": 0.2777777777777778,
+   "('const', 'pooled', 'coverage')": 0.3194444444444444,
+   "('const', 'pooled', 'maxdiff')": 0.3055555555555556,
+   "('symmetric', 'pooled', 'none')": 0.2777777777777778,
+   "('symmetric', 'pooled', 'random')": 0.2708333333333333,
+   "('symmetric', 'pooled', 'coverage')": 0.2708333333333333,
+   "('symmetric', 'pooled', 'maxdiff')": 0.2986111111111111,
+   "('poly', 'pooled', 'none')": 0.3472222222222222,
+   "('poly', 'pooled', 'random')": 0.3472222222222222,
+   "('poly', 'pooled', 'coverage')": 0.3541666666666667,
+   "('poly', 'pooled', 'maxdiff')": 0.3472222222222222,
+   "('rowcopy', 'pooled', 'none')": 0.2916666666666667,
+   "('rowcopy', 'pooled', 'random')": 0.3055555555555556,
+   "('rowcopy', 'pooled', 'coverage')": 0.3472222222222222,
+   "('rowcopy', 'pooled', 'maxdiff')": 0.3263888888888889
+  },
+  "best_single": "('poly', 'pooled', 'coverage')",
+  "best_single_mean": 0.3541666666666667,
+  "hindsight_ceiling": 0.3888888888888889,
+  "loso_policy_mean": 0.3125,
+  "loso_best_single_mean": 0.3333333333333333,
+  "loso_fixed_calib_mean": 0.3541666666666667,
+  "loso_headroom": -0.020833333333333315,
+  "hindsight_headroom": 0.03472222222222221,
+  "signatures": [
+   "[False, False, False]",
+   "[False, False, True]",
+   "[True, False, False]",
+   "[True, False, True]"
+  ],
+  "probe_effect": {
+   "o": 0.3888888888888889,
+   "y": 0.3194444444444444
+  }
+ },
+ "gates": {
+  "G0a_headroom": {
+   "value": 0.0069444444444444475,
+   "threshold": 0.1,
+   "pass": false
+  },
+  "G0a_hindsight_headroom": {
+   "value": 0.017361111111111105,
+   "threshold": 0.1,
+   "pass": false,
+   "gated": false
+  },
+  "G0a_transfer_headroom": {
+   "value": -0.020833333333333315,
+   "threshold": 0.1,
+   "pass": false,
+   "gated": false
+  },
+  "G0b_transfer_ceiling": {
+   "value": {
+    "Z7": 0.052083333333333336,
+    "LAT7": 0.4479166666666667,
+    "S3": 0.4270833333333333
+   },
+   "threshold": 0.8,
+   "pass": true
+  },
+  "G0c_feasibility": {
+   "value": "6/6",
+   "threshold": "8/10",
+   "pass": true
+  },
+  "G0d_power": {
+   "event_sd": 0.10553676424449798,
+   "n_required": 3,
+   "pass": true,
+   "gated": false
+  }
+ },
+ "all_gated_pass": false,
+ "wall_seconds_per_lineage": 261.95014290014905
+}

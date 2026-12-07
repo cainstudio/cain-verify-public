@@ -1,0 +1,231 @@
+{
+  "schema": "cain42.ksr43.v2.fourth_kind.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "salts": [
+    "ksr43v2-a",
+    "ksr43v2-b",
+    "ksr43v2-c",
+    "ksr43v2-d",
+    "ksr43v2-e",
+    "ksr43v2-f",
+    "ksr43v2-g",
+    "ksr43v2-h"
+  ],
+  "gens": 5,
+  "kinds": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "operators": [
+    "breadth",
+    "depth",
+    "two_stage",
+    "restart",
+    "ensemble"
+  ],
+  "curves": {
+    "chain": [
+      0.442896,
+      0.521488,
+      0.626813,
+      0.732173,
+      0.737399
+    ],
+    "parent": [
+      0.303801,
+      0.441716,
+      0.517489,
+      0.629092,
+      0.728177
+    ],
+    "fixed_l0": [
+      0.305739,
+      0.303036,
+      0.302989,
+      0.30659,
+      0.30439
+    ],
+    "fixed_l3": [
+      0.628492,
+      0.626895,
+      0.632913,
+      0.63568,
+      0.632376
+    ],
+    "fixed_l4": [
+      0.72489,
+      0.727204,
+      0.733304,
+      0.732016,
+      0.737768
+    ],
+    "oracle": [
+      0.786834,
+      0.786672,
+      0.789451,
+      0.787467,
+      0.785621
+    ]
+  },
+  "descendant_vs_ancestor": {
+    "G1_vs_G0": {
+      "n": 384,
+      "mean_diff": 0.07977187760416667,
+      "sd_diff": 0.13759108025444639,
+      "se": 0.00702141541211924,
+      "t": 11.361224613840289,
+      "df": 383,
+      "p": 0.0,
+      "ci95": [
+        0.06596653077130009,
+        0.09357722443703324
+      ],
+      "mde80": 0.019721315717414797,
+      "n_required_sesoi": 60,
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "G2_vs_G1": {
+      "n": 384,
+      "mean_diff": 0.10932459895833334,
+      "sd_diff": 0.2759541053240114,
+      "se": 0.014082223968126558,
+      "t": 7.763304944288388,
+      "df": 383,
+      "p": 7.616129948928574e-14,
+      "ci95": [
+        0.08163645139159992,
+        0.13701274652506676
+      ],
+      "mde80": 0.039553276451841035,
+      "n_required_sesoi": 240,
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "G3_vs_G2": {
+      "n": 384,
+      "mean_diff": 0.10308095572916666,
+      "sd_diff": 0.24420950450107098,
+      "se": 0.012462264090948662,
+      "t": 8.271446903780054,
+      "df": 383,
+      "p": 2.220446049250313e-15,
+      "ci95": [
+        0.07857793632351134,
+        0.12758397513482198
+      ],
+      "mde80": 0.03500323371655055,
+      "n_required_sesoi": 188,
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "G4_vs_G3": {
+      "n": 384,
+      "mean_diff": 0.0092221953125,
+      "sd_diff": 0.15747353302091652,
+      "se": 0.008036037581136732,
+      "t": 1.1476048014194928,
+      "df": 383,
+      "p": 0.25184807718070923,
+      "ci95": [
+        -0.006578078486719381,
+        0.025022469111719382
+      ],
+      "mde80": 0.022571123477620046,
+      "n_required_sesoi": 78,
+      "sesoi": 0.05,
+      "status": "INFORMATIVE_NULL"
+    }
+  },
+  "contrasts": {
+    "CHAIN_vs_FIXED_L0": {
+      "n": 384,
+      "mean_diff": 0.4316170675362914,
+      "sd_diff": 0.3027556288221064,
+      "se": 0.0154499334868671,
+      "t": 27.936500044040883,
+      "df": 383,
+      "p": 0.0,
+      "ci95": [
+        0.4012397607096977,
+        0.46199437436288515
+      ],
+      "mde80": 0.0433948140401511,
+      "n_required_sesoi": 288,
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "CHAIN_vs_FIXED_L3": {
+      "n": 384,
+      "mean_diff": 0.10582569473273322,
+      "sd_diff": 0.25353347729885056,
+      "se": 0.012938076085326797,
+      "t": 8.17939962903381,
+      "df": 383,
+      "p": 4.218847493575595e-15,
+      "ci95": [
+        0.08038714463645816,
+        0.13126424482900828
+      ],
+      "mde80": 0.03633966490776984,
+      "n_required_sesoi": 202,
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "CHAIN_vs_FIXED_L4": {
+      "n": 384,
+      "mean_diff": 0.008497050287077272,
+      "sd_diff": 0.15843547559264554,
+      "se": 0.00808512650744083,
+      "t": 1.0509483406669449,
+      "df": 383,
+      "p": 0.29394496032855466,
+      "ci95": [
+        -0.007399741039379052,
+        0.0243938416135336
+      ],
+      "mde80": 0.022709001406363737,
+      "n_required_sesoi": 79,
+      "sesoi": 0.05,
+      "status": "INFORMATIVE_NULL"
+    },
+    "FIXED_L4_vs_FIXED_L3": {
+      "n": 384,
+      "mean_diff": 0.10449505150838119,
+      "sd_diff": 0.25507099016403156,
+      "se": 0.013016536960173838,
+      "t": 8.027868843157009,
+      "df": 383,
+      "p": 1.2212453270876722e-14,
+      "ci95": [
+        0.07890223342958455,
+        0.13008786958717783
+      ],
+      "mde80": 0.036560040942159186,
+      "n_required_sesoi": 205,
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    }
+  },
+  "final_levels": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "reading": "FIXED_L4 vs FIXED_L3 shows whether the new operator adds value as a fixed composition. CHAIN vs FIXED_L4 is the compounding test: if it is null, the gain is capability expansion, not recursive improvement beyond a fixed composition.",
+  "limitations": [
+    "constructed payoff-table world",
+    "declared operator ladder",
+    "no external reproduction"
+  ],
+  "wall_clock_s": 0.32,
+  "model_calls": 0
+}

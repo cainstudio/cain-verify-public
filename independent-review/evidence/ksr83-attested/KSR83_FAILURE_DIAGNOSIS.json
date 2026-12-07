@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.ksr83.failure_diagnosis.v1",
+ "pipeline": [
+  "failure",
+  "nearest depth-1 behaviour",
+  "residual dependence on an argument pair",
+  "hypothesis (completion class)",
+  "counterexample/holdback test",
+  "exact admission",
+  "inheritance"
+ ],
+ "rejection_reasons_are_logged_per_event_in_raw": true,
+ "measured_controls": {
+  "H2a_failure_directed_vs_no_diagnosis": 0.43489583333333337,
+  "H2b_failure_directed_vs_shuffled_memory": 0.015624999999999997
+ },
+ "generalisation_test": "all 16 confirmatory seeds are fresh; calibration seeds never scored",
+ "does_diagnosis_improve_decisions": true
+}

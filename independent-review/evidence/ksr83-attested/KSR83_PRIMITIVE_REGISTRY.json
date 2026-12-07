@@ -1,0 +1,982 @@
+{
+ "schema": "cain42.ksr83.primitive_registry.v1",
+ "admission_rule": "holdback acc >= 0.9 on >=5 points AND table exactly outside Cl_2(B) AND not a duplicate",
+ "total_admitted": 2589,
+ "full_arm_admitted": 284,
+ "seeds_with_certified_invention": 16,
+ "certificate": "exact membership test in the enumerated 2-ary clone of the frozen vocabulary",
+ "per_arm": {
+  "COMPUTE_2X_NONRECURSIVE": 367,
+  "FULL_RECURSIVE_META": 284,
+  "HUMAN_DESIGNED_META": 261,
+  "META_FROZEN_BEST": 270,
+  "META_FROZEN_DEFAULT": 270,
+  "NO_DIAGNOSIS": 42,
+  "NO_INHERITANCE": 253,
+  "RANDOM_META_CHANGE": 278,
+  "RESET_META": 263,
+  "SHUFFLED_FAILURE_MEMORY": 301
+ },
+ "records": [
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8100,
+   "admitted": 25,
+   "certified": 25
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8101,
+   "admitted": 22,
+   "certified": 22
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8102,
+   "admitted": 21,
+   "certified": 21
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8103,
+   "admitted": 25,
+   "certified": 25
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8104,
+   "admitted": 24,
+   "certified": 24
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8105,
+   "admitted": 23,
+   "certified": 23
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8106,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8107,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8108,
+   "admitted": 22,
+   "certified": 22
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8109,
+   "admitted": 30,
+   "certified": 30
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8110,
+   "admitted": 22,
+   "certified": 22
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8111,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8112,
+   "admitted": 25,
+   "certified": 25
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8113,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8114,
+   "admitted": 31,
+   "certified": 31
+  },
+  {
+   "arm": "COMPUTE_2X_NONRECURSIVE",
+   "seed": 8115,
+   "admitted": 26,
+   "certified": 26
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8100,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8101,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8102,
+   "admitted": 21,
+   "certified": 21
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8103,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8104,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8105,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8106,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8107,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8108,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8109,
+   "admitted": 23,
+   "certified": 23
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8110,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8111,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8112,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8113,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8114,
+   "admitted": 23,
+   "certified": 23
+  },
+  {
+   "arm": "FULL_RECURSIVE_META",
+   "seed": 8115,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8100,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8101,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8102,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8103,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8104,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8105,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8106,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8107,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8108,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8109,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8110,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8111,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8112,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8113,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8114,
+   "admitted": 24,
+   "certified": 24
+  },
+  {
+   "arm": "HUMAN_DESIGNED_META",
+   "seed": 8115,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8100,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8101,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8102,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8103,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8104,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8105,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8106,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8107,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8108,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8109,
+   "admitted": 24,
+   "certified": 24
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8110,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8111,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8112,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8113,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8114,
+   "admitted": 23,
+   "certified": 23
+  },
+  {
+   "arm": "META_FROZEN_BEST",
+   "seed": 8115,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8100,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8101,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8102,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8103,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8104,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8105,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8106,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8107,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8108,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8109,
+   "admitted": 24,
+   "certified": 24
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8110,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8111,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8112,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8113,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8114,
+   "admitted": 23,
+   "certified": 23
+  },
+  {
+   "arm": "META_FROZEN_DEFAULT",
+   "seed": 8115,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8100,
+   "admitted": 4,
+   "certified": 4
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8101,
+   "admitted": 3,
+   "certified": 3
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8102,
+   "admitted": 3,
+   "certified": 3
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8103,
+   "admitted": 3,
+   "certified": 3
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8104,
+   "admitted": 1,
+   "certified": 1
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8105,
+   "admitted": 3,
+   "certified": 3
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8106,
+   "admitted": 1,
+   "certified": 1
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8107,
+   "admitted": 3,
+   "certified": 3
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8108,
+   "admitted": 3,
+   "certified": 3
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8109,
+   "admitted": 2,
+   "certified": 2
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8110,
+   "admitted": 3,
+   "certified": 3
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8111,
+   "admitted": 1,
+   "certified": 1
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8112,
+   "admitted": 4,
+   "certified": 4
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8113,
+   "admitted": 4,
+   "certified": 4
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8114,
+   "admitted": 2,
+   "certified": 2
+  },
+  {
+   "arm": "NO_DIAGNOSIS",
+   "seed": 8115,
+   "admitted": 2,
+   "certified": 2
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8100,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8101,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8102,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8103,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8104,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8105,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8106,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8107,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8108,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8109,
+   "admitted": 21,
+   "certified": 21
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8110,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8111,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8112,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8113,
+   "admitted": 11,
+   "certified": 11
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8114,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "NO_INHERITANCE",
+   "seed": 8115,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8100,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8101,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8102,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8103,
+   "admitted": 13,
+   "certified": 13
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8104,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8105,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8106,
+   "admitted": 11,
+   "certified": 11
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8107,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8108,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8109,
+   "admitted": 21,
+   "certified": 21
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8110,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8111,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8112,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8113,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8114,
+   "admitted": 24,
+   "certified": 24
+  },
+  {
+   "arm": "RANDOM_META_CHANGE",
+   "seed": 8115,
+   "admitted": 22,
+   "certified": 22
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8100,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8101,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8102,
+   "admitted": 21,
+   "certified": 21
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8103,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8104,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8105,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8106,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8107,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8108,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8109,
+   "admitted": 22,
+   "certified": 22
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8110,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8111,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8112,
+   "admitted": 12,
+   "certified": 12
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8113,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8114,
+   "admitted": 26,
+   "certified": 26
+  },
+  {
+   "arm": "RESET_META",
+   "seed": 8115,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8100,
+   "admitted": 24,
+   "certified": 24
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8101,
+   "admitted": 16,
+   "certified": 16
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8102,
+   "admitted": 20,
+   "certified": 20
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8103,
+   "admitted": 22,
+   "certified": 22
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8104,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8105,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8106,
+   "admitted": 17,
+   "certified": 17
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8107,
+   "admitted": 15,
+   "certified": 15
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8108,
+   "admitted": 21,
+   "certified": 21
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8109,
+   "admitted": 24,
+   "certified": 24
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8110,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8111,
+   "admitted": 18,
+   "certified": 18
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8112,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8113,
+   "admitted": 14,
+   "certified": 14
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8114,
+   "admitted": 19,
+   "certified": 19
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "seed": 8115,
+   "admitted": 21,
+   "certified": 21
+  }
+ ]
+}

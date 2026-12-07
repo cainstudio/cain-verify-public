@@ -1,0 +1,8 @@
+{
+  "schema": "cain42.ksr40.bd.budget.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "total": 96,
+  "cap_added": 24,
+  "max_spent": 96,
+  "within_budget": true
+}

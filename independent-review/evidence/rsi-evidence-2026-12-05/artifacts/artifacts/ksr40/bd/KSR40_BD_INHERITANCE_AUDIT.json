@@ -1,0 +1,44 @@
+{
+  "schema": "cain42.ksr40.bd.inheritance.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "inherits": "context->policy evidence archive + hierarchical shrinkage rule",
+  "frozen_portfolio": {
+    "A": 1,
+    "B": 6
+  },
+  "selection_accuracy": {
+    "CHAIN": [
+      1.0,
+      1.0,
+      1.0,
+      0.625,
+      0.875,
+      1.0
+    ],
+    "FIXED_PORTFOLIO": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "RESET": [
+      1.0,
+      0.75,
+      0.5,
+      0.625,
+      0.5,
+      0.5
+    ],
+    "RANDOM": [
+      0.5,
+      0.25,
+      0.375,
+      0.25,
+      0.25,
+      0.5
+    ]
+  },
+  "verdict": "UNDERPOWERED"
+}

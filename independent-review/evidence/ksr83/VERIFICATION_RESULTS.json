@@ -1,0 +1,117 @@
+{
+ "ok": true,
+ "n_checks": 22,
+ "n_passed": 22,
+ "checks": [
+  {
+   "check": "manifest_hashes",
+   "ok": true,
+   "detail": "24 files; bad=[]"
+  },
+  {
+   "check": "no_unlisted_files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "merkle_root",
+   "ok": true,
+   "detail": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80"
+  },
+  {
+   "check": "prereg_sha256",
+   "ok": true,
+   "detail": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6"
+  },
+  {
+   "check": "raw_covers_every_arm_and_seed",
+   "ok": true,
+   "detail": "160 lineages; expected 160"
+  },
+  {
+   "check": "every_lineage_has_all_generations",
+   "ok": true,
+   "detail": "gens=6"
+  },
+  {
+   "check": "n_seeds_recomputes",
+   "ok": true,
+   "detail": "stats=16 prereg=16 raw=16"
+  },
+  {
+   "check": "arms_match_prereg",
+   "ok": true,
+   "detail": "10 arms"
+  },
+  {
+   "check": "primary_contrasts_recompute_from_raw",
+   "ok": true,
+   "detail": "9/9"
+  },
+  {
+   "check": "holm_recomputes",
+   "ok": true,
+   "detail": "7 primary; H3/H4 secondary ungated"
+  },
+  {
+   "check": "pass_rule_recomputes",
+   "ok": true,
+   "detail": "pass = diff >= SESOI and p_holm < alpha (7 primaries)"
+  },
+  {
+   "check": "h1a_recomputes",
+   "ok": true,
+   "detail": "16/16"
+  },
+  {
+   "check": "meta_verdict_follows_gate",
+   "ok": true,
+   "detail": "headroom=+0.0069; verdict=FAIL"
+  },
+  {
+   "check": "invention_verdict_follows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "failure_directed_verdict_follows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "external_gates_pending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "overall_not_upgraded",
+   "ok": true,
+   "detail": "PARTIAL"
+  },
+  {
+   "check": "invention_counts_recompute",
+   "ok": true,
+   "detail": "FULL admitted=284, seeds=16"
+  },
+  {
+   "check": "cost_units_recompute",
+   "ok": true,
+   "detail": "2.248e+11"
+  },
+  {
+   "check": "failed_attempts_included",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no_api_spend",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "status_line",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

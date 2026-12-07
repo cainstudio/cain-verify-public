@@ -1,0 +1,307 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "cain42.ai_review.v1",
+ "title": "AI-assisted review output",
+ "type": "object",
+ "required": [
+  "schema",
+  "review_id",
+  "reviewer",
+  "independence",
+  "release",
+  "method",
+  "checks_not_executed",
+  "findings",
+  "overall",
+  "verifier_run",
+  "claims_assessed",
+  "independent_confirmations"
+ ],
+ "properties": {
+  "schema": {
+   "const": "cain42.ai_review.v1"
+  },
+  "review_id": {
+   "type": "string"
+  },
+  "reviewer": {
+   "type": "object",
+   "required": [
+    "kind",
+    "model",
+    "operator"
+   ],
+   "properties": {
+    "kind": {
+     "const": "AI_ASSISTED"
+    },
+    "model": {
+     "type": "string"
+    },
+    "operator": {
+     "type": "string"
+    }
+   }
+  },
+  "independence": {
+   "type": "object",
+   "required": [
+    "is_independent_of_developer",
+    "statement"
+   ],
+   "properties": {
+    "is_independent_of_developer": {
+     "type": "boolean"
+    },
+    "statement": {
+     "type": "string"
+    }
+   }
+  },
+  "release": {
+   "type": "object",
+   "required": [
+    "kit_version",
+    "archive_sha256",
+    "source_commit"
+   ],
+   "properties": {
+    "archive_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    }
+   }
+  },
+  "method": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "checks_not_executed": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "findings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "severity",
+     "confidence",
+     "claim_under_review",
+     "basis",
+     "evidence_refs",
+     "reproduction_steps",
+     "observed",
+     "expected",
+     "limitations",
+     "remediation",
+     "human_confirmation_required"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^AIR-[0-9]{3,}$"
+     },
+     "severity": {
+      "enum": [
+       "CRITICAL",
+       "HIGH",
+       "MEDIUM",
+       "LOW",
+       "INFO"
+      ]
+     },
+     "confidence": {
+      "enum": [
+       "HIGH",
+       "MEDIUM",
+       "LOW"
+      ]
+     },
+     "claim_under_review": {
+      "type": "string"
+     },
+     "basis": {
+      "enum": [
+       "DIRECT_OBSERVATION",
+       "INFERENCE"
+      ]
+     },
+     "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "object",
+       "required": [
+        "path"
+       ],
+       "properties": {
+        "path": {
+         "type": "string"
+        },
+        "sha256": {
+         "type": "string",
+         "pattern": "^[0-9a-f]{64}$"
+        },
+        "json_pointer": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        },
+        "check_id": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "reproduction_steps": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "observed": {
+      "type": "string"
+     },
+     "expected": {
+      "type": "string"
+     },
+     "limitations": {
+      "type": "string"
+     },
+     "remediation": {
+      "type": "string"
+     },
+     "human_confirmation_required": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "overall": {
+   "type": "object",
+   "required": [
+    "summary",
+    "declares_certification",
+    "declares_production_ready"
+   ],
+   "properties": {
+    "declares_certification": {
+     "const": false
+    },
+    "declares_production_ready": {
+     "type": "boolean"
+    }
+   }
+  },
+  "verifier_run": {
+   "type": "object",
+   "required": [
+    "verdict",
+    "exit_code",
+    "trust_anchor_fingerprint_sha256",
+    "evaluated_at_utc"
+   ],
+   "properties": {
+    "verdict": {
+     "enum": [
+      "PASS_INTEGRITY",
+      "PASS_INTEGRITY_WITH_WARNINGS",
+      "FAIL_INTEGRITY",
+      "INCOMPLETE_EVIDENCE",
+      "UNTRUSTED_SIGNING_KEY",
+      "STALE_EVIDENCE",
+      "UNSUPPORTED_SCHEMA",
+      "VERIFICATION_ERROR"
+     ]
+    },
+    "exit_code": {
+     "type": "integer"
+    },
+    "trust_anchor_fingerprint_sha256": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "evaluated_at_utc": {
+     "type": "string",
+     "pattern": "Z$"
+    }
+   }
+  },
+  "claims_assessed": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "claim_id",
+     "assessment",
+     "finding_ids",
+     "rationale"
+    ],
+    "properties": {
+     "claim_id": {
+      "type": "string"
+     },
+     "assessment": {
+      "enum": [
+       "SUPPORTED_BY_CITED_EVIDENCE",
+       "PARTIALLY_SUPPORTED",
+       "NOT_VERIFIABLE_FROM_PACKAGE",
+       "UNSUPPORTED",
+       "CONTRADICTED",
+       "OUT_OF_SCOPE"
+      ]
+     },
+     "finding_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "rationale": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "independent_confirmations": {
+   "type": "array",
+   "description": "Only parties independent of the developer AND of each other, with distinct evidence access. Other AI models reading the same package do not count.",
+   "items": {
+    "type": "object",
+    "required": [
+     "party",
+     "kind",
+     "evidence"
+    ],
+    "properties": {
+     "party": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "HUMAN_AUDITOR",
+       "INDEPENDENT_REPRODUCTION"
+      ]
+     },
+     "evidence": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

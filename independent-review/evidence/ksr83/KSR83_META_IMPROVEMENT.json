@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.ksr83.meta_improvement.v1",
+ "g0a_v1_8proc": {
+  "headroom": -0.0031,
+  "best_single": "poly/pooled",
+  "hindsight": 0.216
+ },
+ "g0a_v2_16proc": {
+  "headroom": 0.0069444444444444475,
+  "best_single": "('poly', 'pooled', 'coverage')",
+  "hindsight": 0.2673611111111111,
+  "probe_effect": {
+   "o": 0.2673611111111111,
+   "y": 0.2465277777777778
+  }
+ },
+ "diagnosis": "information-limited: signature does not identify the mechanism; procedure leverage ~0",
+ "verdict": "BLOCKED_INVALID_NO_HEADROOM",
+ "note": "H3/H4 preregistered as blocked before the confirmatory ran",
+ "full_arm_proc_usage": {
+  "FULL_RECURSIVE_META": {
+   "('poly', 'pooled', 'random')": 3,
+   "('poly', 'pooled', 'coverage')": 1,
+   "('rowcopy', 'pooled', 'maxdiff')": 3,
+   "('rowcopy', 'pooled', 'none')": 2,
+   "('symmetric', 'pooled', 'coverage')": 1,
+   "('rowcopy', 'pooled', 'random')": 1,
+   "('poly', 'pooled', 'none')": 2,
+   "('const', 'pooled', 'maxdiff')": 2,
+   "('const', 'pooled', 'none')": 1,
+   "('poly', 'pooled', 'maxdiff')": 1,
+   "('symmetric', 'pooled', 'maxdiff')": 1,
+   "('symmetric', 'pooled', 'random')": 1,
+   "('const', 'pooled', 'random')": 1,
+   "('rowcopy', 'pooled', 'coverage')": 1
+  },
+  "RANDOM_META_CHANGE": {
+   "('symmetric', 'pooled', 'none')": 1,
+   "('rowcopy', 'pooled', 'maxdiff')": 3,
+   "('poly', 'pooled', 'none')": 3,
+   "('const', 'pooled', 'maxdiff')": 3,
+   "('rowcopy', 'pooled', 'none')": 2,
+   "('poly', 'pooled', 'coverage')": 1,
+   "('poly', 'pooled', 'random')": 1,
+   "('const', 'pooled', 'none')": 1,
+   "('const', 'pooled', 'random')": 2,
+   "('const', 'pooled', 'coverage')": 2,
+   "('rowcopy', 'pooled', 'coverage')": 1,
+   "('symmetric', 'pooled', 'coverage')": 1
+  },
+  "RESET_META": {
+   "('const', 'pooled', 'none')": 2,
+   "('poly', 'pooled', 'maxdiff')": 1,
+   "('const', 'pooled', 'maxdiff')": 1,
+   "('symmetric', 'pooled', 'none')": 2,
+   "('rowcopy', 'pooled', 'maxdiff')": 2,
+   "('symmetric', 'pooled', 'random')": 4,
+   "('symmetric', 'pooled', 'maxdiff')": 1,
+   "('poly', 'pooled', 'random')": 2,
+   "('symmetric', 'pooled', 'coverage')": 1,
+   "('const', 'pooled', 'coverage')": 1,
+   "('poly', 'pooled', 'coverage')": 1,
+   "('rowcopy', 'pooled', 'coverage')": 1,
+   "('poly', 'pooled', 'none')": 1,
+   "('const', 'pooled', 'random')": 1
+  }
+ }
+}

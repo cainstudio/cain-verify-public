@@ -1,0 +1,273 @@
+{
+  "schema": "cain42.ksr39.strongest_fixed_control.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "question": "does the weak-seed chain's endpoint exceed the strongest fixed policy?",
+  "salts": [
+    "ksr39-sfc-alpha-2026-12-05",
+    "ksr39-sfc-beta-2026-12-05"
+  ],
+  "worlds_per_salt": 8,
+  "gens": 4,
+  "policies": {
+    "weak_seed": [
+      8,
+      64,
+      1,
+      1,
+      "all",
+      "none"
+    ],
+    "chain_selected": [
+      16,
+      192,
+      2,
+      2,
+      "all",
+      "none"
+    ],
+    "strong_dev_verified_pairs": [
+      16,
+      192,
+      2,
+      2,
+      "dev_verified",
+      "pairs"
+    ],
+    "strong_all_pairs": [
+      16,
+      128,
+      1,
+      2,
+      "all",
+      "pairs"
+    ],
+    "random_control_policy": [
+      16,
+      128,
+      2,
+      1,
+      "all",
+      "none"
+    ]
+  },
+  "per_policy": {
+    "weak_seed": {
+      "depth3": 0.541016,
+      "transfer": 0.449219,
+      "primary": 0.731057,
+      "sealed_primary": 0.554688,
+      "library": 41.0625,
+      "depth3_max": 0.875
+    },
+    "chain_selected": {
+      "depth3": 0.908203,
+      "transfer": 0.748047,
+      "primary": 0.896801,
+      "sealed_primary": 0.834961,
+      "library": 92.3125,
+      "depth3_max": 1.0
+    },
+    "strong_dev_verified_pairs": {
+      "depth3": 0.837891,
+      "transfer": 0.669922,
+      "primary": 0.885291,
+      "sealed_primary": 0.764648,
+      "library": 44.6875,
+      "depth3_max": 1.0
+    },
+    "strong_all_pairs": {
+      "depth3": 0.84375,
+      "transfer": 0.738281,
+      "primary": 0.882948,
+      "sealed_primary": 0.792969,
+      "library": 122.0,
+      "depth3_max": 1.0
+    },
+    "random_control_policy": {
+      "depth3": 0.783203,
+      "transfer": 0.646484,
+      "primary": 0.856681,
+      "sealed_primary": 0.734375,
+      "library": 68.625,
+      "depth3_max": 1.0
+    }
+  },
+  "contrasts": {
+    "chain_selected_vs_weak_seed_depth3": {
+      "n": 16,
+      "mean_diff": 0.3671875,
+      "sd_diff": 0.22577989835235554,
+      "se": 0.056444974588088885,
+      "t": 6.505229255209631,
+      "df": 15,
+      "p": 9.939684081805567e-06,
+      "ci95": [
+        0.24687788456509546,
+        0.48749711543490454
+      ],
+      "mde80": 0.16920479093395296,
+      "n_required_sesoi": 161,
+      "treatment": "chain_selected",
+      "control": "weak_seed",
+      "endpoint": "depth3",
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "chain_selected_vs_weak_seed_transfer": {
+      "n": 16,
+      "mean_diff": 0.298828125,
+      "sd_diff": 0.132567175385098,
+      "se": 0.0331417938462745,
+      "t": 9.016655114870662,
+      "df": 15,
+      "p": 1.9156146358056958e-07,
+      "ci95": [
+        0.22818806356732868,
+        0.3694681864326713
+      ],
+      "mde80": 0.09934897375466978,
+      "n_required_sesoi": 56,
+      "treatment": "chain_selected",
+      "control": "weak_seed",
+      "endpoint": "transfer",
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "chain_selected_vs_strong_dev_verified_pairs_depth3": {
+      "n": 16,
+      "mean_diff": 0.0703125,
+      "sd_diff": 0.11382323649706447,
+      "se": 0.028455809124266117,
+      "t": 2.470936591293057,
+      "df": 15,
+      "p": 0.025950666344291218,
+      "ci95": [
+        0.00966037857355262,
+        0.13096462142644738
+      ],
+      "mde80": 0.08530182303853777,
+      "n_required_sesoi": 41,
+      "treatment": "chain_selected",
+      "control": "strong_dev_verified_pairs",
+      "endpoint": "depth3",
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "chain_selected_vs_strong_dev_verified_pairs_transfer": {
+      "n": 16,
+      "mean_diff": 0.078125,
+      "sd_diff": 0.10142217870531738,
+      "se": 0.025355544676329344,
+      "t": 3.081180112566604,
+      "df": 15,
+      "p": 0.007603925584421578,
+      "ci95": [
+        0.024080935822221997,
+        0.13216906417777802
+      ],
+      "mde80": 0.07600817729626816,
+      "n_required_sesoi": 33,
+      "treatment": "chain_selected",
+      "control": "strong_dev_verified_pairs",
+      "endpoint": "transfer",
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "chain_selected_vs_strong_all_pairs_depth3": {
+      "n": 16,
+      "mean_diff": 0.064453125,
+      "sd_diff": 0.11993311395489015,
+      "se": 0.029983278488722537,
+      "t": 2.1496356719043397,
+      "df": 15,
+      "p": 0.04830819428424471,
+      "ci95": [
+        0.0005452796908257951,
+        0.1283609703091742
+      ],
+      "mde80": 0.08988070957993426,
+      "n_required_sesoi": 46,
+      "treatment": "chain_selected",
+      "control": "strong_all_pairs",
+      "endpoint": "depth3",
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "chain_selected_vs_strong_all_pairs_transfer": {
+      "n": 16,
+      "mean_diff": 0.009765625,
+      "sd_diff": 0.07630697154421738,
+      "se": 0.019076742886054345,
+      "t": 0.511912597361626,
+      "df": 15,
+      "p": 0.6161658269173174,
+      "ci95": [
+        -0.03089548995523763,
+        0.05042673995523763
+      ],
+      "mde80": 0.05718624758521464,
+      "n_required_sesoi": 19,
+      "treatment": "chain_selected",
+      "control": "strong_all_pairs",
+      "endpoint": "transfer",
+      "sesoi": 0.05,
+      "status": "UNDERPOWERED"
+    },
+    "chain_selected_vs_random_control_policy_depth3": {
+      "n": 16,
+      "mean_diff": 0.125,
+      "sd_diff": 0.1158078509140608,
+      "se": 0.0289519627285152,
+      "t": 4.317496577766927,
+      "df": 15,
+      "p": 0.0006099622011535022,
+      "ci95": [
+        0.06329035219924815,
+        0.18670964780075183
+      ],
+      "mde80": 0.08678913997845555,
+      "n_required_sesoi": 43,
+      "treatment": "chain_selected",
+      "control": "random_control_policy",
+      "endpoint": "depth3",
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    },
+    "chain_selected_vs_random_control_policy_transfer": {
+      "n": 16,
+      "mean_diff": 0.1015625,
+      "sd_diff": 0.09305296430886373,
+      "se": 0.023263241077215932,
+      "t": 4.365793212686539,
+      "df": 15,
+      "p": 0.0005535884404876956,
+      "ci95": [
+        0.05197807537772497,
+        0.15114692462227503
+      ],
+      "mde80": 0.0697360902656355,
+      "n_required_sesoi": 28,
+      "treatment": "chain_selected",
+      "control": "random_control_policy",
+      "endpoint": "transfer",
+      "sesoi": 0.05,
+      "status": "CONFIRMED"
+    }
+  },
+  "ceiling": {
+    "chain_depth3": 0.908203,
+    "strong_fixed_depth3": 0.837891,
+    "strong_fixed_depth3_max": 1.0,
+    "chain_at_or_below_strong": true,
+    "chain_transfer": 0.748047,
+    "strong_fixed_transfer": 0.669922
+  },
+  "reading": "If the chain does not exceed the strongest fixed policy, the weak-seed rise is level recovery to the grammar ceiling, not compounding beyond the best non-recursive strategy.",
+  "limitations": [
+    "constructed perm_deep substrate",
+    "no external reproduction",
+    "n=16 worlds",
+    "fixed horizon 4"
+  ],
+  "model_calls": 0
+}

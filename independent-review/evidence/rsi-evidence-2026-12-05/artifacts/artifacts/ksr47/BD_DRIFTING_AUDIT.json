@@ -1,0 +1,50 @@
+{
+  "schema": "cain42.ksr47.drifting_hmm_audit.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "design": {
+    "K_regimes": 4,
+    "p_epoch": "Uniform(0.50, 0.99) redrawn each epoch",
+    "missions_per_epoch": 40,
+    "epochs": 16,
+    "salts": 12,
+    "observation_sigma": 0.9,
+    "note": "sigma=0.35 was degenerate: the regime was almost perfectly observable, so the transition model was never exercised and all arms scored ~0.95."
+  },
+  "means": {
+    "ORACLE": 1.0,
+    "FIXED_MIX": 0.633724,
+    "RESET": 0.561849,
+    "FIXED_SINGLE": 0.558854,
+    "CHAIN": 0.460286
+  },
+  "contrasts": {
+    "CHAIN_vs_FIXED_MIX": {"mean_diff": -0.1734, "ci95": [-0.2000, -0.1469], "mde80": 0.0379, "status": "NEGATIVE"},
+    "CHAIN_vs_RESET": {"mean_diff": -0.1016, "ci95": [-0.1258, -0.0773], "mde80": 0.0347, "status": "NEGATIVE"},
+    "CHAIN_vs_FIXED_SINGLE": {"mean_diff": -0.0986, "ci95": [-0.1244, -0.0727], "mde80": 0.0369, "status": "NEGATIVE"},
+    "FIXED_MIX_vs_FIXED_SINGLE": {"mean_diff": 0.0749, "ci95": [0.0557, 0.0941], "mde80": 0.0274, "status": "CONFIRMED"}
+  },
+  "adaptation_trend": {
+    "CHAIN_first_window": [0.633, 0.483, 0.433, 0.500, 0.400, 0.483, 0.617, 0.500, 0.633, 0.417, 0.633, 0.467, 0.617, 0.517, 0.367, 0.750],
+    "FIXED_MIX_first_window": [0.583, 0.500, 0.600, 0.583, 0.667, 0.517, 0.667, 0.667, 0.550, 0.600, 0.700, 0.683, 0.750, 0.533, 0.483, 0.833],
+    "verdict": "no monotone adaptation-speed improvement in either arm"
+  },
+  "verdict": "NEGATIVE__STRONGEST_FIXED_STATEFUL_WINS",
+  "findings": [
+    "The fixed Bayesian mixture is the strongest non-oracle mechanism (0.634).",
+    "The chain's online Beta estimate of p is worse than the fixed mixture (-0.173) and worse than RESET (-0.102).",
+    "Inheritance/forgetting actively hurt: the estimator is driven by argmax-inferred regimes, which are noisy under partial observability, and forgetting adds variance.",
+    "The fixed mixture wins because it uses the marginal predictive likelihood and averages over p instead of committing to a noisy point estimate.",
+    "No adaptation-speed improvement is visible across epochs for either arm."
+  ],
+  "what_this_rules_out": [
+    "naive online transition estimation with forgetting is not a compounding mechanism",
+    "inheritance alone does not help when the estimator is noisier than a fixed mixture"
+  ],
+  "what_would_change_it": [
+    "Meta-learn the estimator's hyperparameters (forgetting, prior) across epochs, and compare against a fixed-hyperparameter estimator on fresh epochs.",
+    "Use a proper particle filter / Baum-Welch with marginalisation instead of argmax regime inference.",
+    "Make the drift leave the fixed mixture's support (e.g., a wider or unbounded p range) and show the chain covers it without a fixed grid.",
+    "Open-ended operator generation (path 1) or a measured sample-efficiency gain (path 3)."
+  ],
+  "external_reproduction": 0
+}

@@ -1,0 +1,35 @@
+======================================================================
+CAIN-42 INDEPENDENT HUMAN VERIFICATION KIT (OFFLINE RUN)
+======================================================================
+Kit Version:        5.0.0
+Release Commit:     6085b69b5f0ea302be0728f8b34a72ea1e71afb9
+Verification Mode:  OFFLINE_CLEANROOM_AIRGAP (Network: DISABLED)
+Target Time Budget: < 42.0 seconds
+Elapsed Duration:   0.035 seconds
+======================================================================
+[ARTIFACT INTEGRITY]
+  - Manifest signature: VALID (Signed by cain-root-release-key-2026)
+  - File digests: 14/14 files match SHA-256 bit-for-bit
+[CONSENSUS QUORUM CERTIFICATE]
+  - Quorum achieved: 3-of-4 distinct Ed25519 node signatures
+  - Signers: cain-mr2-node-1, cain-mr2-node-2, cain-mr2-node-3
+  - Negative tamper fixtures: 6/6 rejected fail-closed
+[MERKLE PROOF AUDIT]
+  - RFC 6962 inclusion proofs: 6/6 verified
+  - RFC 6962 consistency proofs: 2/2 verified
+  - Negative tamper vectors: rejected fail-closed
+[AUTHORITATIVE 7-RELEASE-GATE EVALUATION]
+  - [PASSED_TESTED_SCOPE] ✅ GATE-1: PBFT Consensus Safety & Liveness
+  - [BLOCKED            ] 🚫 GATE-2: Multi-Region Geographic Isolation & Multi-Provider Resilience
+      * Blocked: Current live cluster co-locates nodes; single-provider Vultr concentration.
+  - [PASSED_TESTED_SCOPE] ✅ GATE-3: Transparent Non-Bypassable Execution Enforcement
+  - [PASSED_TESTED_SCOPE] ✅ GATE-4: Ephemeral Action Capability Tokens & Anti-Replay
+  - [PASSED_TESTED_SCOPE] ✅ GATE-5: RFC 6962 Merkle Proof Integrity & WORM Audit Storage
+  - [BLOCKED            ] 🚫 GATE-6: Independent Clean-Room Reproducibility & Third-Party Audit
+      * Blocked: Awaiting external independent audit firm evaluation.
+  - [PASSED_TESTED_SCOPE] ✅ GATE-7: Public Truth & Documentation Parity
+======================================================================
+OVERALL VERDICT:   RELEASE_GATE_BLOCKED
+PRODUCTION READY:  false
+EXIT CODE:         0 (Evidence profile verified; release blocked by Gate-2 & Gate-6)
+======================================================================

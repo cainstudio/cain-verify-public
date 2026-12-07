@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.ksr92.mechanism_library.v1",
+ "entries": [
+  {
+   "id": "MECH-KSR92-01-low-degree-class",
+   "version": 1,
+   "specification": "hidden operator f: F_p^K -> F_p is a polynomial with total degree <= 2 and per-variable degree <= 2 in the coordinates",
+   "contract": "input: query oracle over F_p^K; output: full function or declared table fallback",
+   "invariances": "carrier p and arity K (profile is stated in degrees, not in a fixed exponent support); variable symmetric",
+   "counterexamples": [
+    "CUB5 (cubic): rejected by validation, class expanded",
+    "LAT5 (lattice generator): low-degree assumption produces false identifications when validation is short"
+   ],
+   "safe_to_reuse_when": "the target family is low-degree over a prime field; validation length set from the learned survival model",
+   "provenance": "learned from Q5L train tasks only; admitted after every train fit was checked against full train truth"
+  },
+  {
+   "id": "MECH-KSR92-02-validation-survival-model",
+   "version": 1,
+   "specification": "P(wrong hypothesis passes one check) = min(0.95, c/p); v = ceil(ln(0.02)/ln(c/p))",
+   "contract": "learned c from audited wrong-hypothesis checks on train; the c/p FORM is operator-declared, c is learned",
+   "counterexamples": [
+    "early generations: few audited checks, conservative c"
+   ],
+   "provenance": "second-order component; trajectory of c per seed in KSR92_STATISTICS.json"
+  }
+ ]
+}

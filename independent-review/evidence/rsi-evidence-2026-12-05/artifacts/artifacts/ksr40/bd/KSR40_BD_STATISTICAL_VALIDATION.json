@@ -1,0 +1,48 @@
+{
+  "schema": "cain42.ksr40.bd.stats.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "sesoi": 0.05,
+  "complementarity_ci": [
+    0.171875,
+    0.34375
+  ],
+  "chain_vs_fixed": {
+    "n": 16,
+    "mean_diff": -0.013671875,
+    "sd_diff": 0.0546875,
+    "se": 0.013671875,
+    "t": -1.0,
+    "df": 15,
+    "p": 0.3331701359154775,
+    "ci95": [
+      -0.04281278675569749,
+      0.01546903675569749
+    ],
+    "mde80": 0.040984104748597136,
+    "n_required_sesoi": 10,
+    "treatment": "CHAIN",
+    "control": "FIXED",
+    "sesoi": 0.05,
+    "status": "INFORMATIVE_NULL"
+  },
+  "chain_vs_reset": {
+    "n": 16,
+    "mean_diff": 0.173828125,
+    "sd_diff": 0.22272248649290743,
+    "se": 0.05568062162322686,
+    "t": 3.1218783112056454,
+    "df": 15,
+    "p": 0.006997331139689589,
+    "ci95": [
+      0.055147689344697756,
+      0.29250856065530223
+    ],
+    "mde80": 0.1669134942407923,
+    "n_required_sesoi": 156,
+    "treatment": "CHAIN",
+    "control": "RESET",
+    "sesoi": 0.05,
+    "status": "UNDERPOWERED"
+  },
+  "mde_rule": "MDE80 > SESOI is UNDERPOWERED even if p < alpha"
+}

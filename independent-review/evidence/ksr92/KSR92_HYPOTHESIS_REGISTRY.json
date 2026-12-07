@@ -1,0 +1,337 @@
+{
+ "schema": "cain42.ksr92.hypothesis_registry.v1",
+ "competing_explanations_of_ksr91_four_operators": [
+  {
+   "id": "HA_one_shared_operator_up_to_gauge",
+   "claim": "the four operators are one operator seen through coordinate changes",
+   "prediction": "same-lineage operators share an orbit far above chance under some justified group",
+   "falsifier": "same-orbit rate at or below chance under every group",
+   "outcome": "FALSIFIED"
+  },
+  {
+   "id": "HB_few_mechanism_families",
+   "claim": "operators fall into a few reusable families (orbits)",
+   "prediction": "orbit frequencies concentrate beyond the generator's own distribution",
+   "falsifier": "orbit frequencies match independent draws",
+   "outcome": "FALSIFIED as a lineage property; the orbits exist but are populated at chance"
+  },
+  {
+   "id": "HC_independent_draws_from_shared_class",
+   "claim": "operators are independent draws; what is shared is the CLASS (low-degree polynomial structure)",
+   "prediction": "no operator identity; but a learned class prior reduces discovery cost on unseen families",
+   "falsifier": "class prior gives no advantage over per-task search",
+   "outcome": "IDENTITY PART SUPPORTED (generator code + orbit test); REUSE PART see H1-H3"
+  },
+  {
+   "id": "HD_task_specific_encodings",
+   "claim": "differences are artefacts of task-specific argument encodings",
+   "prediction": "recovered operators equal hidden operators up to argument maps",
+   "falsifier": "recovered operators match no hidden operator",
+   "outcome": "PARTLY SUPPORTED: 2 of 4 are the same hidden operator in different coordinates"
+  }
+ ],
+ "preregistered_tests": [
+  {
+   "n": 20,
+   "mean": 0.846541,
+   "sd": 0.031264,
+   "ci95": [
+    0.831909,
+    0.861173
+   ],
+   "p": 0.0,
+   "mde80": 0.019585,
+   "sesoi": 0.02,
+   "n_required_80": 20,
+   "id": "H1_reuse_vs_no_sharing",
+   "control": "NO_SHARING",
+   "families": null,
+   "meaning": "inherited mechanism beats memorising each task",
+   "control_mean": 1.0,
+   "full_mean": 0.153459,
+   "p_holm": 0.0,
+   "decision": "CONFIRMED"
+  },
+  {
+   "n": 20,
+   "mean": 0.002461,
+   "sd": 0.016469,
+   "ci95": [
+    -0.005246,
+    0.010169
+   ],
+   "p": 0.5119529,
+   "mde80": 0.010317,
+   "sesoi": 0.02,
+   "n_required_80": 6,
+   "id": "H2_reuse_vs_task_specific",
+   "control": "TASK_SPECIFIC_FIT",
+   "families": null,
+   "meaning": "inherited mechanism beats strong per-task search",
+   "control_mean": 0.15592,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": -0.00181,
+   "sd": 0.019194,
+   "ci95": [
+    -0.010793,
+    0.007173
+   ],
+   "p": 0.67801923,
+   "mde80": 0.012024,
+   "sesoi": 0.02,
+   "n_required_80": 8,
+   "id": "H3_vs_human_shared_model",
+   "control": "HUMAN_SHARED_MODEL",
+   "families": null,
+   "meaning": "beats a human-designed shared mechanism",
+   "control_mean": 0.15165,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.651607,
+   "sd": 0.023951,
+   "ci95": [
+    0.640398,
+    0.662817
+   ],
+   "p": 0.0,
+   "mde80": 0.015004,
+   "sesoi": 0.02,
+   "n_required_80": 12,
+   "id": "H4_invariance",
+   "control": "NO_INVARIANCE_LEARNING",
+   "families": null,
+   "meaning": "carrier/arity-invariant profile is causal",
+   "control_mean": 0.805067,
+   "full_mean": 0.153459,
+   "p_holm": 0.0,
+   "decision": "CONFIRMED"
+  },
+  {
+   "n": 20,
+   "mean": -0.004505,
+   "sd": 0.016566,
+   "ci95": [
+    -0.012258,
+    0.003248
+   ],
+   "p": 0.23877811,
+   "mde80": 0.010378,
+   "sesoi": 0.02,
+   "n_required_80": 6,
+   "id": "H5_latent_mapping",
+   "control": "NO_LATENT_MAPPING",
+   "families": null,
+   "meaning": "latent-argument probing decision is causal",
+   "control_mean": 0.148954,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "mde80": 0.0,
+   "sesoi": 0.02,
+   "n_required_80": 20,
+   "id": "H6_symmetry",
+   "control": "NO_SYMMETRY_SEARCH",
+   "families": null,
+   "meaning": "variable-symmetric mechanism is causal",
+   "control_mean": 0.153459,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "IDENTICAL"
+  },
+  {
+   "n": 20,
+   "mean": 0.00319,
+   "sd": 0.035678,
+   "ci95": [
+    -0.013508,
+    0.019888
+   ],
+   "p": 0.6937062,
+   "mde80": 0.02235,
+   "sesoi": 0.02,
+   "n_required_80": 25,
+   "id": "H7a_shuffled_tasks",
+   "control": "SHUFFLED_TASKS",
+   "families": null,
+   "meaning": "real task structure is causal",
+   "control_mean": 0.156649,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED"
+  },
+  {
+   "n": 20,
+   "mean": 0.003575,
+   "sd": 0.031622,
+   "ci95": [
+    -0.011225,
+    0.018374
+   ],
+   "p": 0.61900399,
+   "mde80": 0.01981,
+   "sesoi": 0.02,
+   "n_required_80": 20,
+   "id": "H7b_shuffled_arguments",
+   "control": "SHUFFLED_ARGUMENTS",
+   "families": null,
+   "meaning": "argument identity is causal",
+   "control_mean": 0.157034,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.046755,
+   "sd": 0.057668,
+   "ci95": [
+    0.019765,
+    0.073744
+   ],
+   "p": 0.00179972,
+   "mde80": 0.036127,
+   "sesoi": 0.02,
+   "n_required_80": 66,
+   "id": "H7c_random_shared",
+   "control": "RANDOM_SHARED_MODEL",
+   "families": null,
+   "meaning": "learned (not random) shared model is causal",
+   "control_mean": 0.200214,
+   "full_mean": 0.153459,
+   "p_holm": 0.01979692,
+   "decision": "CONFIRMED"
+  },
+  {
+   "n": 20,
+   "mean": 0.009148,
+   "sd": 0.021391,
+   "ci95": [
+    -0.000863,
+    0.019159
+   ],
+   "p": 0.07100656,
+   "mde80": 0.0134,
+   "sesoi": 0.02,
+   "n_required_80": 9,
+   "id": "H8_second_order_vs_frozen",
+   "control": "FROZEN_DISCOVERY",
+   "families": null,
+   "meaning": "evolving process beats its frozen predecessor",
+   "control_mean": 0.162607,
+   "full_mean": 0.153459,
+   "p_holm": 0.7100656,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.015673,
+   "sd": 0.016888,
+   "ci95": [
+    0.007769,
+    0.023577
+   ],
+   "p": 0.00054354,
+   "mde80": 0.01058,
+   "sesoi": 0.02,
+   "n_required_80": 6,
+   "id": "H9_vs_reset",
+   "control": "RESET_DISCOVERY",
+   "families": null,
+   "meaning": "inheritance across generations beats per-generation reset",
+   "control_mean": 0.169132,
+   "full_mean": 0.153459,
+   "p_holm": 0.00652248,
+   "decision": "SIGNIFICANT_BELOW_SESOI"
+  },
+  {
+   "n": 20,
+   "mean": -0.000352,
+   "sd": 0.015828,
+   "ci95": [
+    -0.00776,
+    0.007055
+   ],
+   "p": 0.92174919,
+   "mde80": 0.009915,
+   "sesoi": 0.02,
+   "n_required_80": 5,
+   "id": "H10_compounding_vs_compute_matched",
+   "control": "COMPUTE_MATCHED_NONRECURSIVE",
+   "families": null,
+   "meaning": "recursion beats the same training data used once, non-recursively",
+   "control_mean": 0.153107,
+   "full_mean": 0.153459,
+   "p_holm": 1.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  {
+   "n": 20,
+   "mean": 0.002055,
+   "sd": 0.054902,
+   "ci95": [
+    -0.02364,
+    0.02775
+   ],
+   "p": 0.86881604,
+   "mde80": 0.034393,
+   "sesoi": 0.02,
+   "n_required_80": 60,
+   "id": "H12_cross_domain_vs_task_specific",
+   "control": "TASK_SPECIFIC_FIT",
+   "families": [
+    "BOOL2",
+    "LAT5"
+   ],
+   "meaning": "mechanism learned on Z5 transfers to Boolean GF(2) and the lattice generator",
+   "control_mean": 0.312623,
+   "full_mean": 0.310568,
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED"
+  },
+  {
+   "n": 20,
+   "mean": 0.008175,
+   "sd": 0.043713,
+   "ci95": [
+    -0.012284,
+    0.028633
+   ],
+   "p": 0.41335776,
+   "mde80": 0.027384,
+   "sesoi": 0.02,
+   "n_required_80": 38,
+   "id": "H11_within_lineage_improvement",
+   "control": "FULL gens 0-2",
+   "families": null,
+   "meaning": "later generations of the same lineage discover more efficiently",
+   "p_holm": 1.0,
+   "decision": "UNDERPOWERED"
+  }
+ ],
+ "reliability": {
+  "id": "H13_reliability",
+  "full_false_id_rate": 0.014286,
+  "task_specific_false_id_rate": 0.015714,
+  "n_heldout_tasks_per_arm": 1400,
+  "pass": false
+ }
+}

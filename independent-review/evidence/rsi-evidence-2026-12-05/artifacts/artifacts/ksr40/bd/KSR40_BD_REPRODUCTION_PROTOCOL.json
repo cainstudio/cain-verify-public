@@ -1,0 +1,11 @@
+{
+  "schema": "cain42.ksr40.bd.repro.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "commands": [
+    "python3 scripts/ksr40/complementarity.py --missions 24 --workers 3 --out artifacts/ksr40/bd/KSR40_BD_COMPLEMENTARITY.json",
+    "python3 scripts/ksr40/selection_chain.py --gens 6 --missions 8 --workers 3 --out artifacts/ksr40/bd/KSR40_BD_SELECTION_CHAIN.json",
+    "python3 scripts/ksr40/selection_chain.py --gens 8 --missions 8 --workers 3 --obs-n 2 --noise 0.25 --out artifacts/ksr40/bd/KSR40_BD_SELECTION_CHAIN_HARD.json",
+    "python3 scripts/ksr40/build_bd_evidence.py"
+  ],
+  "external_reproduction": "NONE"
+}

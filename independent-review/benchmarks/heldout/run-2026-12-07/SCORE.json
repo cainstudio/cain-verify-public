@@ -1,0 +1,494 @@
+{
+ "schema": "cain42.heldout.score.v1",
+ "tasks_scored": 80,
+ "tasks_missing_prediction": [],
+ "exact_task_accuracy": 0.2375,
+ "exact_task_accuracy_wilson95": [
+  0.15764672866774618,
+  0.34140778933840543
+ ],
+ "point_accuracy": 0.2375,
+ "per_task": [
+  {
+   "task_id": "hidden-0000",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0001",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0002",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0003",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0004",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0005",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0006",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0007",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0008",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0009",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0010",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0011",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0012",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0013",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0014",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0015",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0016",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0017",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0018",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0019",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0020",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0021",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0022",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0023",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0024",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0025",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0026",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0027",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0028",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0029",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0030",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0031",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0032",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0033",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0034",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0035",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0036",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0037",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0038",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0039",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0040",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0041",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0042",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0043",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0044",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0045",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0046",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0047",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0048",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0049",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0050",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0051",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0052",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0053",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0054",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0055",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0056",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0057",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0058",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0059",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0060",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0061",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0062",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0063",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0064",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0065",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0066",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0067",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0068",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0069",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0070",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0071",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0072",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0073",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0074",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0075",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0076",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0077",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  },
+  {
+   "task_id": "hidden-0078",
+   "correct_points": 5,
+   "total_points": 5,
+   "exact": true
+  },
+  {
+   "task_id": "hidden-0079",
+   "correct_points": 0,
+   "total_points": 5,
+   "exact": false
+  }
+ ],
+ "note": "A score is a property of this task set and this solver, not of any CAIN claim."
+}

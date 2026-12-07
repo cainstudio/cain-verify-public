@@ -1,0 +1,138 @@
+{
+ "schema": "cain42.ksr92.cost_ledger.v1",
+ "model_calls": 0,
+ "api_spend_usd": 0,
+ "human_interventions": "design + two pilot revisions (disclosed)",
+ "by_arm": {
+  "NO_SHARING": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 318400,
+   "eval_solves": 0,
+   "eval_candidates": 0,
+   "cpu_seconds": 4.18,
+   "model_calls": 0
+  },
+  "TASK_SPECIFIC_FIT": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 29679,
+   "eval_solves": 22289,
+   "eval_candidates": 2819,
+   "cpu_seconds": 124.44,
+   "model_calls": 0
+  },
+  "HUMAN_SHARED_MODEL": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 30069,
+   "eval_solves": 11839,
+   "eval_candidates": 1839,
+   "cpu_seconds": 98.45,
+   "model_calls": 0
+  },
+  "RANDOM_SHARED_MODEL": {
+   "train_obs": 0,
+   "train_solves": 0,
+   "train_candidates": 0,
+   "eval_obs": 41641,
+   "eval_solves": 24631,
+   "eval_candidates": 1809,
+   "cpu_seconds": 165.22,
+   "model_calls": 0
+  },
+  "SHUFFLED_TASKS": {
+   "train_obs": 500789,
+   "train_solves": 262940,
+   "train_candidates": 17521,
+   "eval_obs": 28489,
+   "eval_solves": 20600,
+   "eval_candidates": 2643,
+   "cpu_seconds": 1763.95,
+   "model_calls": 0
+  },
+  "SHUFFLED_ARGUMENTS": {
+   "train_obs": 498301,
+   "train_solves": 261775,
+   "train_candidates": 17472,
+   "eval_obs": 28500,
+   "eval_solves": 20701,
+   "eval_candidates": 2654,
+   "cpu_seconds": 1763.39,
+   "model_calls": 0
+  },
+  "NO_LATENT_MAPPING": {
+   "train_obs": 33532,
+   "train_solves": 23656,
+   "train_candidates": 3505,
+   "eval_obs": 29965,
+   "eval_solves": 24604,
+   "eval_candidates": 1781,
+   "cpu_seconds": 280.36,
+   "model_calls": 0
+  },
+  "NO_SYMMETRY_SEARCH": {
+   "train_obs": 65922,
+   "train_solves": 36653,
+   "train_candidates": 6020,
+   "eval_obs": 29515,
+   "eval_solves": 18225,
+   "eval_candidates": 1806,
+   "cpu_seconds": 333.55,
+   "model_calls": 0
+  },
+  "NO_INVARIANCE_LEARNING": {
+   "train_obs": 66037,
+   "train_solves": 37369,
+   "train_candidates": 6006,
+   "eval_obs": 284599,
+   "eval_solves": 4367,
+   "eval_candidates": 532,
+   "cpu_seconds": 233.99,
+   "model_calls": 0
+  },
+  "FROZEN_DISCOVERY": {
+   "train_obs": 6896,
+   "train_solves": 3780,
+   "train_candidates": 787,
+   "eval_obs": 30716,
+   "eval_solves": 17480,
+   "eval_candidates": 1812,
+   "cpu_seconds": 144.31,
+   "model_calls": 0
+  },
+  "RESET_DISCOVERY": {
+   "train_obs": 69198,
+   "train_solves": 37918,
+   "train_candidates": 7871,
+   "eval_obs": 31529,
+   "eval_solves": 19274,
+   "eval_candidates": 1809,
+   "cpu_seconds": 361.51,
+   "model_calls": 0
+  },
+  "COMPUTE_MATCHED_NONRECURSIVE": {
+   "train_obs": 69272,
+   "train_solves": 37972,
+   "train_candidates": 7851,
+   "eval_obs": 29871,
+   "eval_solves": 20254,
+   "eval_candidates": 1806,
+   "cpu_seconds": 345.99,
+   "model_calls": 0
+  },
+  "FULL_RECURSIVE_DISCOVERY": {
+   "train_obs": 65922,
+   "train_solves": 36653,
+   "train_candidates": 6020,
+   "eval_obs": 29515,
+   "eval_solves": 18225,
+   "eval_candidates": 1806,
+   "cpu_seconds": 332.02,
+   "model_calls": 0
+  }
+ }
+}

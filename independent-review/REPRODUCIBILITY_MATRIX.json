@@ -1,0 +1,148 @@
+{
+  "schema": "cain42.independent_review.reproducibility_matrix.v1",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "legend": {
+    "YES": "independently possible and demonstrated by this package or a public verifier",
+    "PARTIAL": "some components reproducible; others unavailable or same-team",
+    "NO": "not reproducible from public material",
+    "NOT_ATTEMPTED": "no external party has attempted it",
+    "BLOCKED": "requires an external dependency (IP, funding, participation)"
+  },
+  "experiments": [
+    {
+      "experiment_id": "KSR-83",
+      "title": "Certified invention and the measured limits of recursive meta-improvement",
+      "record_level_verification": "YES",
+      "record_level_detail": "vendor verifier 22/22; independent re-analysis reproduces all contrasts",
+      "published_raw_rows": "YES",
+      "engine_reexecution": "NO",
+      "engine_blocker": "source withheld by IP rule; hashes published",
+      "independent_task_generator": "NO",
+      "independent_scorer": "NO",
+      "external_review": "NO",
+      "external_replication": "NO",
+      "model_weights_required": "NO",
+      "model_weights_distributed": "NOT_APPLICABLE",
+      "compute_required_for_record_check": "under 1 CPU-minute",
+      "compute_required_for_replication": "unknown; 1-4 CPU-hours for a small constructed study",
+      "blockers": [
+        "no independent generator",
+        "no independent scorer",
+        "no external timestamp",
+        "no external reviewer",
+        "no external replication"
+      ]
+    },
+    {
+      "experiment_id": "KSR-92",
+      "title": "Shared mechanism discovery: reuse, transfer and second-order nulls",
+      "record_level_verification": "YES",
+      "record_level_detail": "vendor verifier 15/15; independent re-analysis reproduces all contrasts",
+      "published_raw_rows": "YES",
+      "engine_reexecution": "NO",
+      "engine_blocker": "source withheld by IP rule; hashes published",
+      "independent_task_generator": "NO",
+      "independent_scorer": "NO",
+      "external_review": "NO",
+      "external_replication": "NO",
+      "model_weights_required": "NO",
+      "model_weights_distributed": "NOT_APPLICABLE",
+      "compute_required_for_record_check": "under 1 CPU-minute",
+      "compute_required_for_replication": "unknown; 1-4 CPU-hours for a small constructed study",
+      "blockers": [
+        "no independent generator",
+        "no independent scorer",
+        "no external timestamp",
+        "no external reviewer",
+        "no external replication"
+      ]
+    },
+    {
+      "experiment_id": "RSI-EVIDENCE-2026-12-05",
+      "title": "Curated KSR-39..KSR-50 package",
+      "record_level_verification": "PARTIAL",
+      "record_level_detail": "manifest hashes match; no single package verifier; per-experiment artifacts",
+      "published_raw_rows": "YES",
+      "engine_reexecution": "PARTIAL",
+      "engine_blocker": "code copies included at package generation time; not guaranteed to match current engine",
+      "independent_task_generator": "NO",
+      "independent_scorer": "NO",
+      "external_review": "NO",
+      "external_replication": "NO",
+      "model_weights_required": "NO",
+      "model_weights_distributed": "NOT_APPLICABLE",
+      "compute_required_for_record_check": "under 1 CPU-minute",
+      "compute_required_for_replication": "varies by experiment",
+      "blockers": [
+        "no single verifier",
+        "no independent generator",
+        "no external replication"
+      ]
+    },
+    {
+      "experiment_id": "E354",
+      "title": "Constructed-suite research package",
+      "record_level_verification": "YES",
+      "record_level_detail": "upstream OFFLINE_VERIFIER.py 18/18",
+      "published_raw_rows": "YES",
+      "engine_reexecution": "PARTIAL",
+      "engine_blocker": "engine source is upstream and not vendored here; requires access to the upstream repository",
+      "independent_task_generator": "NO",
+      "independent_scorer": "NO",
+      "external_review": "NO",
+      "external_replication": "NO",
+      "model_weights_required": "NO",
+      "model_weights_distributed": "NOT_APPLICABLE",
+      "compute_required_for_record_check": "under 1 CPU-minute upstream",
+      "compute_required_for_replication": "under 1 CPU-hour for the constructed suites",
+      "blockers": [
+        "not vendored",
+        "same-team verifier",
+        "no external reviewer",
+        "no external replication"
+      ]
+    },
+    {
+      "experiment_id": "KSR-90",
+      "title": "Joint factorisation failure",
+      "record_level_verification": "PARTIAL",
+      "record_level_detail": "negative result published; no vendored verifier",
+      "published_raw_rows": "YES",
+      "engine_reexecution": "NO",
+      "engine_blocker": "not in this package",
+      "independent_task_generator": "NO",
+      "independent_scorer": "NO",
+      "external_review": "NO",
+      "external_replication": "NO",
+      "model_weights_required": "NO",
+      "model_weights_distributed": "NOT_APPLICABLE",
+      "blockers": ["not vendored", "negative result only"]
+    },
+    {
+      "experiment_id": "KSR-74",
+      "title": "Proactive validity publication",
+      "record_level_verification": "YES",
+      "record_level_detail": "upstream verify_offline.py and MERKLE_ROOT.txt; not vendored",
+      "published_raw_rows": "YES",
+      "engine_reexecution": "NO",
+      "engine_blocker": "not vendored",
+      "independent_task_generator": "NO",
+      "independent_scorer": "NO",
+      "external_review": "NO",
+      "external_replication": "NO",
+      "model_weights_required": "NO",
+      "model_weights_distributed": "NOT_APPLICABLE",
+      "blockers": ["not vendored", "no external reviewer", "no external replication"]
+    }
+  ],
+  "summary": {
+    "experiments_listed": 6,
+    "record_level_verified_in_this_package": ["KSR-83", "KSR-92"],
+    "independent_reanalysis": ["KSR-83", "KSR-92"],
+    "independent_engine_reexecution": [],
+    "independent_task_generation": [],
+    "independent_scoring": [],
+    "external_reviews": 0,
+    "external_replications": 0
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "$id": "https://cain42.dev/schemas/catcp/control.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "a2a_context": {
+      "type": "object"
+    },
+    "allowed_actions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "assurance_reference": {
+      "type": "string"
+    },
+    "authority_reference": {
+      "type": "string"
+    },
+    "capability": {
+      "type": "string"
+    },
+    "context_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "control_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "control_id": {
+      "type": "string"
+    },
+    "denied_actions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "dependencies": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "evidence_root": {
+      "type": "string"
+    },
+    "execution_context": {
+      "properties": {
+        "agent": {},
+        "environment": {},
+        "model": {},
+        "policy": {},
+        "resource": {},
+        "runtime": {},
+        "tool": {}
+      },
+      "type": "object"
+    },
+    "execution_scope": {
+      "type": "object"
+    },
+    "freshness_limit": {
+      "type": "integer"
+    },
+    "governance_epoch": {
+      "type": "integer"
+    },
+    "grants_authority": {
+      "const": false
+    },
+    "identity_reference": {
+      "type": "string"
+    },
+    "intent_reference": {
+      "type": "string"
+    },
+    "issuer_id": {
+      "type": "string"
+    },
+    "mcp_context": {
+      "type": "object"
+    },
+    "parent_control_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "policy_reference": {
+      "type": "string"
+    },
+    "proof_reference": {
+      "type": "string"
+    },
+    "requester_id": {
+      "type": "string"
+    },
+    "revocation_reference": {
+      "type": "string"
+    },
+    "risk_constraints": {
+      "type": "object"
+    },
+    "schema": {
+      "const": "cain.govcontrol.control.v1"
+    },
+    "status": {
+      "enum": [
+        "ACTIVE",
+        "DEGRADED",
+        "REVOKED",
+        "EXPIRED",
+        "CONTESTED",
+        "REVERIFY"
+      ]
+    },
+    "subject_id": {
+      "type": "string"
+    },
+    "trust_reference": {
+      "type": "string"
+    },
+    "valid_from": {
+      "type": "integer"
+    },
+    "valid_until": {
+      "type": "integer"
+    },
+    "version": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema",
+    "control_id",
+    "subject_id",
+    "issuer_id",
+    "requester_id",
+    "identity_reference",
+    "authority_reference",
+    "capability",
+    "policy_reference",
+    "trust_reference",
+    "assurance_reference",
+    "proof_reference",
+    "evidence_root",
+    "execution_scope",
+    "allowed_actions",
+    "denied_actions",
+    "valid_from",
+    "valid_until",
+    "freshness_limit",
+    "governance_epoch",
+    "execution_context",
+    "context_digest",
+    "dependencies",
+    "control_hash",
+    "grants_authority"
+  ],
+  "title": "CATCPControlObject",
+  "type": "object"
+}

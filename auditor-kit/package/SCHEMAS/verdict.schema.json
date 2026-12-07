@@ -1,0 +1,18 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"cain42.auditor_kit.verdict.v1","title":"CAIN-42 initial evidence verdict",
+"type":"object","required":["schema","verifier","evaluated_at_utc","input","release","verdict","exit_code","error","counts","checks","proves","does_not_prove","scope","elapsed_seconds","result_digest_sha256"],
+"properties":{
+ "schema":{"const":"cain42.auditor_kit.verdict.v1"},
+ "verifier":{"type":"object","required":["name","version"]},
+ "evaluated_at_utc":{"type":"string","pattern":"^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$"},
+ "input":{"type":"object","required":["archive_sha256","expected_sha256","expected_version"]},
+ "release":{"type":"object"},
+ "platform_status_as_recorded_in_package":{"type":["object","null"]},
+ "verdict":{"enum":["PASS_INTEGRITY","PASS_INTEGRITY_WITH_WARNINGS","FAIL_INTEGRITY","INCOMPLETE_EVIDENCE","UNTRUSTED_SIGNING_KEY","STALE_EVIDENCE","UNSUPPORTED_SCHEMA","VERIFICATION_ERROR"]},
+ "exit_code":{"enum":[0,1,10,20,30,40,50,70]},
+ "error":{"type":["string","null"]},
+ "counts":{"type":"object","required":["PASS","FAIL","WARN","SKIP"]},
+ "checks":{"type":"array","items":{"type":"object","required":["id","status","on_fail","detail"],"properties":{"status":{"enum":["PASS","FAIL","WARN","SKIP"]}}}},
+ "proves":{"type":"array","items":{"type":"string"}},
+ "does_not_prove":{"type":"array","items":{"type":"string"},"minItems":1},
+ "scope":{"type":"string"},"elapsed_seconds":{"type":"number"},
+ "result_digest_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}

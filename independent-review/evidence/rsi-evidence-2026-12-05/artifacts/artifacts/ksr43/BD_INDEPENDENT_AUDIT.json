@@ -1,0 +1,38 @@
+{
+  "schema": "cain42.ksr43.independent_audit.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "audited_artifact": "artifacts/ksr43/KSR43_RESPONSE_ROUTER_CHAIN.json",
+  "question": "Does the KSR-43 chain beat the STRONGEST FIXED mechanism, or only the first rung of a declared ladder?",
+  "method": "Each routing level is a deterministic function of the probe. Deploy every level as a fixed mechanism at generation 0 on the same 48-mission final suite, all 8 salts, and pair the chain's generation-3 scores against the strongest fixed level.",
+  "fixed_mechanism_means_on_final_suite": {
+    "L0_static": 0.3100,
+    "L1_probe_breadth_depth": 0.4823,
+    "L2_plus_two_stage": 0.5580,
+    "L3_plus_restart": 0.7104
+  },
+  "chain_generation3_mean": 0.7028,
+  "oracle_mean": 0.7620,
+  "chain_minus_fixed_L3": {
+    "n": 384,
+    "mean_diff": -0.0076,
+    "ci95": [-0.02332, 0.00812],
+    "mde80": 0.02246,
+    "p": 0.34245,
+    "status": "INFORMATIVE_NULL"
+  },
+  "k43_reported_controls": {
+    "best_fixed_component": 0.482471,
+    "fixed_global_rule": 0.3100
+  },
+  "verdict": "COMPOUNDING_NOT_ESTABLISHED_AGAINST_STRONGEST_FIXED",
+  "reason": "L1, L2 and L3 are hand-coded deterministic routing rules. A fixed deployment of L3 already scores 0.7104 at generation 0, which is at least the chain's 0.7028. KSR-43's 'best fixed' control was L1 (0.482), not L3. The reported descendant gains (+0.0708, +0.1551) measure climbing a declared ladder, not discovering it.",
+  "integrity_vs_validity": "The 18/18 offline verifier checks manifest hashes, recomputes the paired rows, and includes a tamper test. It does not test the choice of strongest fixed control, the hand-coded payoff table, or the scientific validity of the compounding claim. Cryptographic integrity is not scientific correctness.",
+  "what_would_change_the_verdict": [
+    "Make the strongest fixed control the best fixed COMPOSITION (L3, or an automatically selected fixed rule), not the first component.",
+    "Require the chain to beat that control on fresh missions at MDE <= SESOI.",
+    "Make the next component genuinely new (e.g., an ensemble operator) rather than the next rung of a declared ladder, and show a fixed rule cannot express it.",
+    "Replace the hand-coded OP/PROBE table with a real substrate so the result is not a property of the payoff table."
+  ],
+  "preserved_not_deleted": true,
+  "external_reproduction": 0
+}

@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.ksr92.tamper.v1",
+ "n": 10,
+ "rejected": 10,
+ "cases": [
+  {
+   "mutation": "m_raw_cost",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "paired_tests_recomputed [['H2_reuse_vs_task_specific', 'H7c_random_shared', 'H8_second_order_vs_frozen', 'H9_vs_reset', 'H12_cross_domain_vs_task_specific']]",
+    "verdicts_follow_from_tests [['06_reusable_mechanism_discovery', '08_cross_domain_transfer']]"
+   ]
+  },
+  {
+   "mutation": "m_decision",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "paired_tests_recomputed [['H8_second_order_vs_frozen']]"
+   ]
+  },
+  {
+   "mutation": "m_verdict",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "verdicts_follow_from_tests [['11_second_order_recursive_improvement']]"
+   ]
+  },
+  {
+   "mutation": "m_identity",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "orbit_analysis_recomputed [['G2_separate_affine_swap_output']]"
+   ]
+  },
+  {
+   "mutation": "m_identity_verdict",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "identity_verdict_follows"
+   ]
+  },
+  {
+   "mutation": "m_salt",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "salt_commitment"
+   ]
+  },
+  {
+   "mutation": "m_false_id",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "paired_tests_recomputed [['H1_reuse_vs_no_sharing', 'H2_reuse_vs_task_specific', 'H3_vs_human_shared_model', 'H4_invariance', 'H5_latent_mapping', 'H6_symmetry', 'H7a_shuffled_tasks', 'H7b_shuffled_arguments', 'H7c_random_shared', 'H8_second_order_vs_frozen', 'H9_vs_reset', 'H10_compounding_vs_compute_matched', 'H12_cross_d]",
+    "reliability_recomputed [(0.0, 0.015714285714285715)]",
+    "verdicts_follow_from_tests [['11_second_order_recursive_improvement']]"
+   ]
+  },
+  {
+   "mutation": "m_drop_seed",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "all_arms_all_seeds [{'NO_SHARING': 20, 'TASK_SPECIFIC_FIT': 20, 'HUMAN_SHARED_MODEL': 20, 'RANDOM_SHARED_MODEL': 20, 'SHUFFLED_TASKS': 20, 'SHUFFLED_ARGUMENTS': 20, 'NO_LATENT_MAPPING': 20, 'NO_SYMMETRY_SEARCH': 20, 'NO_INVARIANCE_LEARNING': 20, 'FROZEN_DISCOVERY': 19, 'RESET_DISCOVERY': 20, 'COMPUTE_MATCHED_NONRECURSI]"
+   ]
+  },
+  {
+   "mutation": "m_external",
+   "manifest_rehashed": true,
+   "rejected": true,
+   "failed_checks": [
+    "external_pending"
+   ]
+  },
+  {
+   "mutation": "m_unrehashed",
+   "manifest_rehashed": false,
+   "rejected": true,
+   "failed_checks": [
+    "manifest_hashes [['KSR92_FINAL_REPORT.md']]"
+   ]
+  }
+ ]
+}

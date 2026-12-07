@@ -1,0 +1,184 @@
+{
+ "schema": "cain42.ksr83.control_results.v1",
+ "seeds": [
+  8100,
+  8101,
+  8102,
+  8103,
+  8104,
+  8105,
+  8106,
+  8107,
+  8108,
+  8109,
+  8110,
+  8111,
+  8112,
+  8113,
+  8114,
+  8115
+ ],
+ "controls": {
+  "COMPUTE_2X_NONRECURSIVE": {
+   "late_success": 0.5299479166666667,
+   "early_success": 0.76171875,
+   "admitted_mean": 22.9375,
+   "units_mean": 3209932555.0625
+  },
+  "FULL_RECURSIVE_META": {
+   "late_success": 0.44140625,
+   "early_success": 0.6666666666666667,
+   "admitted_mean": 17.75,
+   "units_mean": 1569739502.0
+  },
+  "HUMAN_DESIGNED_META": {
+   "late_success": 0.4479166666666667,
+   "early_success": 0.7265625,
+   "admitted_mean": 16.3125,
+   "units_mean": 1293249150.75
+  },
+  "META_FROZEN_BEST": {
+   "late_success": 0.4622395833333333,
+   "early_success": 0.7161458333333333,
+   "admitted_mean": 16.875,
+   "units_mean": 1305506758.6875
+  },
+  "META_FROZEN_DEFAULT": {
+   "late_success": 0.4622395833333333,
+   "early_success": 0.7161458333333333,
+   "admitted_mean": 16.875,
+   "units_mean": 1305506758.6875
+  },
+  "NO_DIAGNOSIS": {
+   "late_success": 0.006510416666666666,
+   "early_success": 0.07291666666666667,
+   "admitted_mean": 2.625,
+   "units_mean": 331677939.875
+  },
+  "NO_INHERITANCE": {
+   "late_success": 0.04296875,
+   "early_success": 0.47135416666666663,
+   "admitted_mean": 15.8125,
+   "units_mean": 899565616.9375
+  },
+  "RANDOM_META_CHANGE": {
+   "late_success": 0.41796875,
+   "early_success": 0.6640625,
+   "admitted_mean": 17.375,
+   "units_mean": 1322283033.625
+  },
+  "RESET_META": {
+   "late_success": 0.390625,
+   "early_success": 0.6354166666666666,
+   "admitted_mean": 16.4375,
+   "units_mean": 1398612373.8125
+  },
+  "SHUFFLED_FAILURE_MEMORY": {
+   "late_success": 0.42578125,
+   "early_success": 0.6731770833333333,
+   "admitted_mean": 18.8125,
+   "units_mean": 1412780883.3125
+  }
+ },
+ "contrast_vs_full": {
+  "H1b_capability_vs_no_inheritance": {
+   "diff": 0.3984375,
+   "ci": [
+    0.3162703819131309,
+    0.4806046180868691
+   ],
+   "p": 3.230874315940015e-08,
+   "p_holm": 1.938524589564009e-07,
+   "pass": true,
+   "status": "OK"
+  },
+  "H2a_failure_directed_vs_no_diagnosis": {
+   "diff": 0.43489583333333337,
+   "ci": [
+    0.36060554634536046,
+    0.5091861203213063
+   ],
+   "p": 2.5313741808673875e-09,
+   "p_holm": 1.7719619266071713e-08,
+   "pass": true,
+   "status": "OK"
+  },
+  "H2b_failure_directed_vs_shuffled_memory": {
+   "diff": 0.015624999999999997,
+   "ci": [
+    -0.0730465229043476,
+    0.1042965229043476
+   ],
+   "p": 0.7124819418059274,
+   "p_holm": 1.0,
+   "pass": false,
+   "status": "OK"
+  },
+  "H3_meta_vs_frozen_best": {
+   "diff": -0.020833333333333308,
+   "ci": [
+    -0.11083833742350874,
+    0.06917167075684211
+   ],
+   "p": 0.6289005701702904,
+   "p_holm": null,
+   "pass": null,
+   "status": "OK"
+  },
+  "H4_strategy_inheritance_vs_reset": {
+   "diff": 0.050781250000000014,
+   "ci": [
+    -0.0475947867929747,
+    0.14915728679297474
+   ],
+   "p": 0.2885699162126548,
+   "p_holm": null,
+   "pass": null,
+   "status": "OK"
+  },
+  "H5_not_compute_vs_2x": {
+   "diff": -0.08854166666666664,
+   "ci": [
+    -0.19137110696883744,
+    0.014287773635504153
+   ],
+   "p": 0.08636799884434829,
+   "p_holm": 0.34547199537739315,
+   "pass": false,
+   "status": "OK"
+  },
+  "H6_far_transfer_vs_frozen": {
+   "diff": -0.04687500000000001,
+   "ci": [
+    -0.14378114418636948,
+    0.05003114418636947
+   ],
+   "p": 0.31887221864268217,
+   "p_holm": 0.9566166559280465,
+   "pass": false,
+   "status": "OK"
+  },
+  "H7a_compounding_late_minus_early": {
+   "diff": -0.22526041666666669,
+   "ci": [
+    -0.2841731849351054,
+    -0.16634764839822797
+   ],
+   "p": 6.846292670473927e-07,
+   "p_holm": 3.4231463352369638e-06,
+   "pass": false,
+   "status": "OK"
+  },
+  "H7b_compounding_vs_reset": {
+   "diff": 0.019531250000000007,
+   "ci": [
+    -0.07241260234935268,
+    0.11147510234935268
+   ],
+   "p": 0.6571907753204926,
+   "p_holm": 1.0,
+   "pass": false,
+   "status": "OK"
+  }
+ }
+}

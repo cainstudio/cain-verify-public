@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.evidence.index.v1",
+ "experiment_id": "KSR-22",
+ "created_at": "2026-12-07T12:19:17Z",
+ "files": [
+  "EXPLORATORY_SELECTOR.json",
+  "KSR22_KSR21_RECHECK.json",
+  "KSR22_REPORT.md",
+  "PREREGISTRATION.json",
+  "RESULTS.json",
+  "build_ksr22_bundle.py",
+  "exploratory_selector.py",
+  "ksr22.py",
+  "recheck_ksr21.py",
+  "verify_ksr22_offline.py"
+ ],
+ "record_hashes": {
+  "EXPLORATORY_SELECTOR.json": "460472e6d367b198118848bbbea651b7d14145568d426eb29b0496a1d47c403e",
+  "KSR22_KSR21_RECHECK.json": "22d4afc4a636c0ce7de34457d8a26a560456a8e1c9da963ec270fd7d8a16ff46",
+  "KSR22_REPORT.md": "405fe8ab1ec5007cc1ea024dd0c72a27be0eb2d6da1d78330fa0d7bac5bcc1ec",
+  "PREREGISTRATION.json": "9c61f4db3219c25ee55652d44cbe4fefe7050df9042526991814e7d869d86749",
+  "RESULTS.json": "f7d2976620ad6e144b345ac02d7d5588425bae67d5828f3c92a365bf95a6081d",
+  "build_ksr22_bundle.py": "7c3e6f9d725783d127d74b35e3f1c793497878824313a1e0dc923d57bf9d5713",
+  "exploratory_selector.py": "6e620d746152fe6c9ed977b5e35067def47f8c26bc5ce699ccb5761df98e04c0",
+  "ksr22.py": "d1fd2bc53966e1e251955af59e03d6a31f433cf72afb010191c14b2861a2dd8f",
+  "recheck_ksr21.py": "56974d25fb6473011a1daf4f45d91488f8d0ee7e6087c9645f7332a6a7819625",
+  "verify_ksr22_offline.py": "ab6cc57767b7e69f1a24c63880f12c38df3216795a7a95b752ac2994deb5d0e2"
+ },
+ "status": "CONFIRMATORY RUN, UNSEALED, NEGATIVE ON SECOND-ORDER",
+ "note": "No OMEGA seal is claimed. Unsealed exploratory/confirmatory evidence."
+}

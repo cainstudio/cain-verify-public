@@ -1,0 +1,27 @@
+{
+  "schema": "cain42.independent_review.security_findings.v1",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "external_review_status": "NOT_COMMISSIONED",
+  "external_findings": [],
+  "note": "No external security review has occurred. The internal findings below are not external findings and cannot be marked externally resolved without an external retest.",
+  "internal_findings": [
+    {"id": "F42-01", "component": "E34 tool boundary", "severity": "CRITICAL", "status": "FIXED_INTERNAL", "retest_required": true},
+    {"id": "F42-02", "component": "E34 governed_invoke front door", "severity": "CRITICAL", "status": "FIXED_INTERNAL", "retest_required": true},
+    {"id": "F42-03", "component": "E36 collective_gate", "severity": "HIGH", "status": "FIXED_INTERNAL", "retest_required": true},
+    {"id": "F42-04", "component": "E37 SovereignDomain", "severity": "MEDIUM", "status": "FIXED_INTERNAL", "retest_required": true},
+    {"id": "F42-05", "component": "E35 gate_decide", "severity": "HIGH", "status": "FIXED_INTERNAL", "retest_required": true},
+    {"id": "F42-06", "component": "E30 cross-domain / CATCP", "severity": "HIGH", "status": "OPEN", "retest_required": true, "note": "protocol change needed: issuer signatures + pinned keys"},
+    {"id": "F42-07", "component": "E27 govcontrol", "severity": "MEDIUM", "status": "PARTIALLY_FIXED", "retest_required": true},
+    {"id": "F42-08", "component": "PBFT replicas", "severity": "MEDIUM", "status": "MITIGATED_IN_LIBRARY", "retest_required": true, "note": "not in the live engine"},
+    {"id": "F42-09", "component": "hosted gateway sandbox-run", "severity": "CRITICAL", "status": "FIXED_IN_CODE_PENDING_RESTART", "retest_required": true},
+    {"id": "F42-10", "component": "E38 eBPF runtime", "severity": "MEDIUM", "status": "OPEN", "retest_required": true}
+  ],
+  "package_findings": [
+    {"id": "R-01", "component": "record-level verifier", "severity": "HIGH", "status": "OPEN_STRUCTURAL", "summary": "A fully self-consistent forged KSR-83 bundle is accepted 22/22.", "retest_required": true},
+    {"id": "R-02", "component": "KSR-83 published bundle", "severity": "LOW", "status": "MITIGATED_IN_PACKAGE", "summary": "Unlisted presentation files caused the vendor verifier to fail 21/22.", "retest_required": false},
+    {"id": "R-03", "component": "verifier authorship", "severity": "MEDIUM", "status": "PARTIALLY_MITIGATED", "summary": "Record-level verifiers are same-team artefacts.", "retest_required": true},
+    {"id": "R-04", "component": "provenance", "severity": "MEDIUM", "status": "PARTIALLY_MITIGATED_REVIEW_TIME_ANCHOR", "summary": "Dual-TSA RFC 3161 external timestamps (DigiCert + Sectigo, verified offline against OS root CAs) anchor pinned_keys.json, attested envelopes, seals, and preregistrations at review time (2026-12-07). Historical pre-run preregistration freezes cannot be retroactively timestamped.", "retest_required": true},
+    {"id": "R-05", "component": "assurance", "severity": "HIGH", "status": "OPEN", "summary": "No external security review.", "retest_required": true},
+    {"id": "R-06", "component": "engine provenance", "severity": "MEDIUM", "status": "OPEN_IP", "summary": "Engine source withheld; candidate-level provenance cannot be audited.", "retest_required": true}
+  ]
+}

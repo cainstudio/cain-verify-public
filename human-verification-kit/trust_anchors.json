@@ -1,0 +1,15 @@
+{
+  "schema": "cain42.trust_anchors.v1",
+  "published_at_utc": "2026-10-10T16:45:00Z",
+  "root_key_id": "cain-root-release-key-2026",
+  "root_public_key_b64": "n8Pgu+TSnO0D81myJKzkVxM2GBJl4rivPM1oiFrhihw=",
+  "cluster_id": "cain-mr-02",
+  "cluster_keys": {
+    "cain-mr2-node-1": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+    "cain-mr2-node-2": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+    "cain-mr2-node-3": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+    "cain-mr2-node-4": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o="
+  },
+  "revoked_keys": [],
+  "trust_anchor_declaration": "This bundle contains the pinned trust anchors for CAIN-42. The root release key signs release manifests; cluster keys sign Byzantine quorum certificates. Manifests containing self-declared keys are never trusted without matching this pinned trust bundle."
+}

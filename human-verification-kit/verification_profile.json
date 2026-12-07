@@ -1,0 +1,27 @@
+{
+  "profile_name": "offline_cleanroom_v5",
+  "version": "5.0.0",
+  "target_release_commit": "6085b69b5f0ea302be0728f8b34a72ea1e71afb9",
+  "target_release_commit_short": "6085b69b",
+  "max_execution_time_seconds": 42.0,
+  "network_allowed": false,
+  "strict_fail_closed": true,
+  "mandatory_gates": [
+    "GATE-1",
+    "GATE-2",
+    "GATE-3",
+    "GATE-4",
+    "GATE-5",
+    "GATE-6",
+    "GATE-7"
+  ],
+  "allowed_gate_statuses": [
+    "PASS",
+    "PASSED_TESTED_SCOPE",
+    "BLOCKED",
+    "FAIL",
+    "STALE",
+    "UNVERIFIED"
+  ],
+  "profile_declaration": "Standard clean-room offline verification profile. Verifies cryptographic evidence, manifest signatures, artifact digests, and 7-gate policy consistency without network access."
+}
